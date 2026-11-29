@@ -1,4 +1,4 @@
-"""Timeline: "Saytın rəngi solub?" — SAFE: locked vault door with a combination dial and 4 bolt chips (Logo · Şəkil · Qiymət · Düymə); a customer knocks outside; mascot presses AÇ, dial spins, 3 tumblers fall; Düymə bolt is rusty, mascot stomps it 3×; vault opens with lime light; chips fly into the jewelry site; lime wave; orders = lime rings. Drop "Qapını biz açaq."; logo outro. Music: 100 BPM groove, Dm–Gm–C–F."""
+"""Timeline: "Müştəri qapıda qalır?" — SAFE: locked vault door with a combination dial and 4 bolt chips (Logo · Şəkil · Qiymət · Düymə); a customer knocks outside; mascot presses AÇ, dial spins, 3 tumblers fall; Düymə bolt is rusty, mascot stomps it 3×; vault opens with lime light; chips fly into the jewelry site; lime wave; orders = lime rings. Drop "Qapını biz açaq."; logo outro. Music: 100 BPM groove, Dm–Gm–C–F."""
 FPS = 30
 RENDER_FPS = 60
 DURATION = 24.0
