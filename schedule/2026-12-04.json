@@ -6,7 +6,8 @@
   "caption_instagram": "Satışın yerində sayır?\nQoy işin böyüsün 🌱\n\n#keşfet #kesfet #baku #azerbaycan #biznes #sayt #sahibkar #webdizayn #bitki",
   "caption_tiktok": "Satışın yerində sayır?\nQoy işin böyüsün 🌱\n\n#keşfet #kesfet #fyp #baku #azerbaycan #biznes #sayt #sahibkar #webdizayn #bitki",
   "cover_ms": 1000,
-  "tiktok_scheduled_in_metricool": false,
+  "tiktok_scheduled_in_metricool": true,
   "instagram_published": false,
-  "note": "Made early (2026-12-03 run fired late at 05:22 Baku on 12-04; the 12-03 slot was missed). Instagram: publish at 18:00 via the regular 17:05 run. NOTE: device_bash workspace fails on the owner's PC (low disk) — read token.txt via device_stage_files (C:\\Users\\Rafael\\Documents\\buildwave-ig\\token.txt → /mnt/user-data/uploads/buildwave-ig/token.txt), call graph.instagram.com from the container, delete the staged copy afterwards. Token refreshed 2026-12-04 05:30 Baku."
+  "note": "Made early (2026-12-03 run fired late at 05:22 Baku on 12-04; the 12-03 slot was missed). Instagram: publish at 18:00 via the regular 17:05 run. NOTE: device_bash workspace fails on the owner's PC (low disk) — read token.txt via device_stage_files (C:\\Users\\Rafael\\Documents\\buildwave-ig\\token.txt → /mnt/user-data/uploads/buildwave-ig/token.txt), call graph.instagram.com from the container, delete the staged copy afterwards. Token refreshed 2026-12-04 05:30 Baku.",
+  "tiktok_metricool_id": 453467893
 }
