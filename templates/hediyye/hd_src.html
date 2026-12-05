@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<style>
+{{CSS_BASE}}
+.hl{font-size:94px}
+.sub{top:470px}
+#tilt{position:absolute;left:315px;top:640px;width:450px;height:880px;transform-origin:225px 440px;opacity:0}
+.body{position:absolute;left:0;top:0;width:450px;height:880px;border-radius:62px;background:#0B0B12;border:3px solid #3A3A4F;box-sizing:border-box;box-shadow:0 40px 120px rgba(0,0,0,.7)}
+.scr{position:absolute;left:12px;top:12px;width:426px;height:856px;border-radius:50px;overflow:hidden;background:#12121B}
+.site{position:absolute;left:0;top:0;width:426px;height:856px;background:#FAF6F0;font-family:'Poppins',sans-serif;color:#1F2F4A;overflow:hidden}
+.site .stt{position:absolute;left:40px;top:14px;font-size:17px;font-weight:600}
+.site .url{position:absolute;left:22px;top:42px;width:382px;height:40px;border-radius:20px;background:#F0E8DD;color:#8A7E70;font-size:17px;font-weight:500;line-height:40px;text-align:center}
+.site .brand{position:absolute;left:24px;top:102px;font-family:'Lora',serif;font-weight:700;font-size:31px;white-space:nowrap;display:flex;align-items:center;gap:10px}
+.site .logo{width:42px;height:42px;border-radius:13px;background:#E0703A;display:inline-block;position:relative}
+.site .logo:before{content:'';position:absolute;left:17px;top:9px;width:8px;height:24px;border-radius:3px;background:#fff}
+.site .logo:after{content:'';position:absolute;left:9px;top:17px;width:24px;height:8px;border-radius:3px;background:#fff}
+.site .menu{position:absolute;right:28px;top:110px;width:34px;height:26px;border-top:4px solid #1F2F4A;border-bottom:4px solid #1F2F4A;box-sizing:border-box}
+.site .menu:after{content:'';position:absolute;left:0;top:7px;width:34px;height:4px;background:#1F2F4A}
+.site .hero{position:absolute;left:16px;top:166px;width:394px;height:270px;border-radius:24px;background:linear-gradient(170deg,#FFE3C8,#F7B98E);overflow:hidden}
+.site .ht{position:absolute;left:24px;top:24px;font-family:'Lora',serif;font-weight:700;font-size:40px;line-height:1.1;color:#1F2F4A;z-index:2}
+.site .hs{position:absolute;left:26px;top:124px;font-size:18px;font-weight:600;color:#E0703A;z-index:2}
+.site .tag{position:absolute;left:24px;top:200px;height:44px;padding:0 18px;border-radius:22px;background:#1F2F4A;color:#fff;font-size:20px;font-weight:700;line-height:44px;z-index:2}
+.site .card{position:absolute;top:464px;width:190px;height:230px;border-radius:20px;background:#fff;border:2px solid #EADFD2;box-sizing:border-box}
+.site .card .im{position:absolute;left:10px;top:10px;width:166px;height:116px;border-radius:14px;background:#F3ECE2;overflow:hidden}
+.site .card .nm{position:absolute;left:16px;top:138px;font-size:20px;font-weight:500;color:#8A7E70;white-space:nowrap}
+.site .card .pr{position:absolute;left:16px;top:170px;font-size:27px;font-weight:700;color:#E0703A}
+.site .chips{position:absolute;left:16px;top:706px;display:flex;gap:10px}
+.site .chp{height:44px;width:91px;border-radius:22px;background:#fff;border:2px solid #E5D9CB;box-sizing:border-box;font-size:18px;font-weight:600;line-height:40px;text-align:center;color:#5A5148}
+.site .btn{position:absolute;left:16px;top:764px;width:394px;height:66px;border-radius:33px;background:#1F2F4A;color:#fff;font-size:26px;font-weight:700;text-align:center;line-height:66px}
+#skel{z-index:5;position:absolute;left:0;top:0;width:426px;height:856px;background:#12121B;
+  background-image:linear-gradient(90deg,rgba(58,58,79,.35) 1px,transparent 1px),linear-gradient(0deg,rgba(58,58,79,.35) 1px,transparent 1px);background-size:38px 38px;background-position:-6px -10px}
+#skel b{position:absolute;display:block;box-sizing:border-box;border-radius:12px;border:3px solid #3A3A4F;background:#1E1E2B;overflow:hidden;
+  font-family:'Inter Display',sans-serif;font-weight:800;font-size:20px;color:#A9A9C2;white-space:nowrap;display:flex;align-items:center;justify-content:center;gap:10px}
+#skel b em{font-style:normal;color:#9C88FF}#skel b u{text-decoration:none;color:#A9A9C2}
+#skel i{position:absolute;display:block;box-sizing:border-box;border-radius:12px;border:3px dashed rgba(200,255,46,.35)}
+#wvb{z-index:6;position:absolute;left:0;top:0;width:426px;height:150px;opacity:0;background:linear-gradient(0deg,rgba(200,255,46,0),rgba(200,255,46,.45) 65%,#C8FF2E 90%,rgba(200,255,46,0))}
+#wvl{z-index:6;position:absolute;left:0;top:0;width:426px;height:12px;border-radius:6px;background:#C8FF2E;box-shadow:0 0 34px #C8FF2E;opacity:0}
+#ban{z-index:7;position:absolute;left:14px;top:92px;width:398px;height:76px;border-radius:22px;background:rgba(18,18,27,.95);color:#F5F5FA;font-family:'Inter Display',sans-serif;font-size:24px;line-height:76px;padding-left:76px;opacity:0;white-space:nowrap}
+#ban b{position:absolute;left:16px;top:14px;width:48px;height:48px;border-radius:14px;background:#C8FF2E}
+#toast{position:absolute;left:140px;top:1566px;width:800px;height:84px;border-radius:42px;background:#C8FF2E;color:#07070C;font-size:36px;text-align:center;line-height:84px;opacity:0;box-shadow:0 20px 60px rgba(0,0,0,.5);white-space:nowrap}
+#cnt{position:absolute;left:290px;top:1566px;width:500px;height:84px;border-radius:42px;background:#1E1E2B;border:3px solid #3A3A4F;color:#F5F5FA;font-size:36px;text-align:center;line-height:78px;opacity:0;white-space:nowrap}
+#cnt span{color:#C8FF2E}
+#ov,#rain{position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:visible}
+#ov text{font-family:'DejaVu Sans Mono',monospace;font-weight:700}
+#cc{position:absolute;left:0;top:0;width:134px;height:185px;transform-origin:10px 10px;opacity:0;filter:drop-shadow(0 10px 18px rgba(0,0,0,.5))}
+{{CSS_S67}}
+#l6a{font-size:112px}
+#l6b,#l6s{font-size:120px}
+.site{background:#FFF8F6}
+.site .url{background:#F8E6E3;color:#8A5A5E}
+.site .logo{background:#B8323F;border-radius:13px}
+.site .logo:before{left:17px;top:6px;width:8px;height:30px;border-radius:2px;background:#F2C14E}
+.site .logo:after{left:6px;top:15px;width:30px;height:8px;border-radius:2px;background:#F2C14E}
+.site .hero{background:linear-gradient(170deg,#FFE6E3,#F6B3B0)}
+.site .hs{color:#B8323F}
+.site .tag{background:#4A1520}
+.site .btn{background:#4A1520}
+.site .ht,.site .brand{color:#4A1520}
+.site .ht{font-size:38px}
+.site .card{border-color:#F0D6D3}.site .card .im{background:#FBECEA}.site .card .pr{color:#B8323F}.site .chp{border-color:#EED3CF;color:#6A3A40}
+#board{position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:visible}
+.bub{position:absolute;width:86px;height:86px;border-radius:43px;background:#FF4D5E;color:#fff;font-size:60px;text-align:center;line-height:86px;opacity:0;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+</style>
+</head>
+<body>
+<div id="stage"><div id="world">
+  <div id="dotsWrap"><div id="dots"></div></div>
+  <div class="glow" id="g1"></div><div class="glow" id="g2"></div>
+  <div class="full" id="sMain">
+    <svg id="board" viewBox="0 0 1080 1920"><g id="bg"></g></svg>
+    <div class="hl" id="h0"><span class="ln" id="h0a">Hədiyyən var,</span><span class="ln lime" id="h0b">saytın yox?</span></div>
+    <div class="sub" id="sub0">Sona qədər bax.</div>
+    <div class="hl" id="x0"><span class="ln" id="x0a">Hər basışda</span><span class="ln lime" id="x0b">bir hədiyyə.</span></div>
+    <div class="hl" id="x1"><span class="ln" id="x1a">Qutudan yenə</span><span class="ln lime" id="x1b">qutu çıxdı!</span></div>
+    <div class="hl" id="x2"><span class="ln" id="x2a">Hər hədiyyə</span><span class="ln lime" id="x2b">sayta keçir.</span></div>
+    <div class="hl" id="x3"><span class="ln" id="x3a">İndi isə</span><span class="ln lime" id="x3b">rəng qataq.</span></div>
+    <div class="hl" id="x4"><span class="ln" id="x4a">Hədiyyəni seç,</span><span class="ln lime" id="x4b">sifariş et.</span></div>
+    <div class="hl" id="x5"><span class="ln" id="x5a">Hər qutu —</span><span class="ln lime" id="x5b">yeni sifariş.</span></div>
+    <div class="hl" id="x6"><span class="ln" id="x6a">Bayram satışı</span><span class="ln lime" id="x6b">başladı!</span></div>
+    <div id="tilt"><div class="body"></div>
+      <div class="scr"><div class="site" id="site"></div><div id="skel"></div><div id="wvb"></div><div id="wvl"></div>
+        <div id="ban"><b></b>Sifariş · Bayram qutusu</div></div>
+    </div>
+    <div id="toast">Sifariş qəbul olundu ✓</div>
+    <div id="cnt">Bu gün sifariş: <span id="cntn">1</span></div>
+    <div class="bub" id="bx">!</div>
+<svg id="ov" viewBox="0 0 1080 1920"><g id="fxg" stroke-linecap="round"></g></svg>
+    <svg id="cc" viewBox="-4 -4 32 44"><g id="ccb"><polygon points="0,0 0,29 8,22 14,35 19,33 13,20 23,20" fill="#F5F5FA" stroke="#07070C" stroke-width="1.6" stroke-linejoin="round"/>
+      <g id="eyes"><ellipse cx="4.6" cy="14.2" rx="2" ry="2.8" fill="#07070C"/><ellipse cx="9.8" cy="16.8" rx="2" ry="2.8" fill="#07070C"/><circle cx="5.2" cy="13.2" r=".7" fill="#fff"/><circle cx="10.4" cy="15.8" r=".7" fill="#fff"/></g></g></svg>
+  </div>
+
+{{HTML_S67}}
+  <div class="full" id="flashL"></div>
+</div>
+<div class="full" id="vig"></div>
+<canvas id="grain" width="540" height="960"></canvas>
+</div>
+<script>
+{{HELPERS}}
+const SX=327,SY=652;
+function GIMG(w,h,bg,big){return `<svg width="${w}" height="${h}" viewBox="0 0 166 116" style="position:absolute;left:0;top:0"><rect width="166" height="116" fill="${bg}"/>
+<g transform="translate(83 0)">${big?`<rect x="-42" y="46" width="84" height="62" rx="6" fill="#B8323F"/><rect x="-48" y="32" width="96" height="18" rx="5" fill="#D9475A"/><rect x="-7" y="32" width="14" height="76" fill="#F2C14E"/><path d="M0 32 C-10 12 -34 14 -24 30 Z M0 32 C10 12 34 14 24 30 Z" fill="#F2C14E"/><rect x="-42" y="70" width="84" height="10" fill="#F2C14E"/>`
+ :`<rect x="-28" y="44" width="56" height="64" rx="12" fill="#EADBC8"/><rect x="-28" y="64" width="56" height="22" fill="#B8323F"/><path d="M0 44 V34" stroke="#4A1520" stroke-width="3"/><path d="M0 12 C8 22 8 32 0 34 C-8 32 -8 22 0 12 Z" fill="#FFB02E"/><path d="M0 22 C3 27 3 31 0 32 C-3 31 -3 27 0 22 Z" fill="#FFE29A"/>`}</g></svg>`}
+const IMG1=GIMG(166,116,'#FBECEA',1),IMG2=GIMG(166,116,'#FFF3DE',0);
+function SITE(){return `<div class="stt">18:00</div><div class="url">lenthediyye.az</div><div class="brand"><span class="logo"></span>Lent Hədiyyə</div><div class="menu"></div>
+<div class="hero"><div class="ht">Bayrama<br>hədiyyə tap</div><div class="hs">Bakıda çatdırılma</div><div class="tag">Kataloq</div><div style="position:absolute;left:214px;top:96px;width:190px;height:160px">${GIMG(190,160,"transparent",1)}</div></div>
+<div class="card" id="cd0" style="left:16px"><div class="im">${IMG1}</div><div class="nm">Bayram qutusu</div><div class="pr">30 ₼</div></div>
+<div class="card" style="left:220px"><div class="im">${IMG2}</div><div class="nm">Ətirli şam</div><div class="pr">12 ₼</div></div>
+<div class="chips"><div class="chp">Hamısı</div><div class="chp">Qutu</div><div class="chp">Şam</div><div class="chp">Oyuncaq</div></div>
+<div class="btn" id="BTN">Sifariş et</div>`}
+$('site').innerHTML=SITE();
+const SK=[[24,100,250,46],[16,166,394,270],[16,764,394,66],[16,464,190,230],[220,464,190,230],[16,706,394,44],[22,42,382,40]];
+const ICO='<svg width="40" height="34" viewBox="0 0 40 34"><rect x="2" y="2" width="36" height="30" rx="6" fill="none" stroke="#A9A9C2" stroke-width="3"/><path d="M6 28 L16 16 L23 23 L28 18 L35 28" fill="none" stroke="#A9A9C2" stroke-width="3" stroke-linejoin="round"/><circle cx="28" cy="10" r="3" fill="#A9A9C2"/></svg>';
+const LBL=['Logo',ICO+'Şəkil','Düymə',ICO+'30 ₼','Şam','Kateqoriya','lenthediyye.az'];
+const ORD=[0,6,1,3,4,5,2];
+$('skel').innerHTML=SK.map(([x,y,w,h],k)=>`<i style="left:${x}px;top:${y}px;width:${w}px;height:${h}px"></i>`).join('')+SK.map(([x,y,w,h],k)=>`<b style="left:${x}px;top:${y}px;width:${w}px;height:${h}px">${LBL[k]}</b>`).join('');
+const FT=k=>T.fill[ORD.indexOf(k)];
+// ---------------- gift box scene ----------------
+const FN=['Logo','Şəkil','Qiymət','Düymə'];
+const SL=[[350,925],[730,925],[350,1062],[730,1062]];
+const FLYSK=[0,1,3,2],FLYT=()=>[T.fill[0],T.fill[2],T.fill[3],T.fill[6]];
+const PILL=6.25,CD=[3.0,3.4,3.8],IGN=4.2,PRESS=[3.0,3.4,3.8,4.2];
+const MOUTH=[540,1190],SB=[800,1410];
+function hsh(n){const s=Math.sin(n*127.1+311.7)*43758.5453;return s-Math.floor(s)}
+function lidLift(t){let v=0;for(const p of PRESS){const q=P(t,p,.32);if(q>0&&q<1)v=Math.max(v,70*Math.sin(Math.PI*q))}
+  if(t>=T.f4)v=260*eOC(P(t,T.f4,.4));return v}
+function arrive(k){return (k<3?CD[k]:T.st[2])+.4}
+function stateOf(k,t){if(t>=T.f4)return 'lime';return t>=arrive(k)?'clean':'ghost'}
+function chipPos(k,t){return [SL[k][0],SL[k][1]+Math.sin(t*2.2+k)*3,0]}
+function tagSvg(k,x,y,sc,st,o=1,rot=0){
+  const bad=k==3&&t_now>=T.jam&&t_now<T.st[2]&&st=='ghost',blink=bad&&Math.floor(t_now*6)%2==0;
+  if(st=='ghost')return `<g opacity="${o}" transform="translate(${x} ${y}) rotate(${rot}) scale(${sc})"><rect x="-150" y="-50" width="300" height="100" rx="22" fill="rgba(30,30,43,.55)" stroke="${bad?(blink?'#FF4D5E':'#7A2A33'):'#3A3A4F'}" stroke-width="4" stroke-dasharray="14 10"/><text x="14" y="13" text-anchor="middle" font-family="Inter Display" font-weight="800" font-size="40" fill="${bad?'#FF4D5E':'#5E5E78'}">${bad?'?':FN[k]}</text></g>`;
+  const lime=st=='lime';const fill=lime?'#C8FF2E':'#F5F5FA',tc='#07070C';
+  return `<g opacity="${o}" transform="translate(${x} ${y}) rotate(${rot}) scale(${sc})"><rect x="-150" y="-42" width="300" height="100" rx="22" fill="rgba(0,0,0,.4)"/><rect x="-150" y="-50" width="300" height="100" rx="22" fill="${fill}" stroke="#07070C" stroke-width="5"/><circle cx="-116" cy="0" r="11" fill="#12121B" stroke="#07070C" stroke-width="4"/><path d="M-116 0 Q-150 -40 -170 -30" stroke="${lime?'#7B61FF':'#A9A9C2'}" stroke-width="5" fill="none" stroke-linecap="round"/>
+   <text x="18" y="14" text-anchor="middle" font-family="Inter Display" font-weight="800" font-size="40" fill="${tc}">${FN[k]}</text></g>`}
+let t_now=0;
+function leafChip(k,x,y,sc,o,rot){return tagSvg(k,x,y,sc,'lime',o,rot)}
+function GIFT(x,y,sc,col){return `<g transform="translate(${x} ${y}) scale(${sc})" stroke="#07070C" stroke-width="2.4" stroke-linejoin="round"><rect x="-13" y="-3" width="26" height="19" rx="2" fill="${col}"/><rect x="-15" y="-9" width="30" height="7" rx="2" fill="${col}"/><path d="M0 -9 V16" stroke="#07070C" stroke-width="3"/><path d="M0 -9 C-4 -17 -12 -16 -9 -10 Z M0 -9 C4 -17 12 -16 9 -10 Z" fill="${col}"/></g>`}
+function boxSvg(cx,base,w,h,lift,lime,sq=0,lidRot=0,lidO=1){ // cx, base = bottom y
+  const top=base-h,sx=1+sq*.14,sy=1-sq*.2;const rib=lime?'#C8FF2E':'#A9A9C2',body=lime?'#7B61FF':'#5A48C8';
+  return `<g transform="translate(${cx} ${base}) scale(${sx} ${sy}) translate(${-cx} ${-base})">
+   <rect x="${cx-w/2+8}" y="${top+10}" width="${w}" height="${h}" rx="14" fill="rgba(0,0,0,.45)"/>
+   <rect x="${cx-w/2}" y="${top}" width="${w}" height="${h}" rx="14" fill="${body}" stroke="#07070C" stroke-width="5"/>
+   <rect x="${cx-w*.07}" y="${top}" width="${w*.14}" height="${h}" fill="${rib}" stroke="#07070C" stroke-width="4"/>
+   <rect x="${cx-w/2}" y="${top+h*.38}" width="${w}" height="${h*.16}" fill="${rib}" stroke="#07070C" stroke-width="4"/>
+   <g opacity="${lidO}" transform="translate(0 ${-lift}) rotate(${lidRot} ${cx} ${top})">
+    <path d="M${cx} ${top-h*.19} C${cx-w*.12} ${top-h*.5} ${cx-w*.32} ${top-h*.42} ${cx-w*.2} ${top-h*.19} Z" fill="${rib}" stroke="#07070C" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M${cx} ${top-h*.19} C${cx+w*.12} ${top-h*.5} ${cx+w*.32} ${top-h*.42} ${cx+w*.2} ${top-h*.19} Z" fill="${rib}" stroke="#07070C" stroke-width="5" stroke-linejoin="round"/>
+    <rect x="${cx-w*.56}" y="${top-h*.22}" width="${w*1.12}" height="${h*.24}" rx="10" fill="${lime?'#9C88FF':'#7B61FF'}" stroke="#07070C" stroke-width="5"/>
+    <rect x="${cx-w*.07}" y="${top-h*.22}" width="${w*.14}" height="${h*.24}" fill="${rib}" stroke="#07070C" stroke-width="4"/></g></g>`}
+function sbState(t){ // small nested box: pops out at IGN, lands, stomped, bursts
+  if(t<IGN+.05||t>=T.st[2]+.05)return null;const q=P(t,IGN+.05,.35);
+  let x=lerp(MOUTH[0],SB[0],eIO(q)),y=lerp(MOUTH[1]+40,SB[1],q)-Math.sin(Math.PI*q)*220;
+  let sc=1;T.st.forEach((w,i)=>{if(t>=w)sc=[.82,.66,.5][i]});let sq=0;T.st.forEach(w=>{const z=P(t,w,.2);if(z>0&&z<1)sq=Math.sin(Math.PI*z)});
+  return {x,y,sc,sq,rot:(1-q)*-40}}
+function sbTop(t){const s=sbState(t);return s?120*s.sc:60}
+function levelSvg(t){t_now=t;const open=t>=T.f4;
+  let s=`<defs><pattern id="tile" width="60" height="60" patternUnits="userSpaceOnUse"><rect width="60" height="60" fill="#12121B"/><path d="M0 0 H60 M0 0 V60" stroke="#191926" stroke-width="3"/></pattern><radialGradient id="sg"><stop offset="0" stop-color="#C8FF2E" stop-opacity=".55"/><stop offset="1" stop-color="#C8FF2E" stop-opacity="0"/></radialGradient></defs>
+  <rect x="158" y="666" width="780" height="900" rx="48" fill="rgba(0,0,0,.45)"/>
+  <rect x="150" y="650" width="780" height="900" rx="48" fill="url(#tile)" stroke="${open?'#C8FF2E':'#3A3A4F'}" stroke-width="6"/>
+  <rect x="150" y="1470" width="780" height="80" fill="#191926"/><path d="M150 1470 H930" stroke="#2B2B3A" stroke-width="4"/>`;
+  // garland
+  s+=`<path d="M160 790 Q540 860 920 790" stroke="#2B2B3A" stroke-width="5" fill="none"/>`;
+  const GC=['#7B61FF','#FF6FAE','#5CE1FF','#FFD166'];
+  for(let i=0;i<11;i++){const u=(i+.5)/11,bx=lerp(160,920,u),by=790+4*70*u*(1-u)*.5*2+10;const on=open||((Math.floor(t*3)+i)%2==0);
+    const c=open?'#C8FF2E':GC[i%4];s+=`<circle cx="${bx}" cy="${by+6}" r="${on?22:0}" fill="${c}" opacity=".25"/><rect x="${bx-6}" y="${by-8}" width="12" height="8" fill="#3A3A4F"/><ellipse cx="${bx}" cy="${by+6}" rx="9" ry="12" fill="${on?c:'#2B2B3A'}" stroke="#07070C" stroke-width="3"/>`}
+  // glow / rays when open
+  if(open){const q=eOC(P(t,T.f4,.5));s+=`<circle cx="540" cy="1200" r="${320*q}" fill="url(#sg)"/>`;
+    for(let i=0;i<14;i++){const a=-Math.PI/2+(i-6.5)*.16+Math.sin(t*1.5+i)*.03;const r0=60,r1=lerp(80,420+60*(i%3),q);s+=`<line x1="${540+Math.cos(a)*r0}" y1="${1200+Math.sin(a)*r0}" x2="${540+Math.cos(a)*r1}" y2="${1200+Math.sin(a)*r1}" stroke="#C8FF2E" stroke-width="${10-(i%3)*2}" stroke-linecap="round" opacity="${.5*q}"/>`}}
+  // tags
+  for(let k=0;k<4;k++){const st=stateOf(k,t);const [x,y]=chipPos(k,t);let sc=1;
+    if(st!='ghost'){const w=open&&t<T.f4+.3?T.f4:arrive(k);const q=P(t,w,.3);sc=q<1?1+.12*Math.sin(Math.PI*q):1}
+    s+=tagSvg(k,x,y,sc,st)}
+  // flying tags (box -> slot)
+  for(let k=0;k<4;k++){const w=arrive(k)-.4;if(t<w||t>=arrive(k))continue;const q=P(t,w,.4),e=eIO(q);
+    const [x0,y0]=k<3?MOUTH:[SB[0],SB[1]-70];const x=lerp(x0,SL[k][0],e),y=lerp(y0,SL[k][1],e)-Math.sin(Math.PI*q)*180;
+    s+=tagSvg(k,x,y,lerp(.3,1,eOB(q)),'clean',1,(1-e)*[-30,30,-20,20][k])}
+  // big box
+  let shake=0;if(t<2.9)shake=Math.sin(t*30)*4*(Math.sin(t*3.2)>.3?1:0);
+  const lift=lidLift(t);let bsq=0;for(const p of [...PRESS,T.f4]){const z=P(t,p,.2);if(z>0&&z<1)bsq=Math.max(bsq,Math.sin(Math.PI*z)*.6)}
+  s+=`<g transform="translate(${shake} 0)">${boxSvg(540,1470,320,215,lift,open,bsq,open?-28*eOC(P(t,T.f4,.5)):0,open?1-P(t,T.f4+.04,.2):1)}</g>`;
+  if(t<2.9){const q=(t*1.4)%1;s+=`<text x="${640+q*20}" y="${1150-q*60}" font-family="Inter Display" font-weight="800" font-size="64" fill="#A9A9C2" opacity="${Math.sin(Math.PI*q)}">?</text>`}
+  // nested small box
+  const sb=sbState(t);if(sb){const w=150*sb.sc,h=110*sb.sc;s+=`<g transform="rotate(${sb.rot} ${sb.x} ${sb.y})">${boxSvg(sb.x,sb.y+(SB[1]-sb.y>0?0:0)+60*0,w,h,0,false,sb.sq)}</g>`}
+  if(t>=T.st[2]&&t<T.st[2]+.6){const q=P(t,T.st[2],.6);for(let i=0;i<10;i++){const a=i/10*6.283,r=40+q*170;s+=`<rect x="${SB[0]+Math.cos(a)*r-8}" y="${SB[1]-50+Math.sin(a)*r*.8-4}" width="16" height="8" fill="${['#7B61FF','#C8FF2E','#FF6FAE'][i%3]}" opacity="${1-q}" transform="rotate(${i*40+q*200} ${SB[0]+Math.cos(a)*r} ${SB[1]-50+Math.sin(a)*r*.8})"/>`}}
+  // confetti at the final open
+  if(t>=T.f4&&t<T.f4+1.6){const d=t-T.f4;for(let i=0;i<46;i++){const a=-Math.PI/2+(hsh(i)-.5)*2.4,v=700+hsh(i+50)*700;const x=540+Math.cos(a)*v*d,y=1220+Math.sin(a)*v*d+700*d*d;
+    if(y>1540||x<160||x>920)continue;s+=`<rect x="${x-9}" y="${y-5}" width="18" height="10" rx="2" fill="${['#C8FF2E','#7B61FF','#FF6FAE','#F5F5FA'][i%4]}" opacity="${1-P(t,T.f4+1.1,.5)}" transform="rotate(${hsh(i+9)*360+d*600*(i%2?1:-1)} ${x} ${y})"/>`}}
+  // lamps + readout
+  const nc=CD.filter(w=>t>=w+.4).length+(t>=T.st[2]+.4?1:0);
+  for(let k=0;k<4;k++){const on=k<nc;s+=`<circle cx="${650+(k%2)*30}" cy="${707+Math.floor(k/2)*30}" r="10" fill="${on?'#C8FF2E':'#2B2B3A'}" stroke="#07070C" stroke-width="2"/>`}
+  const bad=t>=T.jam&&t<T.st[2];const blink=bad&&Math.floor(t*6)%2==0;let txt='HƏDİYYƏ: '+Math.min(3,nc)+'/4',col='#F5F5FA',bc='#2B2B3A';
+  if(t<2.95){txt='HƏDİYYƏ: 0/4';col=Math.floor(t*3)%2?'#FF4D5E':'#B83A47'}
+  if(bad){txt='XƏTA: YENƏ QUTU!';col=blink?'#FF4D5E':'#7A2A33';bc='#FF4D5E'}
+  if(t>=T.st[2]){txt='HƏDİYYƏ: 4/4';col='#C8FF2E';bc='#C8FF2E'}
+  if(t>=T.f4){txt='HƏDİYYƏ: 4/4 ✓'}
+  s+=`<rect x="188" y="690" width="420" height="64" rx="16" fill="#07070C" stroke="${bc}" stroke-width="3"/>
+  <text x="398" y="733" text-anchor="middle" font-family="DejaVu Sans Mono" font-weight="700" font-size="28" fill="${col}">${txt}</text>`;
+  return s}
+// ---------------- mascot ----------------
+const STB=[478,1048],DOORM=[760,1225];
+const REST=[935,1300],CHM=[SX+16+95,SY+464+90],BTP=[540,SY+797];
+const hopv=(t,t0,t1,a,b,h)=>{const p=P(t,t0,t1-t0),e=eIO(p);return{x:lerp(a[0],b[0],e),y:lerp(a[1],b[1],e)-Math.sin(Math.PI*p)*h,p,dir:Math.sign(b[0]-a[0])}};
+function curState(t){let x=-300,y=0,rot=0,sx=1,sy=1,vis=t>=T.curIn&&t<T.outro0+.42,sc=.9,eye=1,lx=0,m=null,o=1;
+  if(t<1.4)m=hopv(t,T.curIn,1.4,[1180,1980],STB,380);
+  else if(t<2.75)m={x:STB[0],y:STB[1],p:1};
+  else if(t<3.0)m=hopv(t,2.75,3.0,STB,STB,90);
+  else if(t<T.jam)m={x:STB[0],y:STB[1],p:1};
+  else if(t<T.jam+.3){m=hopv(t,T.jam,T.jam+.3,STB,STB,120);eye=1.35}
+  else if(t<4.45)m={x:STB[0],y:STB[1],p:1};
+  else if(t<4.75)m=hopv(t,4.45,4.75,STB,DOORM,200);
+  else if(t<5.45)m={x:DOORM[0],y:DOORM[1],p:1};
+  else if(t<5.7)m=hopv(t,5.45,5.7,DOORM,STB,240);
+  else if(t<6.45)m={x:STB[0],y:STB[1],p:1};
+  else if(t<6.85)m=hopv(t,6.45,6.85,STB,REST,200);
+  else if(t<T.size-.42)m={x:REST[0],y:REST[1],p:1,idle:1};
+  else if(t<T.size)m=hopv(t,T.size-.42,T.size-.04,REST,CHM,240);
+  else if(t<T.btn-.42)m={x:CHM[0],y:CHM[1],p:1};
+  else if(t<T.btn)m=hopv(t,T.btn-.42,T.btn-.04,CHM,BTP,160);
+  else if(t<T.toast+.05)m={x:BTP[0],y:BTP[1],p:1};
+  else if(t<T.toast+.5)m=hopv(t,T.toast+.05,T.toast+.5,BTP,REST,220);
+  else if(t<T.outro0)m={x:REST[0],y:REST[1],p:1,idle:1};
+  else m=hopv(t,T.outro0,T.outro0+.4,REST,[-200,900],260);
+  x=m.x;y=m.y;
+  if(t<6.45&&Math.abs(x-STB[0])<1&&Math.abs(y-STB[1])<1){y-=Math.min(lidLift(t),90);[3.4,3.8,4.2].forEach(p=>{const q=P(t,p-.26,.26);if(q>0&&q<1){y-=90*Math.sin(Math.PI*q);sy*=1+.12*Math.sin(Math.PI*q)}else if(t>=p&&t<p+.18){const k2=Math.sin(Math.PI*(t-p)/.18);sy*=1-.3*k2;sx*=1+.2*k2}})}
+  if(t>=4.75&&t<5.45){y+=120-sbTop(t)}
+  if(m.p<1){sy=1+.18*Math.sin(Math.PI*m.p);sx=1/sy;rot=Math.sin(Math.PI*m.p)*(m.dir>0?14:m.dir<0?-14:0)}
+  for(const c of [1.4,3.0,5.7,6.85,T.toast+.5]){if(t>=c&&t<c+.2){const k2=Math.sin(Math.PI*(t-c)/.2);sy*=1-.32*k2;sx*=1+.24*k2}}
+  T.st.forEach(c=>{if(t>=c&&t<c+.18){const k2=Math.sin(Math.PI*(t-c)/.18);sy*=1-.18*k2;sx*=1+.1*k2}});
+  for(const c of [T.size,T.btn]){if(t>=c&&t<c+.22){const q=Math.sin(Math.PI*P(t,c,.22));sy*=1-.34*q;sx*=1+.22*q}}
+  [T.wave1+.1,T.wave1+.55].forEach(w=>{const q=P(t,w,.38);if(q>0&&q<1){y-=80*Math.sin(Math.PI*q);rot=-12*Math.sin(Math.PI*q)}});
+  T.planes.forEach(w=>{const q=P(t,w,.35);if(q>0&&q<1){y-=70*Math.sin(Math.PI*q);rot=-10*Math.sin(Math.PI*q)}});
+  if(t>=1.6&&t<2.75){lx=1.6;y+=Math.sin(t*6)*4}
+  if(t>=T.jam&&t<4.45){eye=1.35;lx=1.6;x+=Math.sin(t*60)*3}
+  if(t>=4.75&&t<5.45){eye=1.2;T.st.forEach(w=>{const q=P(t,w-.16,.16);if(q>0&&q<1)y-=70*Math.sin(Math.PI*q)})}
+  if(t>=T.f4&&t<6.45){rot=-8;eye=1.3;lx=1.2}
+  if(m.idle){y+=Math.sin(t*6)*5;rot=Math.sin(t*2.6)*7;lx=Math.sin(t*3)*1.2}
+  return{x,y,rot,sx:sx*sc,sy:sy*sc,vis,eye,lx,o}}
+
+{{GRAIN}}
+const SH2=[[T.hookA+.05,8],[1.4,6],[3.0,5],[3.4,3],[3.8,3],[4.25,9],...T.st.map(s=>[s,7]),[T.st[2]+.02,12],[5.7,5],[T.f4,16],[T.f4+.25,10],[T.ph+.2,6],...T.fill.map(s=>[s,4]),[T.wave1,12],[T.size,4],[T.btn,7],...T.planes.map(w=>[w,5]),[T.drop,22],[T.t6b,14],[T.tile,10],[T.click2,10]];
+const H=['x0','x1','x2','x3','x4','x5','x6'];
+function star(x,y,r,a){let d=`M${x} ${y-r}`;for(let k=0;k<4;k++){const a2=(k+1)*Math.PI/2;d+=` Q${x} ${y} ${x+Math.sin(a2)*r} ${y-Math.cos(a2)*r}`}
+  return `<path d="${d}" fill="#C8FF2E" stroke="none" transform="rotate(${a} ${x} ${y})"/>`}
+const GLN=[[SX+70,SY+200],[SX+360,SY+260],[SX+120,SY+520],[SX+330,SY+640],[SX+210,SY+800]];
+const BANN=['Bayram qutusu','Ətirli şam','Oyuncaq ayı'];
+function miniNote(x,y,o,a){return `<g opacity="${o}"><circle cx="${x}" cy="${y-80}" r="18" fill="#C8FF2E" opacity=".22"/><circle cx="${x}" cy="${y-46}" r="22" fill="#C8FF2E" opacity=".4"/>
+  <g transform="rotate(${a} ${x} ${y})">${GIFT(x,y,3.4,'#C8FF2E')}</g></g>`}
+function render(t){
+  $('dots').style.transform=`translate(${-t*12}px,${-t*20}px)`;
+  $('g1').style.transform=`translate(${Math.sin(t*.5)*70}px,${Math.cos(t*.4)*60}px)`;$('g2').style.transform=`translate(${Math.cos(t*.45)*70}px,${Math.sin(t*.35)*70}px)`;
+  let sx=0,sy=0;for(const [t0,a] of SH2){const d=t-t0;if(d>0&&d<.35){const k=Math.pow(1-d/.35,2);sx+=Math.sin(d*97)*a*k;sy+=Math.cos(d*83)*a*.6*k}}
+  $('world').style.transform=`translate(${sx}px,${sy}px)`;grain(Math.round(t*60));
+  let fl=0;for(const [t0,a] of [[T.drop,.38],[T.t6b,.2],[T.wave1,.12],[T.st[2],.1]]){const d=t-t0;if(d>=0&&d<.35)fl=Math.max(fl,a*(1-d/.35))}$('flashL').style.opacity=fl;
+
+  if(show('sMain',t,0,18.1)){
+    hline($('h0a'),t,T.hookA,T.hookOut,.22);hline($('h0b'),t,T.hookB,T.hookOut,.22);
+    H.forEach((id,i)=>{hline($(id+'a'),t,T.hA[i],T.hOut[i],.4);hline($(id+'b'),t,T.hA[i]+.15,T.hOut[i],.4)});
+    const sb=$('sub0');if(t<T.sub||t>2.7)sb.style.opacity=0;else{const p=eOC(P(t,T.sub,.4)),q=eIO(P(t,2.4,.3));sb.style.opacity=p*(1-q);sb.style.transform=`translateY(${(1-p)*24-q*40}px)`}
+    const c=curState(t);let fx='';
+    // ---- neon wall ----
+    const bd=$('board');
+    if(t<T.ph+.5){bd.style.display='block';const fo=1-P(t,T.ph,.45);const tsc=1-.06*P(t,T.ph,.45);
+      $('bg').innerHTML=`<g opacity="${fo}" transform="translate(540 1100) scale(${tsc}) translate(-540 -1100)">${levelSvg(t)}</g>`}
+    else bd.style.display='none';
+    // countdown presses
+    [3.0,T.f4].forEach(w=>{if(t>=w&&t<w+.4)fx+=lines(540,1150,10,60,30,P(t,w,.4),'#C8FF2E',5)});
+    CD.forEach((w,k)=>{if(t>=w&&t<w+.45){fx+=lines(MOUTH[0],MOUTH[1],8,150,24,P(t,w,.45),'#F5F5FA',5)}});
+    if(t>=T.jam&&t<T.jam+.45){fx+=lines(MOUTH[0],MOUTH[1],10,150,30,P(t,T.jam,.45),'#FF4D5E',5)}
+    T.st.forEach((w,i)=>{if(t>=w&&t<w+.4)fx+=lines(SB[0],SB[1]-40,8,90,24,P(t,w,.4),i==2?'#C8FF2E':'#F5F5FA',5)});
+    
+    if(t>=T.f4&&t<T.f4+.6)fx+=lines(540,1200,14,330,60,P(t,T.f4,.6),'#C8FF2E',6);
+    if(t>=PILL&&t<T.ph+.45){const q=eOB(P(t,PILL,.3)),o=1-P(t,T.ph-.12,.2);
+      fx+=`<g opacity="${o}" transform="translate(540 1622) scale(${q})"><rect x="-250" y="-44" width="500" height="88" rx="44" fill="#C8FF2E" stroke="#07070C" stroke-width="5"/><text x="0" y="16" text-anchor="middle" style="font-family:'Inter Display'" font-weight="800" font-size="44" fill="#07070C">Sürpriz hazır!</text></g>`}
+    // stages fall from the sky into the phone
+    const FT2=FLYT();
+    for(let k=0;k<4;k++){if(t<T.ph||t>FT2[k]+.02)continue;const a=FT2[k]-.45;if(t<a)continue;const q=P(t,a,.45),e=eIO(q);
+      const [x0,y0]=chipPos(k,T.ph);const [sx0,sy0,w0,h0]=SK[FLYSK[k]];const tx=SX+sx0+w0/2,ty2=SY+sy0+h0/2;
+      const x=lerp(x0,tx,e),y=lerp(y0,ty2,e)-Math.sin(Math.PI*q)*160,sc=lerp(1,.55,e),o=1-P(t,FT2[k]-.07,.07);
+      fx+=leafChip(k,x,y,sc,o,Math.sin(Math.PI*e)*[-20,20,-14,14][k])}
+    // phone
+    let rs=1;{const q=P(t,T.wave1,.35);if(q>0&&q<1)rs+=.035*Math.sin(Math.PI*q)}
+    const fo=eIC(P(t,T.outro0,.45));const tl=$('tilt');const pq=P(t,T.ph,.4);
+    tl.style.opacity=t<T.ph?0:Math.min(1,pq*2.5)*(1-fo);
+    const ty=fo*80+(1-eOC(pq))*120;tl.style.transform=`translateY(${ty}px) scale(${lerp(.8,1,eOB(pq))*rs*(1-.12*fo)})`;
+    const bs=$('skel').querySelectorAll('b'),gs=$('skel').querySelectorAll('i');
+    SK.forEach(([x,y,w,h],k)=>{const f0=FT(k);const q=P(t,f0,.3);const b=bs[k];
+      const s=lerp(1.3,1,eOQ(q));
+      b.style.opacity=t<f0?0:eOC(clamp(q*2));b.style.transform=`scale(${s})`;b.style.filter=q<1?`blur(${(1-eOC(q))*6}px)`:'';
+      gs[k].style.opacity=t>=f0+.3?0:1;
+      let bc='#3A3A4F',sh='none';if(t>=f0+.2&&t<f0+.6){const z=1-P(t,f0+.2,.4);bc='#C8FF2E';sh=`0 0 ${30*z}px rgba(200,255,46,${.7*z})`}
+      b.style.borderColor=bc;b.style.boxShadow=sh;
+      if(t>=f0&&t<f0+.4)fx+=lines(SX+x+w/2,SY+y+h/2+ty,8,Math.min(w,h)/2,20,P(t,f0,.4),'#C8FF2E',4)});
+    const sk=$('skel');const we=eIO(P(t,T.wave0,T.wave1-T.wave0));const wy=we*900-20;sk.style.clipPath=`inset(${Math.max(0,wy)}px 0 0 0)`;
+    const wa=t>=T.wave0&&t<T.wave1+.2;const wo=wa?1-P(t,T.wave1,.2):0;$('wvb').style.opacity=wo;$('wvl').style.opacity=wo;
+    $('wvb').style.transform=`translateY(${wy-150}px)`;$('wvl').style.transform=`translateY(${wy-6}px)`;
+    const cd=$('cd0');{const on=t>=T.size;cd.style.borderColor=on?'#B8323F':'#F0D6D3';cd.style.boxShadow=on?'0 0 0 3px #B8323F':'none';
+      const q=t>=T.size&&t<T.size+.25?Math.sin(Math.PI*P(t,T.size,.25)):0;cd.style.transform=`scale(${1-.05*q})`}
+    const bt=$('BTN');{const on=t>=T.btn;bt.style.background=on?'#B8323F':'#4A1520';bt.textContent=on?'Sifariş edildi ✓':'Sifariş et';
+      const q=t>=T.btn&&t<T.btn+.25?Math.sin(Math.PI*P(t,T.btn,.25)):0;bt.style.transform=`scale(${1-.06*q})`}
+    const ts=$('toast');pop(ts,t,T.toast,{d:.45,y:30,s:.7});if(t>T.hOut[4]-.2)ts.style.opacity=(+ts.style.opacity)*(1-P(t,T.hOut[4]-.2,.3));
+    // lime notes = new orders
+    T.planes.forEach((w,k)=>{const a=w-.42;if(t<a||t>w+.05)return;const q=P(t,a,.42);const gx=lerp([380,700,540][k],540,q),gy=lerp(560,1000,q*q);
+      fx+=miniNote(gx,gy,1-P(t,w-.02,.07),(1-q)*[-30,30,-15][k])});
+    const bn=$('ban');{let o=0,y=-30;T.planes.forEach((w,k)=>{const end=k<2?T.planes[k+1]-.05:T.outro0;if(t>=w&&t<end){const q=eOC(P(t,w,.3));o=q*(1-P(t,end-.2,.2));y=(1-q)*-40}});bn.style.opacity=o;bn.style.transform=`translateY(${y}px)`;
+      let k=0;T.planes.forEach((w,i)=>{if(t>=w)k=i});bn.lastChild.textContent='Sifariş · '+BANN[k]}
+    const cn=$('cnt');pop(cn,t,T.planes[0],{d:.45,y:30,s:.7});if(t>T.outro0-.1)cn.style.opacity=(+cn.style.opacity)*(1-P(t,T.outro0-.1,.3));
+    {let n=1;T.planes.forEach((w,i)=>{if(t>=w)n=i+2});$('cntn').textContent=n;let q=0;T.planes.forEach(w=>{if(t>=w&&t<w+.3)q=Math.sin(Math.PI*P(t,w,.3))});cn.style.transform+=` scale(${1+.1*q})`}
+    const bx=$('bx');{if(t>=T.jam&&t<4.75){pop(bx,t,T.jam+.03,{d:.35,y:30,s:.5});bx.style.left='880px';bx.style.top='950px';bx.style.opacity=(+bx.style.opacity)*(1-P(t,4.6,.15))}else bx.style.opacity=0}
+    if(t>=T.wave1&&t<T.wave1+.6)fx+=lines(540,1060,12,260,50,P(t,T.wave1,.6),'#C8FF2E',6);
+    [0,1,2,3,4].forEach(k=>{const g2=T.wave1+.1+k*.2;if(t>=g2&&t<g2+.7){const q=P(t,g2,.7);fx+=star(GLN[k][0],GLN[k][1]+ty,46*Math.sin(Math.PI*q),q*90)}});
+    if(t>=T.size&&t<T.size+.5)fx+=lines(CHM[0],CHM[1],8,26,24,P(t,T.size,.5),'#C8FF2E',5);
+    if(t>=T.btn&&t<T.btn+.5)fx+=lines(BTP[0],BTP[1],8,40,30,P(t,T.btn,.5),'#C8FF2E',5);
+    T.planes.forEach(w=>{if(t>=w&&t<w+.45)fx+=lines(540,1000+ty,9,70,28,P(t,w,.45),'#C8FF2E',5)});
+    $('fxg').innerHTML=fx;
+    const cc=$('cc');cc.style.opacity=c.vis?c.o:0;
+    cc.style.transform=`translate(${c.x-10}px,${c.y-10}px) rotate(${c.rot}deg) scale(${c.sx},${c.sy})`;
+    const bl2=(t%2.7)<.12;const ey=bl2?.15:Math.min(c.eye,1);
+    $('eyes').setAttribute('transform',`translate(${c.lx} ${15.5*(1-ey)}) scale(${c.eye>1?c.eye:1} ${ey*(c.eye>1?c.eye:1)})`);
+  }
+
+{{S6}}
+}
+window.render=render;render(0);
+window.measure=()=>[...document.querySelectorAll('.ln,#l6b,#l6a,#toast,#cnt,#ban')].map(e=>[e.id||e.textContent.slice(0,14),Math.round(e.getBoundingClientRect().width),Math.round(e.getBoundingClientRect().left)]);
+</script>
+</body>
+</html>
