@@ -6,6 +6,9 @@
   "caption_instagram": "Hədiyyən var, saytın yox?\nSürprizi biz hazırlayaq 🎁\n\n#keşfet #kesfet #baku #azerbaycan #biznes #sayt #sahibkar #webdizayn #hədiyyə",
   "caption_tiktok": "Hədiyyən var, saytın yox?\nSürprizi biz hazırlayaq 🎁\n\n#keşfet #kesfet #fyp #baku #azerbaycan #biznes #sayt #sahibkar #webdizayn #hədiyyə",
   "cover_ms": 1000,
-  "tiktok_scheduled_in_metricool": false,
-  "instagram_published": false
+  "tiktok_scheduled_in_metricool": true,
+  "instagram_published": true,
+  "tiktok_metricool_id": 455382899,
+  "instagram_permalink": "https://www.instagram.com/reel/DgkXkeqhsHS/",
+  "note": "Token refreshed 2026-12-05 17:11 Baku (via device_stage_files/commit_files)."
 }
