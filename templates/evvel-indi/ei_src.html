@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<style>
+{{CSS_BASE}}
+.hl{font-size:94px}
+.sub{top:470px}
+#tilt{position:absolute;left:315px;top:640px;width:450px;height:880px;transform-origin:225px 440px}
+.body{position:absolute;left:0;top:0;width:450px;height:880px;border-radius:62px;background:#0B0B12;border:3px solid #3A3A4F;box-sizing:border-box;box-shadow:0 40px 120px rgba(0,0,0,.7)}
+.scr{position:absolute;left:12px;top:12px;width:426px;height:856px;border-radius:50px;overflow:hidden;background:#12121B}
+#nw{position:absolute;left:0;top:0;width:426px;height:856px;background:#FFF6F8;font-family:'Poppins',sans-serif;color:#3A1F2B;overflow:hidden}
+#sc{position:absolute;left:0;top:0;width:426px;height:1700px}
+#bar{position:absolute;left:0;top:0;width:426px;height:94px;background:#FFF6F8;z-index:3;box-shadow:0 6px 16px rgba(58,31,43,.06)}
+.stt{position:absolute;left:40px;top:14px;font-size:17px;font-weight:600}
+.ub{position:absolute;left:22px;top:44px;width:382px;height:40px;border-radius:20px;font-size:18px;font-weight:600;line-height:40px;text-align:center;white-space:nowrap}
+#sc .brand{position:absolute;left:24px;top:102px;font-family:'Lora',serif;font-weight:700;font-size:31px;white-space:nowrap;display:flex;align-items:center;gap:10px}
+#sc .logo{width:42px;height:42px;border-radius:13px;background:#E0457B;display:inline-block;position:relative;overflow:hidden}
+#sc .menu{position:absolute;right:28px;top:110px;width:34px;height:26px;border-top:4px solid #3A1F2B;border-bottom:4px solid #3A1F2B;box-sizing:border-box}
+#sc .menu:after{content:'';position:absolute;left:0;top:7px;width:34px;height:4px;background:#3A1F2B}
+#sc .hero{position:absolute;left:16px;top:166px;width:394px;height:270px;border-radius:24px;background:linear-gradient(165deg,#FFE3EC,#F7A8C0);overflow:hidden}
+#sc .ht{position:absolute;left:24px;top:22px;font-family:'Lora',serif;font-weight:700;font-size:33px;line-height:1.12;z-index:2}
+#sc .hs{position:absolute;left:26px;top:112px;font-size:17px;font-weight:600;color:#B02E5E;z-index:2}
+#sc .tag{position:absolute;left:24px;top:200px;height:44px;padding:0 20px;border-radius:22px;background:#3A1F2B;color:#fff;font-size:20px;font-weight:700;line-height:44px;z-index:2}
+#sc .st{position:absolute;left:24px;font-family:'Lora',serif;font-weight:700;font-size:27px}
+#sc .sa{position:absolute;right:26px;font-size:17px;font-weight:600;color:#B02E5E}
+#sc .card{position:absolute;width:190px;height:230px;border-radius:20px;background:#fff;border:2px solid #F6D9E3;box-sizing:border-box}
+#sc .card .im{position:absolute;left:10px;top:10px;width:166px;height:116px;border-radius:14px;background:#FDEEF3;overflow:hidden}
+#sc .card .nm{position:absolute;left:16px;top:138px;font-size:20px;font-weight:500;color:#8C6574;white-space:nowrap}
+#sc .card .pr{position:absolute;left:16px;top:170px;font-size:27px;font-weight:700;color:#E0457B}
+#sc .card .hr{position:absolute;right:16px;top:178px;width:30px;height:28px}
+#sc .chip{position:absolute;top:1056px;width:122px;height:50px;border-radius:25px;border:2px solid #F0C4D3;box-sizing:border-box;background:#fff;font-size:20px;font-weight:700;text-align:center;line-height:46px}
+#sc .btn{position:absolute;left:16px;top:1130px;width:394px;height:66px;border-radius:33px;background:#3A1F2B;color:#fff;font-size:26px;font-weight:700;text-align:center;line-height:66px}
+#sc .ct{position:absolute;top:1212px;height:48px;width:192px;border-radius:24px;box-sizing:border-box;font-size:19px;font-weight:700;line-height:48px;text-align:center;white-space:nowrap}
+#sc .map{position:absolute;left:16px;top:1290px;width:394px;height:270px;border-radius:22px;overflow:hidden;background:#F1EAE4}
+#sc .pc{position:absolute;left:96px;top:186px;height:52px;padding:0 18px;border-radius:16px;background:#fff;box-shadow:0 6px 18px rgba(58,31,43,.18);font-size:18px;font-weight:700;line-height:52px;white-space:nowrap;opacity:0}
+#sc .ft{position:absolute;left:0;top:1590px;width:426px;height:110px;background:#3A1F2B;color:#F7D3DF;font-size:16px;font-weight:600;text-align:center;padding-top:26px;box-sizing:border-box;line-height:1.6}
+#old{z-index:4;position:absolute;left:0;top:0;width:426px;height:856px;background:#D6D6D6;font-family:'DejaVu Serif',serif;color:#111;overflow:hidden}
+#old .ob{position:absolute;left:0;top:0;width:426px;height:94px;background:#BDBDBD}
+#old .ou{position:absolute;left:22px;top:44px;width:382px;height:40px;background:#EDEDED;border:1px solid #8E8E8E;font-family:'DejaVu Sans',sans-serif;font-size:17px;line-height:40px;color:#666;text-align:center}
+#old .ot{position:absolute;left:0;top:108px;width:426px;text-align:center;font-size:40px;font-weight:700;color:#1A1ACC;text-decoration:underline}
+#old .mq{position:absolute;left:0;top:166px;white-space:nowrap;font-size:22px;font-weight:700;color:#D00000}
+#old .im{position:absolute;left:16px;top:210px;width:394px;height:210px;background:#F4F4F4;border:2px inset #9A9A9A;box-sizing:border-box}
+#old .im span{position:absolute;left:16px;top:14px;font-family:'DejaVu Sans',sans-serif;font-size:15px;color:#777;display:flex;gap:8px;align-items:center}
+#old .tx{position:absolute;left:18px;top:440px;width:390px;font-size:17px;line-height:1.5}
+#old .lk{position:absolute;left:18px;top:522px;font-size:17px;color:#1A1ACC;text-decoration:underline}
+#old .uc{position:absolute;left:16px;top:580px;width:394px;height:64px;background:repeating-linear-gradient(-45deg,#F2C200 0 22px,#1A1A1A 22px 44px);}
+#old .uc b{position:absolute;left:84px;top:14px;width:226px;height:36px;background:#F2C200;font-family:'DejaVu Sans',sans-serif;font-size:17px;line-height:36px;text-align:center;color:#111}
+#old .cp{position:absolute;left:0;top:676px;width:426px;text-align:center;font-size:14px;color:#666;line-height:1.6}
+#wvb{z-index:6;position:absolute;left:0;top:0;width:426px;height:150px;opacity:0;background:linear-gradient(0deg,rgba(200,255,46,0),rgba(200,255,46,.4) 70%,rgba(200,255,46,.0))}
+#wvl{z-index:6;position:absolute;left:-10px;top:0;width:446px;height:12px;border-radius:6px;background:#C8FF2E;box-shadow:0 0 34px #C8FF2E;opacity:0}
+#hdl{z-index:7;position:absolute;left:300px;top:0;width:64px;height:64px;border-radius:32px;background:#C8FF2E;border:4px solid #07070C;box-sizing:border-box;opacity:0;box-shadow:0 8px 24px rgba(0,0,0,.4)}
+#toast{position:absolute;left:140px;top:1566px;width:800px;height:84px;border-radius:42px;background:#C8FF2E;color:#07070C;font-size:36px;text-align:center;line-height:84px;opacity:0;box-shadow:0 20px 60px rgba(0,0,0,.5);white-space:nowrap}
+#lbl{position:absolute;left:0;top:1716px;width:1080px;text-align:center}
+#lbl span{display:inline-flex;align-items:center;gap:16px;height:76px;padding:0 34px;border-radius:38px;background:#12121B;border:3px solid #3A3A4F;font-size:34px;color:#F5F5FA;letter-spacing:-0.01em}
+#lbl span i{width:16px;height:16px;border-radius:8px;background:#C8FF2E;box-shadow:0 0 14px #C8FF2E}
+#lbl span em{font-style:normal;color:#C8FF2E}
+.bbl{position:absolute;left:26px;width:282px;border-radius:26px;padding:18px 22px;font-family:'Poppins',sans-serif;font-weight:600;font-size:27px;line-height:1.25;opacity:0;box-shadow:0 14px 40px rgba(0,0,0,.45);white-space:nowrap;box-sizing:border-box}
+#wah{position:absolute;left:30px;top:1040px;font-size:30px;color:#A9A9C2;opacity:0;display:flex;align-items:center;gap:12px}
+#wah b{width:34px;height:34px;border-radius:17px;background:#25D366;display:inline-block}
+#ov{position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:visible}
+#cc{position:absolute;left:0;top:0;width:134px;height:185px;transform-origin:10px 10px;opacity:0;filter:drop-shadow(0 10px 18px rgba(0,0,0,.5))}
+{{CSS_S67}}
+#l6a{font-size:120px}
+</style>
+</head>
+<body>
+<div id="stage"><div id="world">
+  <div id="dotsWrap"><div id="dots"></div></div>
+  <div class="glow" id="g1"></div><div class="glow" id="g2"></div>
+  <div class="full" id="sMain">
+    <div class="hl" id="h0"><span class="ln" id="h0a">Saytın hələ də</span><span class="ln lime" id="h0b">belədir?</span></div>
+    <div class="sub" id="sub0">Gəl, təzədən quraq.</div>
+    <div class="hl" id="x0"><span class="ln" id="x0a">Şəkil yox,</span><span class="ln lime" id="x0b">qiymət də yox.</span></div>
+    <div class="hl" id="x1"><span class="ln" id="x1a">Bir toxunuş —</span><span class="ln lime" id="x1b">tamam yeni sayt.</span></div>
+    <div class="hl" id="x2"><span class="ln" id="x2a">Hər buket</span><span class="ln lime" id="x2b">qiyməti ilə.</span></div>
+    <div class="hl" id="x3"><span class="ln" id="x3a">Çatdırılma saatı</span><span class="ln lime" id="x3b">bir kliklə.</span></div>
+    <div class="hl" id="x4"><span class="ln" id="x4a">Sifariş birbaşa</span><span class="ln lime" id="x4b">WhatsApp-a gəlir.</span></div>
+    <div class="hl" id="x5"><span class="ln" id="x5a">Müştəri yolu</span><span class="ln lime" id="x5b">xəritədə tapır.</span></div>
+    <div class="hl" id="x6"><span class="ln" id="x6a">Əvvəl belə idi,</span><span class="ln lime" id="x6b">indi belədir.</span></div>
+    <div id="tilt"><div class="body"></div>
+      <div class="scr">
+        <div id="nw"><div id="sc"></div><div id="bar"><div class="stt">18:00</div><div class="ub" id="ub" style="background:#F9E1E9;color:#8C6574">gulbagi.az</div></div></div>
+        <div id="old"></div>
+        <div id="wvb"></div><div id="wvl"></div>
+        <svg id="hdl" viewBox="0 0 64 64"><path d="M32 12 L22 24 H42Z M32 52 L22 40 H42Z" fill="#07070C" transform="translate(-4 -4)"/></svg>
+      </div>
+    </div>
+    <div id="wah"><b></b>WhatsApp</div>
+    <div class="bbl" id="m1" style="top:1096px;background:#F5F5FA;color:#1F1F2B">Yeni sifariş:<br>Pion · 18:00</div>
+    <div id="toast">Sifariş göndərildi ✓</div>
+    <svg id="ov" viewBox="0 0 1080 1920"><g id="fxg" stroke-linecap="round"></g></svg>
+    <svg id="cc" viewBox="-4 -4 32 44"><g id="ccb"><polygon points="0,0 0,29 8,22 14,35 19,33 13,20 23,20" fill="#F5F5FA" stroke="#07070C" stroke-width="1.6" stroke-linejoin="round"/>
+      <g id="eyes"><ellipse cx="4.6" cy="14.2" rx="2" ry="2.8" fill="#07070C"/><ellipse cx="9.8" cy="16.8" rx="2" ry="2.8" fill="#07070C"/><circle cx="5.2" cy="13.2" r=".7" fill="#fff"/><circle cx="10.4" cy="15.8" r=".7" fill="#fff"/></g></g></svg>
+  </div>
+{{HTML_S67}}
+  <div id="lbl"><span><i></i>Sayt hazırlayırıq · <em>@buildwave.dev</em></span></div>
+  <div class="full" id="flashL"></div>
+</div>
+<div class="full" id="vig"></div>
+<canvas id="grain" width="540" height="960"></canvas>
+</div>
+<script>
+{{HELPERS}}
+const SX=327,SY=652;
+function FLW(x,y,r,col,ctr,n=6,rot=0){let s='';for(let k=0;k<n;k++){const a=rot+k*360/n;s+=`<ellipse cx="${x}" cy="${y-r*.62}" rx="${r*.42}" ry="${r*.62}" fill="${col}" stroke="#3A1F2B" stroke-width="2.4" transform="rotate(${a} ${x} ${y})"/>`}
+  return s+`<circle cx="${x}" cy="${y}" r="${r*.34}" fill="${ctr}" stroke="#3A1F2B" stroke-width="2.4"/>`}
+function ROSE(x,y,r,col){return `<circle cx="${x}" cy="${y}" r="${r}" fill="${col}" stroke="#3A1F2B" stroke-width="2.6"/><path d="M${x-r*.55} ${y} q${r*.55} ${-r*.7} ${r*1.1} 0 q${-r*.55} ${r*.6} ${-r*.9} ${r*.1} M${x-r*.2} ${y-r*.15} q${r*.3} ${-r*.3} ${r*.5} 0" fill="none" stroke="#3A1F2B" stroke-width="2.2"/>`}
+function TULIP(x,y,r,col){return `<path d="M${x-r*.8} ${y-r*.7} L${x-r*.4} ${y-r*.2} L${x} ${y-r*.9} L${x+r*.4} ${y-r*.2} L${x+r*.8} ${y-r*.7} C${x+r*.9} ${y+r*.6} ${x+r*.3} ${y+r*.8} ${x} ${y+r*.8} C${x-r*.3} ${y+r*.8} ${x-r*.9} ${y+r*.6} ${x-r*.8} ${y-r*.7}Z" fill="${col}" stroke="#3A1F2B" stroke-width="2.6" stroke-linejoin="round"/>`}
+function BOUQ(w,h,sc,kind){const heads={rose:[[-24,-30,'r','#E0457B'],[18,-34,'r','#F06C96'],[-2,-54,'r','#C2295E'],[34,-8,'l'],[-40,-6,'l']],
+  tulip:[[-26,-32,'t','#FF8A3D'],[16,-38,'t','#FFC23D'],[-4,-58,'t','#FF6B6B'],[34,-12,'l'],[-40,-10,'l']],
+  peony:[[-24,-32,'f','#F9B6CB','#FFE07A'],[20,-34,'f','#F48FB1','#FFE07A'],[-2,-56,'f','#FCD2DF','#FFE07A'],[36,-10,'l'],[-40,-8,'l']],
+  mix:[[-26,-30,'r','#E0457B'],[18,-36,'t','#FFC23D'],[-2,-56,'f','#B79CFF','#FFE07A'],[36,-10,'l'],[-40,-8,'l']]}[kind];
+  let s='';heads.forEach(([x,y])=>{s+=`<path d="M0 30 L${x*.9} ${y+8}" stroke="#3E8E4E" stroke-width="4"/>`});
+  heads.forEach(([x,y,k,c,c2])=>{if(k=='l')s+=`<ellipse cx="${x}" cy="${y}" rx="9" ry="20" fill="#5DBB63" stroke="#3A1F2B" stroke-width="2.4" transform="rotate(${x>0?35:-35} ${x} ${y})"/>`;
+    else if(k=='r')s+=ROSE(x,y,17,c);else if(k=='t')s+=TULIP(x,y,17,c);else s+=FLW(x,y,22,c,c2)});
+  s+=`<path d="M-44 0 L44 0 L14 58 L-14 58Z" fill="#E9C9A6" stroke="#3A1F2B" stroke-width="3" stroke-linejoin="round"/><path d="M-12 26 L12 26" stroke="#E0457B" stroke-width="7"/>`;
+  return `<svg width="${w}" height="${h}" viewBox="0 0 166 116" style="position:absolute;left:0;top:0"><g transform="translate(83 ${62}) scale(${sc}) translate(0 -6)">${s}</g></svg>`}
+const LOGOI='<svg width="42" height="42" viewBox="0 0 42 42" style="position:absolute;left:0;top:0"><g transform="translate(21 19)"><ellipse cx="0" cy="-6" rx="5" ry="7" fill="#fff"/><ellipse cx="0" cy="-6" rx="5" ry="7" fill="#fff" transform="rotate(72)"/><ellipse cx="0" cy="-6" rx="5" ry="7" fill="#fff" transform="rotate(144)"/><ellipse cx="0" cy="-6" rx="5" ry="7" fill="#fff" transform="rotate(216)"/><ellipse cx="0" cy="-6" rx="5" ry="7" fill="#fff" transform="rotate(288)"/><circle r="3.6" fill="#FFD23D"/></g><path d="M21 27 V37" stroke="#fff" stroke-width="2.6"/></svg>';
+const HEART=f=>`<svg viewBox="0 0 30 28" width="30" height="28"><path d="M15 26 C4 18 1 13 1 8.5 A6.8 6.8 0 0 1 15 6 A6.8 6.8 0 0 1 29 8.5 C29 13 26 18 15 26Z" fill="${f?'#E0457B':'none'}" stroke="#E0457B" stroke-width="2.6"/></svg>`;
+const PIN='<svg width="16" height="22" viewBox="0 0 16 22" style="vertical-align:-4px;margin-right:6px"><path d="M8 21 C3 14 1 11 1 8 A7 7 0 0 1 15 8 C15 11 13 14 8 21Z" fill="#D9473A"/><circle cx="8" cy="8" r="2.6" fill="#fff"/></svg>';
+const CARDS=[['Qızılgül',25,'rose',16,514],['Lalə',18,'tulip',220,514],['Pion',40,'peony',16,760],['Mix buket',30,'mix',220,760]];
+const MAP=`<svg width="394" height="270" viewBox="0 0 394 270" style="position:absolute;left:0;top:0">
+<rect x="250" y="20" width="120" height="80" rx="14" fill="#CDE8C4"/><path d="M-10 230 C80 200 150 250 240 220 S360 200 410 215" stroke="#BFDDF2" stroke-width="26" fill="none"/>
+<path d="M-10 70 L410 120 M-10 160 L410 140 M120 -10 L90 290 M290 -10 L320 290" stroke="#fff" stroke-width="16" fill="none"/><path d="M-10 70 L410 120" stroke="#FFD9A8" stroke-width="10"/>
+<g id="mpin"><path d="M250 112 C238 96 232 88 232 78 A18 18 0 0 1 268 78 C268 88 262 96 250 112Z" fill="#E0457B" stroke="#3A1F2B" stroke-width="3"/><circle cx="250" cy="78" r="6.5" fill="#fff"/></g><ellipse id="mpsh" cx="250" cy="114" rx="10" ry="3.5" fill="rgba(58,31,43,.25)"/></svg>`;
+function SITE(){return `<div class="brand"><span class="logo">${LOGOI}</span>Gül Bağı</div><div class="menu"></div>
+<div class="hero"><div class="ht">Təzə güllər,<br>qapına 1 saata</div><div class="hs">Bakı üzrə çatdırılma</div><div class="tag">Buketlər</div><div style="position:absolute;left:206px;top:104px;width:190px;height:166px">${BOUQ(190,166,1.12,"mix")}</div></div>
+<div class="st" style="top:466px">Buketlər</div><div class="sa" style="top:474px">hamısı →</div>
+${CARDS.map(([n,p,k,x,y],i)=>`<div class="card" id="cd${i}" style="left:${x}px;top:${y}px"><div class="im">${BOUQ(166,116,.8,k)}</div><div class="nm">${n}</div><div class="pr">${p} ₼</div><div class="hr" id="hr${i}">${HEART(0)}</div></div>`).join('')}
+<div class="st" style="top:1004px">Çatdırılma vaxtı</div>
+${['10:00','14:00','18:00'].map((s,i)=>`<div class="chip" id="ch${i}" style="left:${16+i*136}px">${s}</div>`).join('')}
+<div class="btn" id="BTN">Sifariş et</div>
+<div class="ct" id="WA" style="left:16px;background:#25D366;color:#fff">WhatsApp</div><div class="ct" style="left:218px;background:#fff;border:2px solid #F0C4D3;color:#3A1F2B">Zəng et</div>
+<div class="map">${MAP}<div class="pc" id="pcard">${PIN}Gül Bağı · Nərimanov</div></div>
+<div class="ft">gulbagi.az · hər gün 09:00–21:00<br>Bakı</div>`}
+$('sc').innerHTML=SITE();
+const BROKEN='<svg width="22" height="22" viewBox="0 0 22 22"><rect x="1" y="1" width="20" height="20" fill="#fff" stroke="#999"/><path d="M4 16 L9 10 L12 13 L14 11 L18 16" stroke="#3a3" stroke-width="2" fill="none"/><path d="M14 2 L20 8" stroke="#d00" stroke-width="2"/></svg>';
+$('old').innerHTML=`<div class="ob"><div class="stt" style="font-family:'DejaVu Sans',sans-serif;color:#333">18:00</div><div class="ou">⚠ http://gulbagi.az</div></div>
+<div class="ot">GÜL BAĞI</div><div class="mq" id="mq">*** XOŞ GƏLMİSİNİZ!!! *** XOŞ GƏLMİSİNİZ!!! ***</div>
+<div class="im"><span>${BROKEN}sekil1.jpg</span></div>
+<div class="tx">Bizdə hər cür gül var. Qiymət üçün zəng edin!!!</div>
+<div class="lk">Əlaqə səhifəsi &gt;&gt;</div>
+<div class="uc"><b>Sayt hazırlanır...</b></div>
+<div class="cp">© 2009 Gül Bağı<br>Ən yaxşı görünüş: 800×600</div>`;
+// problem + feature callouts: [label, side, element rect (site coords, screen-y already), start, end, colour]
+const PROB=[['Şəkil yoxdur',-1,[16,210,394,210]],['Qiymət yoxdur',1,[16,438,394,60]],['Düymə yoxdur',-1,[12,514,240,40]]];
+const FEAT=[['Kataloq',-1,[16,114,190,230],6.95,8.15],['Qiymət',1,[236,280,90,40],7.45,8.15],['Çatdırılma',1,[16,354,394,54],8.85,9.85],['Sifariş',-1,[16,428,394,70],10.5,11.3],['Xəritə',1,[16,450,394,270],13.15,14.75]];
+const BC=(x,y,w,h)=>[SX+x+w/2,SY+y+h/2];
+function callout(lab,side,r,t0,t1,col,tc,t){if(t<t0||t>t1)return '';const q=eOB(P(t,t0,.35)),o=1-P(t,t1-.25,.25);const [x,y,w,h]=r;
+  const cy=SY+y+h/2;const ex=side<0?SX-8:SX+426+8;const pw=lab.length*17+54;const cx=side<0?162:918;const lx=side<0?cx+pw/2:cx-pw/2;
+  return `<g opacity="${o}"><rect x="${SX+x-4}" y="${SY+y-4}" width="${w+8}" height="${h+8}" rx="16" fill="none" stroke="${col}" stroke-width="5" stroke-dasharray="14 10" opacity="${eOC(P(t,t0+.1,.3))}"/>
+  <line x1="${lx}" y1="${cy}" x2="${lerp(lx,ex,eOC(P(t,t0,.3)))}" y2="${cy}" stroke="${col}" stroke-width="4" stroke-dasharray="2 10"/><circle cx="${ex}" cy="${cy}" r="${9*q}" fill="${col}"/>
+  <g transform="translate(${cx} ${cy}) scale(${q})"><rect x="${-pw/2}" y="-31" width="${pw}" height="62" rx="31" fill="${col}" stroke="#07070C" stroke-width="4"/>
+  <text x="0" y="10" text-anchor="middle" font-family="Inter Display" font-weight="800" font-size="29" fill="${tc}">${lab}</text></g></g>`}
+function scrollAt(t){let s=0;for(const [a,b,f,g] of T.sc){if(t>=a)s=lerp(f,g,eIO(P(t,a,b-a)))}return s}
+function wipeAt(t){if(t<T.wipe0)return 0;if(t<T.cmp0)return 856*eIO(P(t,T.wipe0,T.wipe1-T.wipe0));if(t<T.cmp2)return lerp(856,430,eIO(P(t,T.cmp0,T.cmp1-T.cmp0)));return lerp(430,856,eIO(P(t,T.cmp2,T.cmp3-T.cmp2)))}
+const R0=[905,1380],R1=[150,1430];
+const SW=(y)=>[SX+250,SY+y];
+// cursor keyframes [arrive time, pos, travel dur, hop height]; h=0 → straight drag
+const KF=[[1.5,R0,.4,380],[3.0,[SX+330,SY+300],.35,160],[3.55,[SX+210,SY+472],.3,110],[4.1,[SX+120,SY+536],.3,110],[4.95,[SX+332,SY+32],.4,200],
+  [6.2,[SX+332,SY+840],1.2,0],[6.45,SW(720),.25,90],[6.95,SW(320),.5,0],[7.45,[SX+290,SY+300],.3,90],[8.15,SW(720),.4,120],[8.8,SW(420),.45,0],
+  [9.2,[SX+348,SY+381],.3,90],[10.5,[SX+213,SY+463],.35,120],[11.4,[SX+112,SY+536],.3,90],[12.1,R0,.4,200],[12.45,SW(760),.3,140],[12.9,SW(620),.45,0],
+  [13.6,[SX+266,SY+556],.3,100],[14.25,R1,.4,200],[14.85,SW(260),.45,200],[15.25,SW(660),.4,0],[15.5,[SX+332,SY+840],.25,90],[16.2,[SX+332,SY+430],.7,0],
+  [16.5,[SX+332,SY+430],.3,0],[17.2,[SX+332,SY+840],.7,0],[17.45,R0,.25,150],[17.9,[-220,1100],.4,200]];
+const TAPS=[3.0,3.55,4.1,7.45,9.2,10.5,11.4,13.6];
+const GRABS=[4.95,15.5];
+const hopv=(t,t0,t1,a,b,h)=>{const p=P(t,t0,t1-t0),e=h?eIO(p):p;return{x:lerp(a[0],b[0],e),y:lerp(a[1],b[1],e)-Math.sin(Math.PI*p)*h,p,dir:h?Math.sign(b[0]-a[0]):0,drag:!h}};
+function curState(t){let x,y,rot=0,sx=1,sy=1,vis=t>=T.curIn&&t<17.9,sc=.9,eye=1,lx=0,m=null;
+  if(t<KF[0][0])m=hopv(t,T.curIn,KF[0][0],[1180,1980],R0,380);
+  else{m={x:KF[KF.length-1][1][0],y:KF[KF.length-1][1][1],p:1};
+    for(let i=1;i<KF.length;i++){const [ta,pa]=KF[i-1],[tb,pb,d,h]=KF[i];if(t<tb){m=t<tb-d?{x:pa[0],y:pa[1],p:1,idle:RESTS.includes(pa)}:hopv(t,tb-d,tb,pa,pb,h);break}}}
+  x=m.x;y=m.y;
+  // while dragging the wipe handle the cursor rides the handle exactly
+  if((t>=T.wipe0&&t<=T.wipe1)||(t>=T.cmp0&&t<=T.cmp3)){x=SX+332;y=SY+Math.min(840,Math.max(32,wipeAt(t)))}
+  if(m.p<1&&!m.drag){sy=1+.18*Math.sin(Math.PI*m.p);sx=1/sy;rot=Math.sin(Math.PI*m.p)*(m.dir>0?14:m.dir<0?-14:0)}
+  if(m.drag&&m.p<1){sy=.9;sx=1.08;eye=1.15}
+  for(const c of [1.5,12.1,14.25,...TAPS,...GRABS]){if(t>=c&&t<c+.2){const k2=Math.sin(Math.PI*(t-c)/.2);sy*=1-.3*k2;sx*=1+.22*k2}}
+  [T.wipe1+.05,T.cmp3+.02].forEach(w=>{const q=P(t,w,.38);if(q>0&&q<1){y-=70*Math.sin(Math.PI*q);rot=-12*Math.sin(Math.PI*q);eye=1.25}});
+  if(t>=1.6&&t<2.9){lx=Math.sin(t*5)*1.6;eye=1.15}
+  if(m.idle){y+=Math.sin(t*6)*5;rot+=Math.sin(t*2.6)*7;lx=x>540?-1.4:1.4}
+  return{x,y,rot,sx:sx*sc,sy:sy*sc,vis,eye,lx}}
+const RESTS=[R0,R1];
+{{GRAIN}}
+const SH2=[[T.hookA+.05,6],...T.prob.map(f=>[f,7]),[T.wipe1,10],[T.btn,6],[T.pintap,5],[T.cmp3,8],[T.drop,22],[T.t6b,14],[T.tile,10],[T.click2,10]];
+const H=['x0','x1','x2','x3','x4','x5','x6'];
+function star(x,y,r,a){let d=`M${x} ${y-r}`;for(let k=0;k<4;k++){const a2=(k+1)*Math.PI/2;d+=` Q${x} ${y} ${x+Math.sin(a2)*r} ${y-Math.cos(a2)*r}`}
+  return `<path d="${d}" fill="#C8FF2E" stroke="none" transform="rotate(${a} ${x} ${y})"/>`}
+const GLN=[[SX+70,SY+200],[SX+360,SY+260],[SX+120,SY+520],[SX+330,SY+640],[SX+210,SY+800]];
+function render(t){
+  $('dots').style.transform=`translate(${-t*12}px,${-t*20}px)`;
+  $('g1').style.transform=`translate(${Math.sin(t*.5)*70}px,${Math.cos(t*.4)*60}px)`;$('g2').style.transform=`translate(${Math.cos(t*.45)*70}px,${Math.sin(t*.35)*70}px)`;
+  let sx=0,sy=0;for(const [t0,a] of SH2){const d=t-t0;if(d>0&&d<.35){const k=Math.pow(1-d/.35,2);sx+=Math.sin(d*97)*a*k;sy+=Math.cos(d*83)*a*.6*k}}
+  $('world').style.transform=`translate(${sx}px,${sy}px)`;grain(Math.round(t*60));
+  let fl=0;for(const [t0,a] of [[T.drop,.38],[T.t6b,.2],[T.wipe1,.1]]){const d=t-t0;if(d>=0&&d<.35)fl=Math.max(fl,a*(1-d/.35))}$('flashL').style.opacity=fl;
+  {const lb=$('lbl');const o=1-P(t,T.tile-.1,.3);lb.style.opacity=o;lb.style.display=o>0?'block':'none'}
+  if(show('sMain',t,0,18.1)){
+    hline($('h0a'),t,T.hookA,T.hookOut,.14);hline($('h0b'),t,T.hookB,T.hookOut,.16);
+    if(t<.12){$('h0a').style.opacity=1;$('h0a').style.filter='';$('h0a').style.transform='scale(1)'}
+    H.forEach((id,i)=>{hline($(id+'a'),t,T.hA[i],T.hOut[i],.4);hline($(id+'b'),t,T.hA[i]+.15,T.hOut[i],.4)});
+    const sb=$('sub0');if(t<T.sub||t>2.7)sb.style.opacity=0;else{const p=eOC(P(t,T.sub,.4)),q=eIO(P(t,2.4,.3));sb.style.opacity=p*(1-q);sb.style.transform=`translateY(${(1-p)*24-q*40}px)`}
+    let fx='';
+    // phone: visible from frame 0, gentle settle
+    let rs=1;{const q=P(t,T.wipe1,.35);if(q>0&&q<1)rs+=.035*Math.sin(Math.PI*q)}{const q=P(t,T.cmp3,.35);if(q>0&&q<1)rs+=.03*Math.sin(Math.PI*q)}
+    const en=eOC(P(t,0,.5)),fo=eIC(P(t,T.outro0,.45));
+    const tl=$('tilt');tl.style.opacity=1-fo;
+    // the old site shakes a little when a problem gets flagged
+    let shx=0;T.prob.forEach(p=>{const d=t-p;if(d>0&&d<.3)shx+=Math.sin(d*90)*8*(1-d/.3)});
+    tl.style.transform=`translate(${shx}px,${fo*80}px) scale(${lerp(.96,1,en)*rs*(1-.1*fo)})`;
+    // scroll + wipe
+    const s=scrollAt(t);$('sc').style.transform=`translateY(${-s}px)`;
+    const L=wipeAt(t);const od=$('old');od.style.display=L>=855.5?'none':'block';od.style.clipPath=`inset(${L}px 0 0 0)`;
+    $('mq').style.transform=`translateX(${-((t*120)%300)}px)`;
+    od.style.filter=(Math.floor(t*60)%37<2&&t<T.wipe0)?'contrast(1.3) brightness(1.1)':'';
+    const mv=(t>=T.wipe0-.1&&t<T.wipe1+.25)||(t>=T.cmp0-.1&&t<T.cmp3+.25);
+    const wo=mv?Math.min(P(t,(t<T.cmp0-.2?T.wipe0:T.cmp0)-.1,.12),1-P(t,(t<T.cmp0-.2?T.wipe1:T.cmp3),.25)):0;
+    $('wvb').style.opacity=wo;$('wvl').style.opacity=wo;
+    const goingUp=t>=T.cmp0&&t<T.cmp2;
+    $('wvb').style.transform=goingUp?`translateY(${L}px) scaleY(-1)`:`translateY(${L-150}px)`;$('wvl').style.transform=`translateY(${L-6}px)`;
+    const hd=$('hdl');const hv=(t>=4.75&&t<T.wipe1+.25)||(t>=15.3&&t<T.cmp3+.25);
+    const ho=hv?Math.min(P(t,t<10?4.75:15.3,.2),1-P(t,t<10?T.wipe1:T.cmp3,.25)):0;hd.style.opacity=ho;
+    hd.style.transform=`translateY(${Math.min(820,Math.max(0,L-32))}px) scale(${lerp(.4,1,eOB(clamp(ho)))})`;
+    if(t>=T.wipe0&&t<T.wipe1)fx+='';
+    // problem callouts (red) on the old site
+    PROB.forEach(([lab,side,r],k)=>{fx+=callout(lab,side,r,T.prob[k],4.95,'#FF4D5E','#07070C',t)});
+    // feature callouts (lime) on the new site
+    FEAT.forEach(([lab,side,r,a,b])=>{fx+=callout(lab,side,r,a,b,'#C8FF2E','#07070C',t)});
+    // compare labels
+    if(t>=15.75&&t<16.75){fx+=callout('İndi',-1,[16,160,394,150],15.75,16.75,'#C8FF2E','#07070C',t);fx+=callout('Əvvəl',1,[16,580,394,64],15.85,16.75,'#FF4D5E','#07070C',t)}
+    // heart, chip, button, whatsapp, pin
+    $('hr1').innerHTML=HEART(t>=T.heart);{const q=t>=T.heart&&t<T.heart+.35?Math.sin(Math.PI*P(t,T.heart,.35)):0;$('hr1').style.transform=`scale(${1+.5*q})`}
+    $('cd1').style.boxShadow=t>=T.heart&&t<8.3?'0 0 0 3px #E0457B':'none';
+    [0,1,2].forEach(i=>{const c=$('ch'+i);const on=i==2&&t>=T.chip;c.style.background=on?'#E0457B':'#fff';c.style.color=on?'#fff':'#3A1F2B';c.style.borderColor=on?'#E0457B':'#F0C4D3';
+      const q=on&&t<T.chip+.25?Math.sin(Math.PI*P(t,T.chip,.25)):0;c.style.transform=`scale(${1-.07*q})`});
+    const bt=$('BTN');{const on=t>=T.btn&&t<14.85;bt.style.background=on?'#E0457B':'#3A1F2B';bt.textContent=on?'Göndərildi ✓':'Sifariş et';
+      const q=t>=T.btn&&t<T.btn+.25?Math.sin(Math.PI*P(t,T.btn,.25)):0;bt.style.transform=`scale(${1-.06*q})`}
+    const ts=$('toast');pop(ts,t,T.toast,{d:.45,y:30,s:.7});if(t>T.wa-.25)ts.style.opacity=(+ts.style.opacity)*(1-P(t,T.wa-.25,.3));
+    {const w=$('WA');const q=t>=T.wa&&t<T.wa+.3?Math.sin(Math.PI*P(t,T.wa,.3)):0;w.style.transform=`scale(${1-.08*q})`;w.style.boxShadow=t>=T.wa&&t<T.hOut[4]?'0 0 0 4px rgba(37,211,102,.45)':'none'}
+    const co=1-P(t,T.hOut[4]-.2,.3);
+    pop($('wah'),t,T.wa+.05,{d:.4,y:20,s:.8});$('wah').style.opacity=(+$('wah').style.opacity)*co;
+    pop($('m1'),t,T.msg1,{d:.45,y:30,s:.6,x:-40});$('m1').style.opacity=(+$('m1').style.opacity)*co;
+    {const pq=P(t,T.pin,.45);const pn=document.getElementById('mpin');pn.setAttribute('transform',t<T.pin?'translate(0 -200)':`translate(0 ${-200*(1-eOB(pq))*(pq<1?1:0)})`);
+      const tq=t>=T.pintap&&t<T.pintap+.3?Math.sin(Math.PI*P(t,T.pintap,.3)):0;if(tq)pn.setAttribute('transform',`translate(250 112) scale(${1+.25*tq}) translate(-250 -112)`);
+      $('mpsh').setAttribute('opacity',eOC(pq));pop($('pcard'),t,T.pintap+.08,{d:.45,y:16,s:.7})}
+    // fx
+    if(t>=T.wipe1&&t<T.wipe1+.6)fx+=lines(540,1080,12,260,50,P(t,T.wipe1,.6),'#C8FF2E',6);
+    [0,1,2,3,4].forEach(k=>{for(const g0 of [T.wipe1+.1,T.cmp3+.05]){const g2=g0+k*.18;if(t>=g2&&t<g2+.7){const q=P(t,g2,.7);fx+=star(GLN[k][0],GLN[k][1],46*Math.sin(Math.PI*q),q*90)}}});
+    TAPS.forEach(w=>{if(t>=w&&t<w+.45){const kf=KF.find(k=>k[0]==w);fx+=lines(kf[1][0],kf[1][1],8,30,24,P(t,w,.45),w<5?'#FF4D5E':'#C8FF2E',5)}});
+    $('fxg').innerHTML=fx;
+    const c=curState(t);const cc=$('cc');cc.style.opacity=c.vis?1:0;
+    cc.style.transform=`translate(${c.x-10}px,${c.y-10}px) rotate(${c.rot}deg) scale(${c.sx},${c.sy})`;
+    const bl2=(t%2.7)<.12;const ey=bl2?.15:Math.min(c.eye,1);
+    $('eyes').setAttribute('transform',`translate(${c.lx} ${15.5*(1-ey)}) scale(${c.eye>1?c.eye:1} ${ey*(c.eye>1?c.eye:1)})`);
+  }
+{{S6}}
+}
+window.render=render;render(0);
+window.measure=()=>[...document.querySelectorAll('.ln,#l6b,#l6a,#toast,#lbl span,.bbl')].map(e=>[e.id||e.textContent.slice(0,14),Math.round(e.getBoundingClientRect().width),Math.round(e.getBoundingClientRect().left)]);
+</script>
+</body>
+</html>
