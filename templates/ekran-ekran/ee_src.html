@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<style>
+{{CSS_BASE}}
+.hl{font-size:94px}
+.sub{top:470px}
+.dw{position:absolute;left:0;top:0;width:0;height:0}
+.dev{position:absolute}
+.dbody{position:absolute;left:0;top:0;width:100%;height:100%;background:#0B0B12;border:3px solid #3A3A4F;box-sizing:border-box;box-shadow:0 40px 120px rgba(0,0,0,.7)}
+.dcam{position:absolute;width:10px;height:10px;border-radius:5px;background:#2B2B3A}
+.dscr{position:absolute;overflow:hidden;background:#FBF6EC}
+.site{position:absolute;left:0;top:64px;height:1700px;font-family:'Poppins',sans-serif;color:#1F3D2E}
+.durl{position:absolute;left:0;top:0;height:64px;background:#EFE8DA;z-index:6;box-shadow:0 6px 16px rgba(31,61,46,.08)}
+.durl .tl{position:absolute;top:26px;width:13px;height:13px;border-radius:7px}
+.durl .up{position:absolute;top:12px;height:40px;border-radius:20px;background:#FBF6EC;font-size:18px;font-weight:600;line-height:40px;text-align:center;white-space:nowrap;color:#5A6B5F}
+.site .lg{position:absolute;top:12px;display:flex;align-items:center;gap:10px;font-family:'Lora',serif;font-weight:700;font-size:26px;white-space:nowrap}
+.site .lgi{width:40px;height:40px;border-radius:12px;background:#2F6B4F;position:relative}
+.site .lk{position:absolute;top:22px;font-size:17px;font-weight:600;white-space:nowrap;color:#3E5A4A;display:flex;gap:26px}
+.site .nb{position:absolute;top:14px;height:38px;padding:0 20px;border-radius:19px;background:#E39B3B;color:#fff;font-size:16px;font-weight:700;line-height:38px;white-space:nowrap}
+.site .hb{position:absolute;top:20px;width:32px;height:24px;border-top:4px solid #1F3D2E;border-bottom:4px solid #1F3D2E;box-sizing:border-box}
+.site .hb:after{content:'';position:absolute;left:0;top:6px;width:32px;height:4px;background:#1F3D2E}
+.site .hr{position:absolute;border-radius:22px;overflow:hidden;color:#fff}
+.site .hr .hbg{position:absolute;left:0;top:0;width:100%;height:100%}
+.site .hr .hsh{position:absolute;left:0;top:0;width:100%;height:100%;background:linear-gradient(90deg,rgba(18,40,30,.72),rgba(18,40,30,.15) 70%,rgba(18,40,30,0))}
+.site .ht{position:absolute;font-family:'Lora',serif;font-weight:700;line-height:1.1;white-space:nowrap}
+.site .hs{position:absolute;font-size:18px;font-weight:600;color:#FFD9A0;white-space:nowrap}
+.site .hp{position:absolute;height:44px;padding:0 22px;border-radius:22px;background:#E39B3B;color:#fff;font-size:19px;font-weight:700;line-height:44px;white-space:nowrap}
+.site .cd{position:absolute;border-radius:18px;background:#fff;border:2px solid #E6DDCB;box-sizing:border-box;overflow:hidden}
+.site .cd .cph{position:absolute;left:0;top:0;width:100%}
+.site .cd .cn{position:absolute;left:16px;font-size:20px;font-weight:600;white-space:nowrap}
+.site .cd .cp{position:absolute;left:16px;font-size:19px;font-weight:700;color:#D4842A;white-space:nowrap}
+.site .cd .cp span{font-weight:500;color:#8A8F86;font-size:16px}
+.site .rt{position:absolute;left:18px;top:368px;font-family:'Lora',serif;font-weight:700;font-size:28px}
+.site .px{position:absolute;left:14px;top:1000px;width:388px}
+.site .px .st{position:absolute;left:4px;top:0;font-family:'Lora',serif;font-weight:700;font-size:26px}
+.site .chip{position:absolute;top:44px;width:120px;height:50px;border-radius:25px;border:2px solid #D9D0BE;box-sizing:border-box;background:#fff;font-size:19px;font-weight:700;text-align:center;line-height:46px}
+.site .btn{position:absolute;left:0;top:112px;width:388px;height:66px;border-radius:33px;background:#E39B3B;color:#fff;font-size:26px;font-weight:700;text-align:center;line-height:66px;white-space:nowrap}
+.site .ct{position:absolute;top:194px;height:50px;width:190px;border-radius:25px;box-sizing:border-box;font-size:19px;font-weight:700;line-height:50px;text-align:center;white-space:nowrap}
+.site .map{position:absolute;left:0;top:264px;width:388px;height:250px;border-radius:22px;overflow:hidden;background:#E7EEE4}
+.site .pc{position:absolute;left:70px;top:176px;height:52px;padding:0 18px;border-radius:16px;background:#fff;box-shadow:0 6px 18px rgba(31,61,46,.22);font-size:18px;font-weight:700;line-height:52px;white-space:nowrap;opacity:0}
+.site .ft{position:absolute;left:-14px;top:534px;width:416px;height:110px;background:#1F3D2E;color:#BFD3C4;font-size:16px;font-weight:600;text-align:center;padding-top:26px;box-sizing:border-box;line-height:1.6}
+#dimp{position:absolute;left:0;width:1080px;text-align:center}
+#dimp span{display:inline-flex;align-items:center;gap:14px;height:64px;padding:0 28px;border-radius:32px;background:#1E1E2B;border:3px solid #7B61FF;font-size:30px;color:#F5F5FA;white-space:nowrap}
+#dimp span em{font-style:normal;color:#C8FF2E}
+#toast{position:absolute;left:115px;top:1566px;width:850px;height:84px;border-radius:42px;background:#C8FF2E;color:#07070C;font-size:34px;text-align:center;line-height:84px;opacity:0;box-shadow:0 20px 60px rgba(0,0,0,.5);white-space:nowrap}
+#lbl{position:absolute;left:0;top:1716px;width:1080px;text-align:center}
+#lbl span{display:inline-flex;align-items:center;gap:16px;height:76px;padding:0 34px;border-radius:38px;background:#12121B;border:3px solid #3A3A4F;font-size:34px;color:#F5F5FA;letter-spacing:-0.01em}
+#lbl span i{width:16px;height:16px;border-radius:8px;background:#C8FF2E;box-shadow:0 0 14px #C8FF2E}
+#lbl span em{font-style:normal;color:#C8FF2E}
+.bbl{position:absolute;left:784px;width:284px;border-radius:26px;padding:18px 22px;font-family:'Poppins',sans-serif;font-weight:600;font-size:25px;line-height:1.25;opacity:0;box-shadow:0 14px 40px rgba(0,0,0,.45);white-space:nowrap;box-sizing:border-box}
+#wah{position:absolute;left:792px;top:1070px;font-size:30px;color:#A9A9C2;opacity:0;display:flex;align-items:center;gap:12px}
+#wah b{width:34px;height:34px;border-radius:17px;background:#25D366;display:inline-block}
+#ov{position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:visible}
+#cc{position:absolute;left:0;top:0;width:134px;height:185px;transform-origin:10px 10px;opacity:0;filter:drop-shadow(0 10px 18px rgba(0,0,0,.5))}
+{{CSS_S67}}
+#l6a{font-size:120px}
+#l6b,#l6s{font-size:140px}
+</style>
+</head>
+<body>
+<div id="stage"><div id="world">
+  <div id="dotsWrap"><div id="dots"></div></div>
+  <div class="glow" id="g1"></div><div class="glow" id="g2"></div>
+  <div class="full" id="sMain">
+    <div class="hl" id="h0"><span class="ln" id="h0a">Saytın telefonda</span><span class="ln lime" id="h0b">necə görünür?</span></div>
+    <div class="sub" id="sub0">Gəl, yoxlayaq.</div>
+    <div class="hl" id="x0"><span class="ln" id="x0a">Kompda — əla.</span><span class="ln lime" id="x0b">Bəs telefonda?</span></div>
+    <div class="hl" id="x1"><span class="ln" id="x1a">Planşetdə də</span><span class="ln lime" id="x1b">hər şey yerində.</span></div>
+    <div class="hl" id="x2"><span class="ln" id="x2a">Telefonda da</span><span class="ln lime" id="x2b">rahat oxunur.</span></div>
+    <div class="hl" id="x3"><span class="ln" id="x3a">Otağını seç,</span><span class="ln lime" id="x3b">qiyməti gör.</span></div>
+    <div class="hl" id="x4"><span class="ln" id="x4a">Bir toxunuşla</span><span class="ln lime" id="x4b">rezerv et.</span></div>
+    <div class="hl" id="x5"><span class="ln" id="x5a">Sual var?</span><span class="ln lime" id="x5b">WhatsApp-a yaz.</span></div>
+    <div class="hl" id="x6"><span class="ln" id="x6a">Yolu da</span><span class="ln lime" id="x6b">xəritədə tap.</span></div>
+    <div class="hl" id="x7"><span class="ln" id="x7a">Hər ekranda</span><span class="ln lime" id="x7b">eyni sayt.</span></div>
+    <div id="devs"></div>
+    <div id="dimp"><span id="dimt"></span></div>
+    <div id="wah"><b></b>WhatsApp</div>
+    <div class="bbl" id="m1" style="top:1130px;background:#F5F5FA;color:#1F1F2B">Salam! Səhər<br>yeməyi də var?</div>
+    <div id="toast">Rezerv edildi ✓ Cümə–Bazar</div>
+    <svg id="ov" viewBox="0 0 1080 1920"><path id="twv" d="M70 1400 Q 160 1350 250 1400 T 430 1400 T 610 1400 T 790 1400 T 970 1400" pathLength="1" fill="none" stroke="#C8FF2E" stroke-width="12" stroke-linecap="round" stroke-dasharray="1" stroke-dashoffset="1" style="filter:drop-shadow(0 0 14px rgba(200,255,46,.8))"/><g id="fxg" stroke-linecap="round"></g></svg>
+    <svg id="cc" viewBox="-4 -4 32 44"><g id="ccb"><polygon points="0,0 0,29 8,22 14,35 19,33 13,20 23,20" fill="#F5F5FA" stroke="#07070C" stroke-width="1.6" stroke-linejoin="round"/>
+      <g id="eyes"><ellipse cx="4.6" cy="14.2" rx="2" ry="2.8" fill="#07070C"/><ellipse cx="9.8" cy="16.8" rx="2" ry="2.8" fill="#07070C"/><circle cx="5.2" cy="13.2" r=".7" fill="#fff"/><circle cx="10.4" cy="15.8" r=".7" fill="#fff"/></g></g></svg>
+  </div>
+{{HTML_S67}}
+  <div id="lbl"><span><i></i>Sayt hazırlayırıq · <em>@buildwave.dev</em></span></div>
+  <div class="full" id="flashL"></div>
+</div>
+<div class="full" id="vig"></div>
+<canvas id="grain" width="540" height="960"></canvas>
+</div>
+<script>
+{{HELPERS}}
+// ---------------- site: Meşə Evi (meseevi.az) ----------------
+const PINE='<svg width="40" height="40" viewBox="0 0 40 40" style="position:absolute;left:0;top:0"><path d="M20 7 L28 19 L24 19 L30 28 L10 28 L16 19 L12 19Z" fill="#fff"/><rect x="18" y="28" width="4" height="6" fill="#fff"/></svg>';
+const HERO=`<svg class="hbg" viewBox="0 0 900 300" preserveAspectRatio="xMaxYMax slice"><defs><linearGradient id="skyG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2C6A73"/><stop offset=".7" stop-color="#E7B77A"/><stop offset="1" stop-color="#F2CF92"/></linearGradient></defs>
+<rect width="900" height="300" fill="url(#skyG)"/><circle cx="700" cy="120" r="34" fill="#FFE9B8" opacity=".9"/>
+<path d="M0 210 L120 130 L230 190 L360 100 L480 180 L600 110 L720 170 L820 120 L900 160 L900 300 L0 300Z" fill="#5E7F86" opacity=".8"/>
+<path d="M0 240 L150 180 L300 230 L450 170 L620 225 L780 175 L900 215 L900 300 L0 300Z" fill="#3D6352"/>
+<g fill="#24483A">${[40,90,150,210,270,330,390,840,880].map((x,i)=>`<path d="M${x} ${300-60-(i%3)*12} l18 50 h-36z M${x} ${300-80-(i%3)*12} l14 36 h-28z"/>`).join('')}</g>
+<g transform="translate(560 190)"><path d="M0 50 L0 18 L55 -18 L110 18 L110 50Z" fill="#8A5A3B"/><path d="M-12 22 L55 -26 L122 22" fill="none" stroke="#5B3A26" stroke-width="10" stroke-linejoin="round"/>
+<rect x="18" y="22" width="22" height="20" rx="3" fill="#FFD27A"/><rect x="70" y="22" width="22" height="20" rx="3" fill="#FFD27A"/><rect x="46" y="28" width="18" height="22" fill="#5B3A26"/></g>
+<path d="M0 300 L0 268 Q450 240 900 262 L900 300Z" fill="#2C5442"/></svg>`;
+const ROOMS=[['Meşə otağı','80'],['Ailə evi','140'],['Dağ mənzərəli','110']];
+const RC=[['#E9DCC5','#7FA58C','#C9785B'],['#DCE6DD','#B5865B','#E3B04B'],['#E4DEEF','#6E8FB0','#D9776A']];
+function ROOM(k){const [wall,win,bed]=RC[k];return `<svg class="cph" viewBox="0 0 300 120" preserveAspectRatio="xMidYMid slice" style="height:100%"><rect width="300" height="120" fill="${wall}"/>
+<rect x="${k==1?40:180}" y="14" width="80" height="58" rx="6" fill="${win}"/><path d="M${k==1?80:220} 14 v58 M${k==1?40:180} 43 h80" stroke="#fff" stroke-width="4"/>
+<path d="M${k==1?55:195} 70 l10 -26 l10 26z M${k==1?85:225} 70 l9 -20 l9 20z" fill="#2F6B4F" opacity=".8"/>
+<rect x="0" y="96" width="300" height="24" fill="#B98F63"/><rect x="${k==1?150:30}" y="66" width="130" height="36" rx="8" fill="${bed}"/><rect x="${k==1?150:30}" y="56" width="40" height="22" rx="7" fill="#fff"/>
+<rect x="${k==1?150:30}" y="84" width="130" height="16" rx="5" fill="#fff" opacity=".85"/><circle cx="${k==1?110:150}" cy="60" r="9" fill="#FFE2A0"/><rect x="${k==1?108:148}" y="68" width="4" height="30" fill="#7A5A40"/></svg>`}
+const MAP=`<svg width="388" height="250" viewBox="0 0 388 250" style="position:absolute;left:0;top:0">
+<rect x="10" y="10" width="140" height="90" rx="16" fill="#C7DEC0"/><rect x="230" y="160" width="150" height="80" rx="16" fill="#C7DEC0"/><path d="M-10 30 C80 60 160 10 250 40 S350 60 400 50" stroke="#BFD9EC" stroke-width="20" fill="none"/>
+<path d="M-10 120 L400 100 M-10 205 L400 190 M150 -10 L130 270 M300 -10 L320 270" stroke="#fff" stroke-width="15" fill="none"/><path d="M-10 120 L400 100" stroke="#F2D6A2" stroke-width="9"/>
+<g fill="#5F8F6E">${[[30,40],[60,70],[100,35],[270,195],[320,210],[350,180]].map(([x,y])=>`<path d="M${x} ${y-16} l9 22 h-18z"/>`).join('')}</g>
+<g id="mpin"><path d="M250 110 C238 94 232 86 232 76 A18 18 0 0 1 268 76 C268 86 262 94 250 110Z" fill="#E39B3B" stroke="#1F3D2E" stroke-width="3"/><circle cx="250" cy="76" r="6.5" fill="#fff"/></g><ellipse id="mpsh" cx="250" cy="112" rx="10" ry="3.5" fill="rgba(31,61,46,.25)"/></svg>`;
+const PINI='<svg width="16" height="22" viewBox="0 0 16 22" style="vertical-align:-4px;margin-right:6px"><path d="M8 21 C3 14 1 11 1 8 A7 7 0 0 1 15 8 C15 11 13 14 8 21Z" fill="#D9473A"/><circle cx="8" cy="8" r="2.6" fill="#fff"/></svg>';
+const LOCK='<svg width="14" height="16" viewBox="0 0 14 16" style="vertical-align:-1px;margin-right:8px"><rect x="1" y="7" width="12" height="9" rx="2" fill="#5A6B5F"/><path d="M4 7 V5 A3 3 0 0 1 10 5 V7" fill="none" stroke="#5A6B5F" stroke-width="2"/></svg>';
+function DEV(p){return `<div class="dw" id="${p}"><div class="dev" id="${p}d"><div class="dbody" id="${p}b"></div><div class="dcam" id="${p}cam"></div>
+<div class="dscr" id="${p}s"><div class="site" id="${p}site">
+<div class="lg" id="${p}lg"><span class="lgi">${PINE}</span>Meşə Evi</div>
+<div class="lk" id="${p}lk"><span>Otaqlar</span><span>Qiymət</span><span>Əlaqə</span></div><div class="nb" id="${p}nb">Rezerv et</div><div class="hb" id="${p}hb"></div>
+<div class="hr" id="${p}hr">${HERO}<div class="hsh"></div><div class="ht" id="${p}ht">Meşədə sakit<br>istirahət</div><div class="hs" id="${p}hs">Qəbələ · meşənin içində</div><div class="hp" id="${p}hp">Rezerv et</div></div>
+<div class="rt" id="${p}rt">Otaqlar</div>
+${ROOMS.map(([n,pr],k)=>`<div class="cd" id="${p}c${k}">${ROOM(k)}<div class="cn" id="${p}cn${k}">${n}</div><div class="cp" id="${p}cp${k}">${pr} ₼ <span>/ gecə</span></div></div>`).join('')}
+<div class="px" id="${p}px"><div class="st">Tarix seç</div>
+${['Cümə','Şənbə','Bazar'].map((s,i)=>`<div class="chip" id="${p}dy${i}" style="left:${i*134}px">${s}</div>`).join('')}
+<div class="btn" id="${p}btn">Rezerv et</div>
+<div class="ct" id="${p}wa" style="left:0;background:#25D366;color:#fff">WhatsApp</div><div class="ct" style="left:198px;background:#fff;border:2px solid #D9D0BE;color:#1F3D2E">Zəng et</div>
+<div class="map">${MAP.replace(/id="mp/g,`id="${p}mp`)}<div class="pc" id="${p}pcard">${PINI}Meşə Evi · Qəbələ</div></div>
+<div class="ft">meseevi.az · Qəbələ<br>rezerv: hər gün 09:00–22:00</div></div>
+</div><div class="durl" id="${p}u"><i class="tl" style="left:22px;background:#FF5F57"></i><i class="tl" style="left:44px;background:#FEBC2E"></i><i class="tl" style="left:66px;background:#28C840"></i><div class="up" id="${p}up">${LOCK}meseevi.az</div></div></div></div></div>`}
+$('devs').innerHTML=DEV('dA')+DEV('dB')+DEV('dm');
+// ---- responsive layout: m=0 desktop, 1 tablet, 2 phone ----
+const seg=(a,m)=>m<=1?lerp(a[0],a[1],m):lerp(a[1],a[2],m-1);
+const segR=(a,m)=>a[0].map((_,i)=>seg([a[0][i],a[1][i],a[2][i]],m));
+const DW=[960,660,440],DH=[640,880,880],DB=[10,22,12],DR=[24,46,62];
+const LHR=[[16,72,908,250],[16,72,584,296],[14,72,388,280]];
+const LC=[[[16,338,292,196],[16,384,284,196],[14,414,388,186]],[[324,338,292,196],[316,384,284,196],[14,614,388,186]],[[632,338,292,196],[16,596,284,196],[14,814,388,186]]];
+const HTF=[46,44,34],HTX=[36,32,24],HTY=[40,40,26];
+function devGeom(m){const w=seg(DW,m),h=seg(DH,m),b=seg(DB,m),r=seg(DR,m);return{w,h,b,r,cw:w-2*b}}
+function layout(p,m,scroll){const g=devGeom(m);const d=$(p+'d');
+  d.style.left=(-g.w/2)+'px';d.style.top=(-g.h/2)+'px';d.style.width=g.w+'px';d.style.height=g.h+'px';
+  const bd=$(p+'b');bd.style.borderRadius=g.r+'px';bd.style.background=m<.5?lerp(0,1,0)&&'#0B0B12':'#0B0B12';
+  const cam=$(p+'cam');cam.style.left=(g.w/2-5)+'px';cam.style.top=(g.b/2-5)+'px';cam.style.opacity=clamp((m-.4)*2)*(g.b>11?1:clamp((g.b-6)/5));
+  const s=$(p+'s');s.style.left=g.b+'px';s.style.top=g.b+'px';s.style.width=g.cw+'px';s.style.height=(g.h-2*g.b)+'px';s.style.borderRadius=Math.max(4,g.r-g.b)+'px';
+  const u=$(p+'u');u.style.width=g.cw+'px';[...u.querySelectorAll('.tl')].forEach(e=>e.style.opacity=clamp(1-m*2));
+  const uw=Math.min(g.cw-40,lerp(460,370,clamp(m/2)));const up=$(p+'up');up.style.width=uw+'px';up.style.left=((g.cw-uw)/2+lerp(30,0,clamp(m)))+'px';
+  const st=$(p+'site');st.style.width=g.cw+'px';st.style.transform=`translateY(${-scroll}px)`;
+  // nav
+  const pad=seg([24,20,16],m);$(p+'lg').style.left=pad+'px';
+  const lk=$(p+'lk');lk.style.opacity=clamp(1-(m-1)*2.2);lk.style.left=seg([430,g.cw-300,g.cw-300],m)+'px';
+  const nb=$(p+'nb');nb.style.opacity=clamp(1-m*2);nb.style.left=(g.cw-150)+'px';
+  const hb=$(p+'hb');hb.style.opacity=clamp((m-1.4)*2.5);hb.style.left=(g.cw-52)+'px';
+  // hero
+  const hr=segR(LHR,m),he=$(p+'hr');he.style.left=hr[0]+'px';he.style.top=hr[1]+'px';he.style.width=hr[2]+'px';he.style.height=hr[3]+'px';
+  const fs=seg(HTF,m),tx=seg(HTX,m),ty=seg(HTY,m);const ht=$(p+'ht');ht.style.fontSize=fs+'px';ht.style.left=tx+'px';ht.style.top=ty+'px';
+  const hs=$(p+'hs');hs.style.left=tx+'px';hs.style.top=(ty+fs*2.2+10)+'px';const hp=$(p+'hp');hp.style.left=tx+'px';hp.style.top=(ty+fs*2.2+48)+'px';
+  // cards
+  LC.forEach((L,k)=>{const r=segR(L,m),c=$(p+'c'+k);c.style.left=r[0]+'px';c.style.top=r[1]+'px';c.style.width=r[2]+'px';c.style.height=r[3]+'px';
+    c.querySelector('.cph').style.height=(r[3]-78)+'px';$(p+'cn'+k).style.top=(r[3]-74)+'px';$(p+'cp'+k).style.top=(r[3]-42)+'px'});
+  $(p+'rt').style.opacity=clamp((m-1.5)*2);$(p+'px').style.opacity=clamp((m-1.6)*2.5);
+  return g}
+const CX=540,CY=1080;
+function mAt(t){if(t<T.m1[0])return 0;if(t<T.m1[1])return eIO(P(t,T.m1[0],T.m1[1]-T.m1[0]));if(t<T.m2[0])return 1;return 1+eIO(P(t,T.m2[0],T.m2[1]-T.m2[0]))}
+function scrollAt(t){let s=0;for(const [a,b,f,g] of T.sc){if(t>=a)s=lerp(f,g,eIO(P(t,a,b-a)))}return s}
+function place(p,x,y,s,o){const e=$(p);e.style.transform=`translate(${x}px,${y}px) scale(${s})`;e.style.opacity=o;e.style.display=o>0?'block':'none'}
+// callout pill pointing to a screen rect
+function callout(lab,r,side,t0,t1,t){if(t<t0||t>t1)return '';const q=eOB(P(t,t0,.35)),o=1-P(t,t1-.25,.25);const [x,y,w,h]=r;
+  const cy=y+h/2;const ex=side<0?314:766;const pw=lab.length*17+54;const cx=side<0?160:920;const lx=side<0?cx+pw/2:cx-pw/2;
+  return `<g opacity="${o}"><rect x="${x-5}" y="${y-5}" width="${w+10}" height="${h+10}" rx="12" fill="none" stroke="#C8FF2E" stroke-width="5" stroke-dasharray="14 10" opacity="${eOC(P(t,t0+.1,.3))}"/>
+  <line x1="${lx}" y1="${cy}" x2="${lerp(lx,ex,eOC(P(t,t0,.3)))}" y2="${cy}" stroke="#C8FF2E" stroke-width="4" stroke-dasharray="2 10"/><circle cx="${ex}" cy="${cy}" r="${9*q}" fill="#C8FF2E"/>
+  <g transform="translate(${cx} ${cy}) scale(${q})"><rect x="${-pw/2}" y="-31" width="${pw}" height="62" rx="31" fill="#C8FF2E" stroke="#07070C" stroke-width="4"/>
+  <text x="0" y="10" text-anchor="middle" font-family="Inter Display" font-weight="800" font-size="29" fill="#07070C">${lab}</text></g></g>`}
+const FEAT=[['Qiymət',[356,936,170,34],-1,12.05,12.75],['Rezerv',[346,1128,388,66],-1,14.35,14.95],['Xəritə',[346,1128,388,250],-1,16.6,17.3]];
+// ---- cursor ----
+const R0=[985,1470],RP=[880,1440];
+const KF=[[1.5,R0,.4,380],[3.2,[540,1270],.5,220],[4.1,R0,.4,160],[5.1,[1020,1080],.45,160],[9.5,[760,1080],0,0],[9.95,RP,.4,150],
+  [11.9,[540,860],.45,200],[12.6,RP,.4,150],[13.5,[406,1085],.45,200],[13.85,[674,1085],.3,90],[14.3,[540,1161],.3,90],[15.1,[441,1235],.4,120],[15.7,RP,.4,150],
+  [17.0,[596,1212],.45,200],[17.5,[1260,1000],.4,200]];
+const TAPS=[3.2,11.9,13.5,13.85,14.3,15.1,17.0];
+const hopv=(t,t0,t1,a,b,h)=>{const p=P(t,t0,t1-t0),e=h?eIO(p):p;return{x:lerp(a[0],b[0],e),y:lerp(a[1],b[1],e)-Math.sin(Math.PI*p)*h,p,dir:h?Math.sign(b[0]-a[0]):0}};
+function curState(t){let x,y,rot=0,sx=1,sy=1,vis=t>=T.curIn&&t<17.5,sc=.9,eye=1,lx=0,m=null;
+  if(t<KF[0][0])m=hopv(t,T.curIn,KF[0][0],[1180,1980],R0,380);
+  else{m={x:KF[KF.length-1][1][0],y:KF[KF.length-1][1][1],p:1};
+    for(let i=1;i<KF.length;i++){const [ta,pa]=KF[i-1],[tb,pb,d,h]=KF[i];if(t<tb){m=t<tb-d?{x:pa[0],y:pa[1],p:1,idle:pa===R0||pa===RP}:hopv(t,tb-d,tb,pa,pb,h);break}}}
+  x=m.x;y=m.y;
+  if(t>=T.grab&&t<T.release){const g=devGeom(mAt(t));x=CX+g.w/2;y=CY;m={p:1};const dr=(t>=T.m1[0]&&t<T.m1[1])||(t>=T.m2[0]&&t<T.m2[1]);
+    if(dr){rot=-16;sx=1.12;sy=.9;lx=-1.6;eye=1.1}else{y+=Math.sin(t*5)*4;rot=Math.sin(t*2.4)*5}}
+  if(m.p<1){sy=1+.18*Math.sin(Math.PI*m.p);sx=1/sy;rot=Math.sin(Math.PI*m.p)*(m.dir>0?14:m.dir<0?-14:0)}
+  for(const c of [1.5,T.grab,...TAPS]){if(t>=c&&t<c+.2){const k2=Math.sin(Math.PI*(t-c)/.2);sy*=1-.3*k2;sx*=1+.22*k2}}
+  if(t>=1.6&&t<2.9){lx=Math.sin(t*5)*1.6;eye=1.15}
+  if(t>=6.6&&t<7.6){eye=1.25;lx=-1.5}   // looks at the reflowed site
+  if(m.idle){y+=Math.sin(t*6)*5;rot+=Math.sin(t*2.6)*7;lx=-1.4}
+  return{x,y,rot,sx:sx*sc,sy:sy*sc,vis,eye,lx}}
+{{GRAIN}}
+const SH2=[[T.hookA+.05,6],[T.grab,4],[T.m1[1],7],[T.m2[1],7],[T.btn,6],[T.pintap,5],[T.trio+.2,6],[T.drop,22],[T.t6b,14],[T.tile,10],[T.click2,10]];
+const H=['x0','x1','x2','x3','x4','x5','x6','x7'];
+function star(x,y,r,a){let d=`M${x} ${y-r}`;for(let k=0;k<4;k++){const a2=(k+1)*Math.PI/2;d+=` Q${x} ${y} ${x+Math.sin(a2)*r} ${y-Math.cos(a2)*r}`}
+  return `<path d="${d}" fill="#C8FF2E" stroke="none" transform="rotate(${a} ${x} ${y})"/>`}
+const GLN=[[120,960],[400,990],[560,880],[700,1240],[860,900],[990,1160],[300,1200]];
+function tapK(t,t0,d=.25){return t>=t0&&t<t0+d?Math.sin(Math.PI*P(t,t0,d)):0}
+function render(t){
+  $('dots').style.transform=`translate(${-t*12}px,${-t*20}px)`;
+  $('g1').style.transform=`translate(${Math.sin(t*.5)*70}px,${Math.cos(t*.4)*60}px)`;$('g2').style.transform=`translate(${Math.cos(t*.45)*70}px,${Math.sin(t*.35)*70}px)`;
+  let sx=0,sy=0;for(const [t0,a] of SH2){const d=t-t0;if(d>0&&d<.35){const k=Math.pow(1-d/.35,2);sx+=Math.sin(d*97)*a*k;sy+=Math.cos(d*83)*a*.6*k}}
+  $('world').style.transform=`translate(${sx}px,${sy}px)`;grain(Math.round(t*60));
+  let fl=0;for(const [t0,a] of [[T.drop,.38],[T.t6b,.2]]){const d=t-t0;if(d>=0&&d<.35)fl=Math.max(fl,a*(1-d/.35))}$('flashL').style.opacity=fl;
+  {const lb=$('lbl');const o=1-P(t,T.tile-.1,.3);lb.style.opacity=o;lb.style.display=o>0?'block':'none'}
+  if(show('sMain',t,0,T.outro0+.5)){
+    hline($('h0a'),t,T.hookA,T.hookOut,.14);hline($('h0b'),t,T.hookB,T.hookOut,.16);
+    if(t<.12){$('h0a').style.opacity=1;$('h0a').style.filter='';$('h0a').style.transform='scale(1)'}
+    H.forEach((id,i)=>{hline($(id+'a'),t,T.hA[i],T.hOut[i],.4);hline($(id+'b'),t,T.hA[i]+.15,T.hOut[i],.4)});
+    const sb=$('sub0');if(t<T.sub||t>2.7)sb.style.opacity=0;else{const p=eOC(P(t,T.sub,.4)),q=eIO(P(t,2.4,.3));sb.style.opacity=p*(1-q);sb.style.transform=`translateY(${(1-p)*24-q*40}px)`}
+    let fx='';
+    const en=eOC(P(t,0,.5)),fo=eIC(P(t,T.outro0,.45));
+    const m=mAt(t),s=scrollAt(t);
+    // main device
+    const g=layout('dm',m,s);
+    let bump=1;for(const tt of [T.m1[1],T.m2[1]]){const q=P(t,tt,.35);if(q>0&&q<1)bump+=.025*Math.sin(Math.PI*q)}
+    const tq=eIO(P(t,T.trio,.7));
+    place('dm',lerp(CX,905,tq),CY+fo*60,lerp(.96,1,en)*bump*lerp(1,.5,tq)*(1-.1*fo),1-fo);
+    // minis (trio)
+    if(t>=T.trio){layout('dA',0,0);layout('dB',1,0);
+      const a=eOB(P(t,T.minA,.5)),b=eOB(P(t,T.minB,.5));
+      place('dA',lerp(140,240,eOC(P(t,T.minA,.5))),CY+fo*60,.4*lerp(.7,1,a)*(1-.1*fo),eOC(P(t,T.minA,.3))*(1-fo));
+      place('dB',615,CY+fo*60,.5*lerp(.7,1,b)*(1-.1*fo),eOC(P(t,T.minB,.3))*(1-fo));}
+    else{place('dA',0,0,1,0);place('dB',0,0,1,0)}
+    // dimension pill
+    {const dp=$('dimp');const o=eOC(P(t,.3,.4))*(1-P(t,10.6,.3));dp.style.opacity=o;dp.style.display=o>0?'block':'none';
+      dp.style.top=(CY+g.h/2+34)+'px';const px=Math.round(m<=1?lerp(1440,768,m):lerp(768,390,m-1));
+      $('dimt').innerHTML=`${m<.5?'Komp':m<1.5?'Planşet':'Telefon'} · <em>${px} px</em>`;
+      dp.style.transform=`scale(${1+.08*(tapK(t,T.m1[1],.35)+tapK(t,T.m2[1],.35))})`}
+    // drag handle + width guides
+    if(t>=4.6&&t<T.release+.3){const o=eOC(P(t,4.6,.3))*(1-P(t,T.release,.3));const hx=CX+g.w/2;
+      fx+=`<g opacity="${o}"><line x1="${hx}" y1="${CY-g.h/2-30}" x2="${hx}" y2="${CY+g.h/2+20}" stroke="#7B61FF" stroke-width="4" stroke-dasharray="10 10"/>
+      <circle cx="${hx}" cy="${CY}" r="30" fill="#7B61FF" stroke="#07070C" stroke-width="4"/><path d="M${hx-16} ${CY} l9 -9 v18z M${hx+16} ${CY} l-9 -9 v18z" fill="#fff"/></g>`;
+      if((t>=T.m1[0]&&t<T.m1[1]+.3)||(t>=T.m2[0]&&t<T.m2[1]+.3)){const lo=t<T.m2[0]?1-P(t,T.m1[1],.3):1-P(t,T.m2[1],.3);
+        fx+=`<line x1="${hx+40}" y1="${CY}" x2="${hx+110}" y2="${CY}" stroke="#C8FF2E" stroke-width="6" opacity="${lo*.8}"/><line x1="${hx+50}" y1="${CY-22}" x2="${hx+95}" y2="${CY-22}" stroke="#C8FF2E" stroke-width="4" opacity="${lo*.5}"/><line x1="${hx+50}" y1="${CY+22}" x2="${hx+95}" y2="${CY+22}" stroke="#C8FF2E" stroke-width="4" opacity="${lo*.5}"/>`}}
+    // reflow flash on the cards when each layout lands
+    for(const tt of [T.m1[1],T.m2[1]]){if(t>=tt&&t<tt+.6)fx+=lines(CX,CY,12,g.w/2-20,40,P(t,tt,.6),'#C8FF2E',5)}
+    // desktop hover card
+    {const c=$('dmc1');const on=t>=T.dcard&&t<4.5;const k=on?eOC(P(t,T.dcard,.25))*(1-P(t,4.2,.3)):0;
+      c.style.transform=`translateY(${-10*k}px) scale(${1+.03*k})`;c.style.boxShadow=k?`0 ${16*k}px 30px rgba(31,61,46,${.3*k})`:'none';c.style.borderColor=k>.1?'#E39B3B':'#E6DDCB'}
+    // phone: room card select
+    {const c=$('dmc0');const on=t>=T.card&&t<17.1;c.style.borderColor=on?'#E39B3B':'#E6DDCB';c.style.boxShadow=on?'0 8px 22px rgba(227,155,59,.3)':'none';
+      if(t<T.dcard+2)c.style.borderColor='#E6DDCB';c.style.transform=`scale(${1-.04*tapK(t,T.card)})`}
+    [0,1,2].forEach(i=>{const c=$('dmdy'+i);const sel=(i==0&&t>=T.day0)||(i==2&&t>=T.day2),rng=i==1&&t>=T.day2;
+      c.style.background=sel?'#1F3D2E':rng?'#DCEBDF':'#fff';c.style.color=sel?'#fff':'#1F3D2E';c.style.borderColor=sel?'#1F3D2E':rng?'#9CC3A6':'#D9D0BE';
+      c.style.transform=`scale(${1-.08*tapK(t,i==0?T.day0:T.day2)*(i==1?0:1)})`});
+    {const bt=$('dmbtn');const on=t>=T.btn;bt.style.background=on?'#2F8F57':'#E39B3B';bt.textContent=on?'Rezerv edildi ✓':'Rezerv et';bt.style.transform=`scale(${1-.06*tapK(t,T.btn)})`}
+    const ts=$('toast');pop(ts,t,T.toast,{d:.45,y:30,s:.7});if(t>15.0)ts.style.opacity=(+ts.style.opacity)*(1-P(t,15.0,.3));
+    {const w=$('dmwa');w.style.transform=`scale(${1-.08*tapK(t,T.wa,.3)})`;w.style.boxShadow=t>=T.wa&&t<16.0?'0 0 0 4px rgba(37,211,102,.45)':'none'}
+    const co=1-P(t,15.85,.3);
+    pop($('wah'),t,T.wa+.05,{d:.4,y:20,s:.8});$('wah').style.opacity=(+$('wah').style.opacity)*co;
+    pop($('m1'),t,T.msg1,{d:.45,y:30,s:.6,x:40});$('m1').style.opacity=(+$('m1').style.opacity)*co;
+    {const pq=P(t,T.pin,.45);const pn=$('dmmpin');pn.setAttribute('transform',t<T.pin?'translate(0 -200)':`translate(0 ${-200*(1-eOB(pq))*(pq<1?1:0)})`);
+      const tq2=tapK(t,T.pintap,.3);if(tq2)pn.setAttribute('transform',`translate(250 110) scale(${1+.25*tq2}) translate(-250 -110)`);
+      $('dmmpsh').setAttribute('opacity',eOC(pq));pop($('dmpcard'),t,T.pintap+.08,{d:.45,y:16,s:.7})}
+    FEAT.forEach(([lab,r,sd,a,b])=>{fx+=callout(lab,r,sd,a,b,t)});
+    // taps fx
+    TAPS.forEach(w=>{if(t>=w&&t<w+.45){const kf=KF.find(k=>k[0]==w);fx+=lines(kf[1][0],kf[1][1],8,30,24,P(t,w,.45),'#C8FF2E',5)}});
+    if(t>=T.grab&&t<T.grab+.45)fx+=lines(1020,1080,8,34,24,P(t,T.grab,.45),'#7B61FF',5);
+    // trio: lime wave under the 3 screens + glints
+    $('twv').style.strokeDashoffset=1-eOC(P(t,T.twave,.7));$('twv').style.opacity=1-fo;
+    [0,1,2,3,4,5,6].forEach(k=>{const g2=T.glint+k*.1;if(t>=g2&&t<g2+.65){const q=P(t,g2,.65);fx+=star(GLN[k][0],GLN[k][1],44*Math.sin(Math.PI*q),q*90)}});
+    $('fxg').innerHTML=fx;
+    const c=curState(t);const cc=$('cc');cc.style.opacity=c.vis?1:0;
+    cc.style.transform=`translate(${c.x-10}px,${c.y-10}px) rotate(${c.rot}deg) scale(${c.sx},${c.sy})`;
+    const bl2=(t%2.7)<.12;const ey=bl2?.15:Math.min(c.eye,1);
+    $('eyes').setAttribute('transform',`translate(${c.lx} ${15.5*(1-ey)}) scale(${c.eye>1?c.eye:1} ${ey*(c.eye>1?c.eye:1)})`);
+  }
+{{S6}}
+}
+window.render=render;render(0);
+window.measure=()=>[...document.querySelectorAll('.ln,#l6b,#l6a,#toast,#lbl span,.bbl,#dimp span')].map(e=>[e.id||e.textContent.slice(0,14),Math.round(e.getBoundingClientRect().width),Math.round(e.getBoundingClientRect().left)]);
+</script>
+</body>
+</html>
