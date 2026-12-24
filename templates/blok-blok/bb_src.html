@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<style>
+{{CSS_BASE}}
+.hl{font-size:94px}
+#ph{position:absolute;left:262px;top:470px;width:556px;height:1190px;border-radius:64px;background:#0B0B12;border:3px solid #3A3A4F;box-shadow:0 40px 120px rgba(0,0,0,.7)}
+#scr{position:absolute;left:280px;top:488px;width:520px;height:1154px;border-radius:48px;overflow:hidden;background:#FFF6EE}
+#url{position:absolute;left:0;top:0;width:520px;height:64px;background:#F6E6D8;z-index:6;box-shadow:0 6px 16px rgba(74,44,42,.1)}
+#url .up{position:absolute;left:22px;top:12px;width:340px;height:40px;border-radius:20px;background:#FFF6EE;font-family:'Poppins',sans-serif;font-size:18px;font-weight:600;line-height:40px;padding-left:18px;color:#7A5A55;white-space:nowrap}
+#pubb{position:absolute;left:376px;top:11px;width:126px;height:42px;border-radius:21px;background:#7B61FF;color:#fff;font-family:'Poppins',sans-serif;font-size:18px;font-weight:700;line-height:42px;text-align:center;white-space:nowrap}
+#site{position:absolute;left:0;top:64px;width:520px;height:1520px;font-family:'Poppins',sans-serif;color:#4A2C2A}
+.s .lg{position:absolute;left:18px;top:14px;display:flex;align-items:center;gap:12px;font-family:'Lora',serif;font-weight:700;font-size:28px;white-space:nowrap}
+.s .lgi{width:46px;height:46px;border-radius:14px;background:#D6336C;position:relative}
+.s .hb{position:absolute;left:466px;top:26px;width:34px;height:26px;border-top:4px solid #4A2C2A;border-bottom:4px solid #4A2C2A;box-sizing:border-box}
+.s .hb:after{content:'';position:absolute;left:0;top:7px;width:34px;height:4px;background:#4A2C2A}
+.s .hr{position:absolute;left:14px;top:88px;width:492px;height:290px;border-radius:26px;overflow:hidden;background:linear-gradient(120deg,#D6336C,#F28A7A 70%,#F7B58C)}
+.s .ht{position:absolute;left:26px;top:34px;font-family:'Lora',serif;font-weight:700;font-size:44px;line-height:1.08;color:#fff;white-space:nowrap}
+.s .hs{position:absolute;left:28px;top:146px;font-size:19px;font-weight:600;color:#FFE3C8;white-space:nowrap}
+.s .hp{position:absolute;left:26px;top:200px;height:54px;padding:0 26px;border-radius:27px;background:#fff;color:#D6336C;font-size:21px;font-weight:700;line-height:54px;white-space:nowrap}
+.slot{position:absolute;left:14px;width:492px;border-radius:22px;border:4px dashed #E2C9B8;box-sizing:border-box;color:#C9A898;font-size:24px;font-weight:700;display:flex;align-items:center;justify-content:center;gap:10px;background:rgba(242,226,214,.35)}
+.sec{position:absolute;left:0;width:520px;opacity:0}
+.s .st{position:absolute;left:18px;top:0;font-family:'Lora',serif;font-weight:700;font-size:30px;white-space:nowrap}
+.s .cd{position:absolute;top:50px;width:156px;height:282px;border-radius:20px;background:#fff;border:3px solid #F0DDD0;box-sizing:border-box;overflow:hidden}
+.s .cd .cph{position:absolute;left:0;top:0;width:150px;height:168px;background:#FCE9DF}
+.s .cd .cn{position:absolute;left:12px;top:178px;font-size:18px;font-weight:700;white-space:nowrap}
+.s .cd .cp{position:absolute;left:12px;top:208px;font-size:22px;font-weight:800;color:#D6336C;white-space:nowrap}
+.s .cd .ca{position:absolute;left:104px;top:226px;width:38px;height:38px;border-radius:19px;background:#D6336C;color:#fff;font-size:28px;line-height:36px;text-align:center}
+.s .chp{position:absolute;top:46px;width:156px;height:54px;border-radius:27px;border:3px solid #E8D3C4;box-sizing:border-box;background:#fff;font-size:20px;font-weight:700;text-align:center;line-height:48px}
+.s .fld{position:absolute;left:14px;top:114px;width:492px;height:58px;border-radius:16px;border:3px solid #E8D3C4;box-sizing:border-box;background:#fff;font-size:19px;font-weight:600;line-height:52px;padding-left:18px;color:#8A6A62;white-space:nowrap}
+.s .btn{position:absolute;left:14px;top:186px;width:492px;height:72px;border-radius:36px;background:#D6336C;color:#fff;font-size:27px;font-weight:700;text-align:center;line-height:72px;white-space:nowrap}
+.s .ct{position:absolute;top:0;width:240px;height:66px;border-radius:33px;box-sizing:border-box;font-size:22px;font-weight:700;line-height:66px;text-align:center;white-space:nowrap}
+.s .map{position:absolute;left:14px;top:0;width:492px;height:250px;border-radius:24px;overflow:hidden;background:#F1EADF}
+.s .pc{position:absolute;left:150px;top:170px;height:54px;padding:0 20px;border-radius:16px;background:#fff;box-shadow:0 6px 18px rgba(74,44,42,.22);font-size:19px;font-weight:700;line-height:54px;white-space:nowrap}
+.s .ft{position:absolute;left:0;top:1396px;width:520px;height:124px;background:#4A2C2A;color:#E9C9B9;font-size:17px;font-weight:600;text-align:center;padding-top:30px;box-sizing:border-box;line-height:1.6}
+.bchip{position:absolute;left:0;top:0;width:236px;height:86px;border-radius:24px;background:#1E1E2B;border:3px solid #7B61FF;box-shadow:0 18px 40px rgba(0,0,0,.55);display:flex;align-items:center;gap:14px;padding-left:20px;box-sizing:border-box;font-size:34px;color:#F5F5FA;white-space:nowrap;opacity:0}
+.bchip b{width:44px;height:44px;border-radius:12px;background:#7B61FF;display:inline-flex;align-items:center;justify-content:center;font-size:30px;color:#fff}
+#wipe{position:absolute;left:0;top:0;width:520px;height:1154px;z-index:8;pointer-events:none}
+#toast{position:absolute;left:115px;top:1560px;width:850px;height:84px;border-radius:42px;background:#C8FF2E;color:#07070C;font-size:34px;text-align:center;line-height:84px;opacity:0;box-shadow:0 20px 60px rgba(0,0,0,.5);white-space:nowrap}
+.nt{position:absolute;left:150px;width:780px;height:126px;border-radius:30px;background:#12121B;border:3px solid #3A3A4F;box-shadow:0 24px 60px rgba(0,0,0,.6);opacity:0;box-sizing:border-box;padding:20px 26px 0 108px;white-space:nowrap}
+.nt i{position:absolute;left:24px;top:24px;width:66px;height:66px;border-radius:20px;background:#25D366}
+.nt i:after{content:'';position:absolute;left:17px;top:17px;width:32px;height:32px;border-radius:16px;border:4px solid #fff;box-sizing:border-box}
+.nt .a{position:static;display:block;font-size:26px;color:#A9A9C2}
+.nt .b{position:static;display:block;font-size:34px;color:#F5F5FA;margin-top:4px}
+.nt .b em{font-style:normal;color:#C8FF2E}
+#lbl{position:absolute;left:0;top:1716px;width:1080px;text-align:center}
+#lbl span{display:inline-flex;align-items:center;gap:16px;height:76px;padding:0 34px;border-radius:38px;background:#12121B;border:3px solid #3A3A4F;font-size:34px;color:#F5F5FA;letter-spacing:-0.01em}
+#lbl span i{width:16px;height:16px;border-radius:8px;background:#C8FF2E;box-shadow:0 0 14px #C8FF2E}
+#lbl span em{font-style:normal;color:#C8FF2E}
+#ov{position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:visible}
+#cc{position:absolute;left:0;top:0;width:134px;height:185px;transform-origin:10px 10px;opacity:0;filter:drop-shadow(0 10px 18px rgba(0,0,0,.5))}
+{{CSS_S67}}
+#l6a{font-size:120px}
+#l6b,#l6s{font-size:150px}
+</style>
+</head>
+<body>
+<div id="stage"><div id="world">
+  <div id="dotsWrap"><div id="dots"></div></div>
+  <div class="glow" id="g1"></div><div class="glow" id="g2"></div>
+  <div class="full" id="sMain">
+    <div class="hl" id="h0"><span class="ln" id="h0a">Tort sexinə</span><span class="ln lime" id="h0b">sayt lazımdır?</span></div>
+    <div class="hl" id="x0"><span class="ln" id="x0a">Əvvəl tortlar</span><span class="ln lime" id="x0b">və qiymətlər.</span></div>
+    <div class="hl" id="x1"><span class="ln" id="x1a">Sonra sifariş</span><span class="ln lime" id="x1b">forması.</span></div>
+    <div class="hl" id="x2"><span class="ln" id="x2a">WhatsApp da</span><span class="ln lime" id="x2b">bir toxunuşda.</span></div>
+    <div class="hl" id="x3"><span class="ln" id="x3a">Ünvan da</span><span class="ln lime" id="x3b">xəritədə.</span></div>
+    <div class="hl" id="x4"><span class="ln" id="x4a">Yayımla —</span><span class="ln lime" id="x4b">sayt hazırdır!</span></div>
+    <div class="hl" id="x5"><span class="ln" id="x5a">Tortu seç,</span><span class="ln lime" id="x5b">günü qeyd et.</span></div>
+    <div class="hl" id="x6"><span class="ln" id="x6a">Sifariş də</span><span class="ln lime" id="x6b">dərhal gəlir.</span></div>
+    <div id="phw">
+      <div id="ph"></div>
+      <div id="scr">
+        <div id="site" class="s"></div>
+        <div id="url"><div class="up" id="upt"></div><div id="pubb">Yayımla</div></div>
+        <svg id="wipe" viewBox="0 0 520 1154"></svg>
+      </div>
+    </div>
+    <div class="bchip" id="bc0"><b>▦</b>Tortlar</div>
+    <div class="bchip" id="bc1"><b>✎</b>Sifariş</div>
+    <div class="bchip" id="bc2"><b>☏</b>Əlaqə</div>
+    <div class="bchip" id="bc3"><b>⌖</b>Xəritə</div>
+    <div class="nt" id="nt1" style="top:1230px"><i></i><span class="a">WhatsApp · indi</span><span class="b">Yeni sifariş: <em>Nar tortu · 31 dek</em></span></div>
+    <div class="nt" id="nt2" style="top:1380px"><i></i><span class="a">WhatsApp · indi</span><span class="b">Yeni sifariş: <em>Şokoladlı · 30 dek</em></span></div>
+    <div id="toast">Sifariş qəbul edildi ✓ 31 dek</div>
+    <svg id="ov" viewBox="0 0 1080 1920"><path id="twv" d="M250 1690 Q 320 1650 390 1690 T 530 1690 T 670 1690 T 830 1690" pathLength="1" fill="none" stroke="#C8FF2E" stroke-width="12" stroke-linecap="round" stroke-dasharray="1" stroke-dashoffset="1" style="filter:drop-shadow(0 0 14px rgba(200,255,46,.8))"/><g id="fxg" stroke-linecap="round"></g></svg>
+    <svg id="cc" viewBox="-4 -4 32 44"><g id="ccb"><polygon points="0,0 0,29 8,22 14,35 19,33 13,20 23,20" fill="#F5F5FA" stroke="#07070C" stroke-width="1.6" stroke-linejoin="round"/>
+      <g id="eyes"><ellipse cx="4.6" cy="14.2" rx="2" ry="2.8" fill="#07070C"/><ellipse cx="9.8" cy="16.8" rx="2" ry="2.8" fill="#07070C"/><circle cx="5.2" cy="13.2" r=".7" fill="#fff"/><circle cx="10.4" cy="15.8" r=".7" fill="#fff"/></g></g></svg>
+  </div>
+{{HTML_S67}}
+  <div id="lbl"><span><i></i>Sayt hazırlayırıq · <em>@buildwave.dev</em></span></div>
+  <div class="full" id="flashL"></div>
+</div>
+<div class="full" id="vig"></div>
+<canvas id="grain" width="540" height="960"></canvas>
+</div>
+<script>
+{{HELPERS}}
+// ---------------- site: Şirin Dilim (sirindilim.az) ----------------
+function CAKE(a,b,top,w=150,h=168,big=0){const c=`<svg viewBox="0 0 150 168" width="${w}" height="${h}" style="position:absolute;left:0;top:0">
+<rect width="150" height="168" fill="${big?'none':'#FCE9DF'}"/><ellipse cx="75" cy="140" rx="62" ry="12" fill="${big?'rgba(255,255,255,.35)':'#EAD3C6'}"/>
+<rect x="24" y="84" width="102" height="54" rx="10" fill="${a}"/><rect x="38" y="46" width="74" height="44" rx="9" fill="${b}"/>
+<path d="M38 52 h74 v10 q-6 9 -12 0 q-6 11 -12 0 q-6 9 -12 0 q-6 11 -12 0 q-6 9 -12 0 q-6 11 -14 0z" fill="${top}"/>
+<path d="M24 90 h102 v10 q-7 10 -14 0 q-7 12 -14 0 q-7 10 -14 0 q-7 12 -14 0 q-7 10 -14 0 q-7 12 -16 0 q-6 9 -16 0z" fill="${top}"/>
+<circle cx="58" cy="44" r="6" fill="#B3123E"/><circle cx="75" cy="40" r="6" fill="#B3123E"/><circle cx="92" cy="44" r="6" fill="#B3123E"/>
+<rect x="72" y="18" width="6" height="22" rx="2" fill="#F2B544"/><path d="M75 6 q6 7 0 12 q-6 -5 0 -12z" fill="#FF8A2B"/></svg>`;return c}
+const CK=[['Nar tortu','32',['#F4C7C3','#E5737F','#FFF2EA']],['Şokoladlı','28',['#7A4A3A','#5A3328','#C98B5A']],['Meyvəli','25',['#FBE3A6','#F7C6A3','#FFFFFF']]];
+const SLOTS=[[396,340,'Tortlar'],[756,262,'Sifariş'],[1036,70,'Əlaqə'],[1126,250,'Xəritə']];
+const MAP=`<svg viewBox="0 0 492 250" width="492" height="250" style="position:absolute;left:0;top:0"><rect width="492" height="250" fill="#F1EADF"/>
+<rect x="300" y="20" width="160" height="90" rx="16" fill="#CFE3C4"/><path d="M0 150 C120 130 260 175 492 120" stroke="#fff" stroke-width="26" fill="none"/>
+<path d="M150 0 L210 250" stroke="#fff" stroke-width="20"/><path d="M360 250 L410 0" stroke="#fff" stroke-width="14"/><path d="M0 60 L492 40" stroke="#fff" stroke-width="12"/>
+<rect x="30" y="180" width="90" height="50" rx="10" fill="#E6DCCB"/><rect x="250" y="190" width="80" height="44" rx="10" fill="#E6DCCB"/><rect x="40" y="80" width="80" height="40" rx="10" fill="#E6DCCB"/>
+<ellipse id="mpsh" cx="250" cy="148" rx="16" ry="5" fill="rgba(0,0,0,.25)" opacity="0"/>
+<g id="mpin"><path d="M250 146 C236 122 226 112 226 98 a24 24 0 0 1 48 0 c0 14 -10 24 -24 48z" fill="#D6336C"/><circle cx="250" cy="98" r="9" fill="#fff"/></g></svg>`;
+function buildSite(){const s=$('site');let h=`<div class="lg"><div class="lgi">${CAKE('#fff','#FFD7E3','#fff',46,52,1).replace('width="46" height="52"','width="46" height="52" style="position:absolute;left:0;top:-3px"')}</div>Şirin Dilim</div><div class="hb"></div>
+  <div class="hr"><div class="ht">Bayram<br>tortları</div><div class="hs">Yeni il sifarişləri açıqdır</div><div class="hp">Sifariş et</div>
+  <div style="position:absolute;left:272px;top:40px;width:220px;height:246px">${CAKE('#FFF2EA','#FFD7E3','#FFFFFF',220,246,1)}</div></div>`;
+  SLOTS.forEach(([y,hh,l],i)=>{h+=`<div class="slot" id="sl${i}" style="top:${y}px;height:${hh}px">+ ${l}</div>`});
+  h+=`<div class="sec" id="sc0" style="top:396px;height:340px"><div class="st">Tortlar</div>${CK.map(([n,p,c],k)=>`<div class="cd" id="cd${k}" style="left:${14+k*168}px"><div class="cph">${CAKE(c[0],c[1],c[2])}</div><div class="cn">${n}</div><div class="cp">${p} ₼</div><div class="ca">+</div></div>`).join('')}</div>
+  <div class="sec" id="sc1" style="top:756px;height:262px"><div class="st">Sifariş</div>${['30 dek','31 dek','1 yan'].map((d,k)=>`<div class="chp" id="dy${k}" style="left:${14+k*168}px">${d}</div>`).join('')}
+    <div class="fld">Yazı: Yeni iliniz mübarək!</div><div class="btn" id="obtn">Sifariş et</div></div>
+  <div class="sec" id="sc2" style="top:1036px;height:70px"><div class="ct" style="left:14px;background:#25D366;color:#fff">WhatsApp</div><div class="ct" style="left:266px;border:3px solid #4A2C2A;line-height:60px">Zəng et</div></div>
+  <div class="sec" id="sc3" style="top:1126px;height:250px"><div class="map">${MAP}<div class="pc" id="pcard">Şirin Dilim · Yasamal</div></div></div>
+  <div class="ft">sirindilim.az · Hər gün 09:00–21:00<br>Çatdırılma Bakı daxili</div>`;
+  s.innerHTML=h}
+buildSite();
+const SX=280,SY=552;
+function scrollAt(t){let s=0;for(const [a,b,f,g] of T.sc){if(t>=a)s=lerp(f,g,eIO(P(t,a,b-a)))}return s}
+function callout(lab,r,t0,t1,t){if(t<t0||t>t1)return '';const q=eOB(P(t,t0,.35)),o=1-P(t,t1-.25,.25);const [x,y,w,h]=r;
+  const cy=y+Math.min(h/2,60);const ex=x-6;const pw=lab.length*17+54;const cx=145;const lx=cx+pw/2;
+  return `<g opacity="${o}"><rect x="${x-5}" y="${y-5}" width="${w+10}" height="${h+10}" rx="22" fill="none" stroke="#C8FF2E" stroke-width="5" stroke-dasharray="14 10" opacity="${eOC(P(t,t0+.1,.3))}"/>
+  <line x1="${lx}" y1="${cy}" x2="${lerp(lx,ex,eOC(P(t,t0,.3)))}" y2="${cy}" stroke="#C8FF2E" stroke-width="4" stroke-dasharray="2 10"/><circle cx="${ex}" cy="${cy}" r="${9*q}" fill="#C8FF2E"/>
+  <g transform="translate(${cx} ${cy}) scale(${q})"><rect x="${-pw/2}" y="-31" width="${pw}" height="62" rx="31" fill="#C8FF2E" stroke="#07070C" stroke-width="4"/>
+  <text x="0" y="10" text-anchor="middle" font-family="Inter Display" font-weight="800" font-size="29" fill="#07070C">${lab}</text></g></g>`}
+const CLB=['Vitrin','Sifariş','Əlaqə','Xəritə'];
+const SCROLL_AT_DROP=[0,0,260,470];
+const slotStage=(i,s)=>{const [y,h]=SLOTS[i];return [SX+14,SY+y-s,492,h]};
+const slotC=i=>{const [y,h]=SLOTS[i];return SY+y+h/2-SCROLL_AT_DROP[i]};
+// ---- cursor ----
+const R0=[935,1250];
+const KF=[[1.5,R0,.4,380]];
+T.blk.forEach(([c,g,d],i)=>{const y=slotC(i);KF.push([g,[150,y],g-c>.55?.55:.45,240],[d,[530,y],d-g-.05,0]);if(i<3)KF.push([d+.6,R0,.45,200])});
+KF.push([T.pub,[740,522],.6,300],[13.6,R0,.45,200],[T.card,[380,1140],.45,220],[T.day,[538,1052],.4,160],[T.btn,[540,1196],.3,90],[17.1,R0,.45,200],[18.7,[1260,1000],.4,200]);
+const TAPS=[T.pub,T.card,T.day,T.btn];
+const GRABS=T.blk.map(b=>b[1]),DROPS=T.blk.map(b=>b[2]);
+const hopv=(t,t0,t1,a,b,h)=>{const p=P(t,t0,t1-t0),e=eIO(p);return{x:lerp(a[0],b[0],e),y:lerp(a[1],b[1],e)-Math.sin(Math.PI*p)*h,p,dir:h?Math.sign(b[0]-a[0]):0,drag:!h}};
+function curState(t){let rot=0,sx=1,sy=1,vis=t>=T.curIn&&t<18.95,sc=.9,eye=1,lx=0,m=null;
+  if(t<KF[0][0])m=hopv(t,T.curIn,KF[0][0],[1180,1980],R0,380);
+  else{m={x:KF[KF.length-1][1][0],y:KF[KF.length-1][1][1],p:1};
+    for(let i=1;i<KF.length;i++){const [ta,pa]=KF[i-1],[tb,pb,d,h]=KF[i];if(t<tb){m=t<tb-d?{x:pa[0],y:pa[1],p:1,idle:pa===R0}:hopv(t,tb-d,tb,pa,pb,h);break}}}
+  let x=m.x,y=m.y;
+  if(m.drag&&m.p<1){rot=-12;sx=1.08;sy=.94;lx=1.6;eye=1.1;y+=Math.sin(t*14)*3}
+  else if(m.p<1){sy=1+.18*Math.sin(Math.PI*m.p);sx=1/sy;rot=Math.sin(Math.PI*m.p)*(m.dir>0?14:m.dir<0?-14:0)}
+  for(const c of [1.5,...TAPS,...GRABS,...DROPS]){if(t>=c&&t<c+.2){const k2=Math.sin(Math.PI*(t-c)/.2);sy*=1-.3*k2;sx*=1+.22*k2}}
+  if(t>=1.6&&t<2.7){lx=Math.sin(t*5)*1.6;eye=1.15}
+  for(const d of DROPS){if(t>=d+.1&&t<d+.6){eye=1.3;lx=-1.2}}
+  if(t>=T.n1&&t<T.n2+.6){eye=1.3;lx=-1.6}
+  if(m.idle){y+=Math.sin(t*6)*5;rot+=Math.sin(t*2.6)*7;lx=-1.4}
+  return{x,y,rot,sx:sx*sc,sy:sy*sc,vis,eye,lx}}
+{{GRAIN}}
+const SH2=[[T.hookA+.05,6],...T.blk.map(b=>[b[2],7]),[T.wave0,6],[T.btn,6],[T.n1,5],[T.drop,22],[T.t6b,14],[T.tile,10],[T.click2,10]];
+const H=['x0','x1','x2','x3','x4','x5','x6'];
+function star(x,y,r,a){let d=`M${x} ${y-r}`;for(let k=0;k<4;k++){const a2=(k+1)*Math.PI/2;d+=` Q${x} ${y} ${x+Math.sin(a2)*r} ${y-Math.cos(a2)*r}`}
+  return `<path d="${d}" fill="#C8FF2E" stroke="none" transform="rotate(${a} ${x} ${y})"/>`}
+const GLN=[[200,700],[880,640],[860,1100],[200,1300],[900,1500],[190,980],[540,460]];
+function tapK(t,t0,d=.25){return t>=t0&&t<t0+d?Math.sin(Math.PI*P(t,t0,d)):0}
+function render(t){
+  $('dots').style.transform=`translate(${-t*12}px,${-t*20}px)`;
+  $('g1').style.transform=`translate(${Math.sin(t*.5)*70}px,${Math.cos(t*.4)*60}px)`;$('g2').style.transform=`translate(${Math.cos(t*.45)*70}px,${Math.sin(t*.35)*70}px)`;
+  let sx=0,sy=0;for(const [t0,a] of SH2){const d=t-t0;if(d>0&&d<.35){const k=Math.pow(1-d/.35,2);sx+=Math.sin(d*97)*a*k;sy+=Math.cos(d*83)*a*.6*k}}
+  $('world').style.transform=`translate(${sx}px,${sy}px)`;grain(Math.round(t*60));
+  let fl=0;for(const [t0,a] of [[T.drop,.38],[T.t6b,.2]]){const d=t-t0;if(d>=0&&d<.35)fl=Math.max(fl,a*(1-d/.35))}$('flashL').style.opacity=fl;
+  {const lb=$('lbl');const o=1-P(t,T.tile-.1,.3);lb.style.opacity=o;lb.style.display=o>0?'block':'none'}
+  if(show('sMain',t,0,T.outro0+.5)){
+    hline($('h0a'),t,T.hookA,T.hookOut,.14);hline($('h0b'),t,T.hookB,T.hookOut,.16);
+    if(t<.12){$('h0a').style.opacity=1;$('h0a').style.filter='';$('h0a').style.transform='scale(1)'}
+    H.forEach((id,i)=>{hline($(id+'a'),t,T.hA[i],T.hOut[i],.4);hline($(id+'b'),t,T.hA[i]+.15,T.hOut[i],.4)});
+    let fx='';
+    const en=eOC(P(t,0,.5)),fo=eIC(P(t,T.outro0,.45));
+    const s=scrollAt(t);
+    // phone
+    let bump=1;for(const d of DROPS){const q=P(t,d,.35);if(q>0&&q<1)bump+=.018*Math.sin(Math.PI*q)}
+    {const pw=$('phw');pw.style.transformOrigin='540px 1065px';pw.style.transform=`translateY(${fo*60}px) scale(${lerp(.96,1,en)*bump*(1-.1*fo)})`;pw.style.opacity=1-fo}
+    $('site').style.transform=`translateY(${-s}px)`;
+    // slots & sections
+    T.blk.forEach(([c,g,d],i)=>{const sl=$('sl'+i),sc=$('sc'+i);
+      const hl=t>=g&&t<d;sl.style.opacity=t<d?1:1-P(t,d,.12);sl.style.borderColor=hl?'#7B61FF':'#E2C9B8';sl.style.color=hl?'#7B61FF':'#C9A898';
+      sl.style.transform=`scale(${hl?1+.015*Math.sin(t*10):1})`;
+      if(t<d){sc.style.opacity=0}else{const p=P(t,d,.5);sc.style.opacity=eOC(clamp(p*2.5));sc.style.transform=`translateY(${(1-eOB(p))*30}px) scale(${lerp(.92,1,eOB(p))})`;sc.style.transformOrigin='50% 0'}
+      // children stagger
+      [...sc.children].forEach((ch,k)=>{if(t<d)return;const p=P(t,d+.05+k*.06,.4);ch.style.opacity=eOC(clamp(p*2));ch.style.transform=`translateY(${(1-eOC(p))*24}px)`});
+      // chip
+      const ch=$('bc'+i);if(t<c||t>=d+.25){ch.style.opacity=0}else{
+        let x,y,scl=1,o=1;const cyy=slotC(i);
+        if(t<g){const p=P(t,c,.45);x=145;y=cyy;scl=lerp(.5,1,eOB(p));o=eOC(clamp(p*2.2))}
+        else if(t<d){const cs=curState(t);x=cs.x-20;y=cs.y+24;scl=1.06;}
+        else{const p=P(t,d,.25);x=530;y=cyy;scl=lerp(1.06,1.6,eOC(p));o=1-p}
+        ch.style.opacity=o;ch.style.transform=`translate(${x-118}px,${y-43}px) scale(${scl}) rotate(${t>=g&&t<d?-4:0}deg)`;ch.style.boxShadow=t>=g&&t<d?'0 30px 60px rgba(0,0,0,.6)':''}
+      if(t>=d&&t<d+.55){const r=slotStage(i,SCROLL_AT_DROP[i]);fx+=lines(540,r[1]+r[3]/2,12,Math.min(r[3]/2,120),36,P(t,d,.55),'#C8FF2E',5)}
+      fx+=callout(CLB[i],slotStage(i,SCROLL_AT_DROP[i]),d+.15,i<3?d+1.1:d+.75,t)});
+    // url + publish
+    {const pub=t>=T.pub;$('upt').innerHTML=pub?'🔒 sirindilim.az':'sirindilim.az · <span style="color:#B79A90">qaralama</span>';
+      const pb=$('pubb');pb.textContent=pub?'Yayında ✓':'Yayımla';pb.style.background=pub?'#C8FF2E':'#7B61FF';pb.style.color=pub?'#07070C':'#fff';
+      pb.style.transform=`scale(${(1-.12*tapK(t,T.pub))*(t>=T.blk[3][2]+.4&&t<T.pub?1+.05*Math.sin(t*12):1)})`}
+    {let w='';if(t>=T.wave0&&t<T.wave1+.4){const p=eIO(P(t,T.wave0,T.wave1-T.wave0)),o=1-P(t,T.wave1,.4);const y=lerp(-80,1240,p);
+        let d=`M-10 ${y}`;for(let x=-10;x<=530;x+=20)d+=` L${x} ${y+Math.sin(x/40+t*8)*18}`;
+        w=`<g opacity="${o}"><path d="${d} L530 -100 L-10 -100Z" fill="rgba(200,255,46,.18)"/><path d="${d}" fill="none" stroke="#C8FF2E" stroke-width="12" style="filter:drop-shadow(0 0 12px rgba(200,255,46,.9))"/></g>`}
+      $('wipe').innerHTML=w}
+    if(t>=T.pub&&t<T.pub+.5)fx+=lines(740,522,10,40,30,P(t,T.pub,.5),'#C8FF2E',5);
+    // live use: card, date, button
+    [0,1,2].forEach(k=>{const c=$('cd'+k);const on=k==0&&t>=T.card&&t<18.9;c.style.borderColor=on?'#D6336C':'#F0DDD0';c.style.boxShadow=on?'0 10px 26px rgba(214,51,108,.3)':'none';
+      c.style.transform=`scale(${1-.05*tapK(t,T.card)*(k==0?1:0)})`;c.querySelector('.ca').textContent=on?'✓':'+'});
+    [0,1,2].forEach(k=>{const c=$('dy'+k);const on=k==1&&t>=T.day;c.style.background=on?'#4A2C2A':'#fff';c.style.color=on?'#fff':'#4A2C2A';c.style.borderColor=on?'#4A2C2A':'#E8D3C4';
+      c.style.transform=`scale(${1-.08*tapK(t,T.day)*(k==1?1:0)})`});
+    {const b=$('obtn');const on=t>=T.btn;b.style.background=on?'#2F9E5B':'#D6336C';b.textContent=on?'Qəbul edildi ✓':'Sifariş et';b.style.transform=`scale(${1-.06*tapK(t,T.btn)})`}
+    const ts=$('toast');pop(ts,t,T.toast,{d:.45,y:30,s:.7});if(t>17.15)ts.style.opacity=(+ts.style.opacity)*(1-P(t,17.15,.3));
+    pop($('nt1'),t,T.n1,{d:.5,y:-60,s:.8});pop($('nt2'),t,T.n2,{d:.5,y:-60,s:.8});
+    if(t>=T.n1&&t<T.n1+.5)fx+=lines(203,1293,8,40,26,P(t,T.n1,.5),'#C8FF2E',5);if(t>=T.n2&&t<T.n2+.5)fx+=lines(203,1443,8,40,26,P(t,T.n2,.5),'#C8FF2E',5);
+    TAPS.forEach(w=>{if(t>=w&&t<w+.45&&w!=T.pub){const kf=KF.find(k=>k[0]==w);fx+=lines(kf[1][0],kf[1][1],8,30,24,P(t,w,.45),'#C8FF2E',5)}});
+    $('twv').style.strokeDashoffset=1-eOC(P(t,T.twave,.7));$('twv').style.opacity=1-fo;
+    [0,1,2,3,4,5,6].forEach(k=>{const g2=T.glint+k*.1;if(t>=g2&&t<g2+.65){const q=P(t,g2,.65);fx+=star(GLN[k][0],GLN[k][1],44*Math.sin(Math.PI*q),q*90)}});
+    $('fxg').innerHTML=fx;
+    const c=curState(t);const cc=$('cc');cc.style.opacity=c.vis?1:0;
+    cc.style.transform=`translate(${c.x-10}px,${c.y-10}px) rotate(${c.rot}deg) scale(${c.sx},${c.sy})`;
+    const bl2=(t%2.7)<.12;const ey=bl2?.15:Math.min(c.eye,1);
+    $('eyes').setAttribute('transform',`translate(${c.lx} ${15.5*(1-ey)}) scale(${c.eye>1?c.eye:1} ${ey*(c.eye>1?c.eye:1)})`);
+  }
+{{S6}}
+}
+window.render=render;render(0);
+window.measure=()=>[...document.querySelectorAll('.ln,#l6b,#l6a,#toast,#lbl span,.nt')].map(e=>[e.id||e.textContent.slice(0,14),Math.round(e.getBoundingClientRect().width),Math.round(e.getBoundingClientRect().left)]);
+</script>
+</body>
+</html>
