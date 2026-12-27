@@ -1,0 +1,13 @@
+{
+ "date": "2026-12-27",
+ "premade": true,
+ "video": "reels/2026-12-27-setir-setir.mp4",
+ "cover_ms": 1000,
+ "caption_instagram": "Sən şəkil çək, saytını biz yazaq.\nFotostudiya üçün sayt — sətir-sətir.\n\n#keşfet #kesfet #baku #azerbaycan #biznes #sayt #sahibkar #webdizayn #fotostudiya",
+ "caption_tiktok": "Sən şəkil çək, saytını biz yazaq.\nFotostudiya üçün sayt — sətir-sətir.\n\n#keşfet #kesfet #baku #azerbaycan #biznes #sayt #sahibkar #webdizayn #fotostudiya #fyp",
+ "tiktok_scheduled_in_metricool": true,
+ "metricool_post_id": 487809241,
+ "instagram_container_pending": false,
+ "instagram_published": false,
+ "note": "Made by the late 2026-12-26 run (fired 10:48 Baku on 27 Dec). TikTok already scheduled in Metricool for 18:00 — do NOT schedule again. No Instagram container was created: the regular 17:05 run must do the Instagram steps (refresh token, container, publish at 18:00), then set instagram_published true. Do not make a new video today."
+}
