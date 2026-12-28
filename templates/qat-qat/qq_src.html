@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<style>
+{{CSS_BASE}}
+.hl{font-size:94px}
+#phw{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0}
+#ph{position:absolute;left:262px;top:470px;width:556px;height:1190px;border-radius:64px;background:#0B0B12;border:3px solid #3A3A4F;box-shadow:0 40px 120px rgba(0,0,0,.7)}
+#scr{position:absolute;left:280px;top:488px;width:520px;height:1154px;border-radius:48px;overflow:hidden;background:#F6F1E9}
+.url{position:absolute;left:0;top:0;width:520px;height:64px;background:#ECE4D8;z-index:6}
+.url .up{position:absolute;left:22px;top:12px;width:476px;height:40px;border-radius:20px;background:#F6F1E9;font-family:'Poppins',sans-serif;font-size:18px;font-weight:600;line-height:40px;padding-left:18px;box-sizing:border-box;color:#7D7268;white-space:nowrap}
+.site{position:absolute;left:0;top:64px;width:520px;height:1760px;font-family:'Poppins',sans-serif;color:#1F1B16;background:#F6F1E9}
+.site .a{position:absolute}
+.lg{left:18px;top:14px;display:flex;align-items:center;gap:12px;font-family:'Lora',serif;font-weight:700;font-size:29px;white-space:nowrap}
+.lgi{width:46px;height:46px;border-radius:14px;background:#1F1B16;position:relative}
+.burg{left:458px;top:22px;width:40px;height:32px}
+.hr{left:14px;top:84px;width:492px;height:296px;border-radius:22px;overflow:hidden}
+.ht{left:26px;top:28px;font-family:'Lora',serif;font-weight:700;font-size:42px;line-height:1.1;color:#fff;white-space:nowrap;text-shadow:0 2px 12px rgba(0,0,0,.25)}
+.hs{left:28px;top:132px;font-size:19px;font-weight:600;color:#FFE9D6;white-space:nowrap}
+.hp{left:26px;top:206px;height:56px;padding:0 26px;border-radius:16px;background:#fff;color:#2F5D4A;font-size:21px;font-weight:700;line-height:56px;white-space:nowrap}
+.sec{position:absolute;left:0;width:520px}
+.sec .ttl{position:absolute;left:18px;top:0;font-family:'Lora',serif;font-weight:700;font-size:30px;white-space:nowrap}
+.ph0{position:absolute;left:14px;width:492px;border-radius:20px;border:3px dashed #D3C6B3;box-sizing:border-box;font-family:'Poppins',sans-serif;font-weight:600;font-size:24px;color:#A89A86;text-align:center}
+.cd{position:absolute;top:50px;width:156px;height:190px;border-radius:18px;background:#fff;border:3px solid #E4D9C9;box-sizing:border-box;overflow:hidden}
+.cd .ic{position:absolute;left:0;top:10px;width:150px;height:80px}
+.cd .cn{position:absolute;left:0;width:150px;top:96px;text-align:center;font-size:20px;font-weight:700;white-space:nowrap}
+.cd .cp{position:absolute;left:0;width:150px;top:128px;text-align:center;font-size:26px;font-weight:800;color:#2F5D4A;white-space:nowrap}
+.gt{position:absolute;width:156px;height:120px;border-radius:14px;overflow:hidden}
+.dc{position:absolute;top:50px;width:156px;height:64px;border-radius:16px;border:3px solid #E4D9C9;background:#fff;box-sizing:border-box;font-size:21px;font-weight:700;text-align:center;line-height:58px;white-space:nowrap}
+.rb{position:absolute;left:14px;top:130px;width:492px;height:72px;border-radius:18px;background:#2F5D4A;color:#fff;font-size:27px;font-weight:700;text-align:center;line-height:72px;white-space:nowrap}
+.ct{position:absolute;top:44px;width:240px;height:66px;border-radius:16px;box-sizing:border-box;font-size:22px;font-weight:700;line-height:66px;text-align:center;white-space:nowrap}
+.map{position:absolute;left:14px;top:122px;width:492px;height:196px;border-radius:18px;overflow:hidden}
+.pc{position:absolute;left:150px;top:128px;height:52px;padding:0 20px;border-radius:16px;background:#fff;color:#1F1B16;box-shadow:0 6px 18px rgba(0,0,0,.22);font-size:19px;font-weight:700;line-height:52px;white-space:nowrap;opacity:0}
+.ft{position:absolute;left:0;top:1580px;width:520px;height:130px;background:#ECE4D8;color:#7D7268;font-size:17px;font-weight:600;text-align:center;padding-top:30px;box-sizing:border-box;line-height:1.6}
+#lb{position:absolute;left:0;top:0;width:520px;height:1154px;z-index:7;background:rgba(10,8,6,.86);opacity:0;display:none}
+#lbp{position:absolute;left:0;top:0;width:156px;height:120px;border-radius:14px;overflow:hidden;transform-origin:0 0}
+#lbc{position:absolute;left:0;width:520px;top:770px;text-align:center;font-family:'Poppins',sans-serif;font-weight:600;font-size:22px;color:#E9E1D8;opacity:0;white-space:nowrap}
+#wv{position:absolute;left:0;top:0;width:520px;height:1154px;z-index:8;pointer-events:none}
+#ed{position:absolute;left:30px;top:560px;width:490px;height:480px;border-radius:30px;background:#12121B;border:3px solid #3A3A4F;box-shadow:0 30px 80px rgba(0,0,0,.6);overflow:hidden}
+#ed .bar{position:absolute;left:0;top:0;width:490px;height:58px;background:#1E1E2B;border-bottom:2px solid #2B2B3A}
+#ed .bar i{position:absolute;top:22px;width:14px;height:14px;border-radius:7px}
+#ed .tab{position:absolute;left:96px;top:10px;height:40px;padding:0 18px;border-radius:12px;background:#12121B;font-family:'DejaVu Sans Mono',monospace;font-weight:400;font-size:19px;line-height:40px;color:#F5F5FA;white-space:nowrap}
+#ed .tab b{color:#C8FF2E;font-weight:400}
+.row{position:absolute;left:0;width:490px;height:46px;font-family:'DejaVu Sans Mono',monospace;font-weight:400;font-size:21px;line-height:46px;white-space:pre}
+.row .n{position:absolute;left:0;width:44px;text-align:right;color:#4E4E66}
+.row .c{position:absolute;left:64px;top:0}
+.row .ok{position:absolute;top:9px;height:28px;padding:0 10px;border-radius:14px;background:#C8FF2E;color:#07070C;font-family:'Inter Display';font-weight:800;font-size:17px;line-height:28px;opacity:0}
+#caretX{position:absolute;width:3px;height:28px;background:#C8FF2E;box-shadow:0 0 10px #C8FF2E}
+.row .ic2{position:absolute;left:22px;top:14px;width:34px;height:34px;border-radius:10px}
+.row .nm{position:absolute;left:74px;top:0;font-family:'Inter Display';font-weight:800;font-size:25px;color:#F5F5FA;line-height:62px}
+.row .sw{position:absolute;left:400px;top:13px;width:66px;height:36px;border-radius:18px;background:#2B2B3A;border:2px solid #3A3A4F;box-sizing:border-box}
+.row .sw i{position:absolute;top:3px;width:26px;height:26px;border-radius:13px;background:#A9A9C2}
+.kbt{position:absolute;font-family:'Inter Display';font-weight:800;color:#A9A9C2;font-size:22px;white-space:nowrap}
+.ksw{position:absolute;top:120px;width:66px;height:66px;border-radius:18px;border:3px solid #3A3A4F;box-sizing:border-box}
+#kb{position:absolute;left:30px;top:1072px;width:490px;height:280px;border-radius:30px;background:#12121B;border:3px solid #3A3A4F;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.k{position:absolute;height:54px;border-radius:12px;background:#1E1E2B;border:2px solid #3A3A4F;border-bottom-width:5px;box-sizing:border-box;font-family:'Inter Display';font-weight:800;font-size:20px;color:#A9A9C2;text-align:center;line-height:46px}
+#toast{position:absolute;left:115px;top:1560px;width:850px;height:84px;border-radius:42px;background:#C8FF2E;color:#07070C;font-size:34px;text-align:center;line-height:84px;opacity:0;box-shadow:0 20px 60px rgba(0,0,0,.5);white-space:nowrap}
+.nt{position:absolute;left:150px;width:780px;height:126px;border-radius:30px;background:#12121B;border:3px solid #3A3A4F;box-shadow:0 24px 60px rgba(0,0,0,.6);opacity:0;box-sizing:border-box;padding:20px 26px 0 108px;white-space:nowrap}
+.nt i{position:absolute;left:24px;top:24px;width:66px;height:66px;border-radius:20px;background:#25D366}
+.nt i:after{content:'';position:absolute;left:17px;top:17px;width:32px;height:32px;border-radius:16px;border:4px solid #fff;box-sizing:border-box}
+.nt .a{position:static;display:block;font-size:26px;color:#A9A9C2}
+.nt .b{position:static;display:block;font-size:34px;color:#F5F5FA;margin-top:4px}
+.nt .b em{font-style:normal;color:#C8FF2E}
+#lbl{position:absolute;left:0;top:1716px;width:1080px;text-align:center}
+#lbl span{display:inline-flex;align-items:center;gap:16px;height:76px;padding:0 34px;border-radius:38px;background:#12121B;border:3px solid #3A3A4F;font-size:34px;color:#F5F5FA;letter-spacing:-0.01em}
+#lbl span i{width:16px;height:16px;border-radius:8px;background:#C8FF2E;box-shadow:0 0 14px #C8FF2E}
+#lbl span em{font-style:normal;color:#C8FF2E}
+#ov{position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:visible}
+#cc{position:absolute;left:0;top:0;width:134px;height:185px;transform-origin:10px 10px;opacity:0;filter:drop-shadow(0 10px 18px rgba(0,0,0,.5))}
+{{CSS_S67}}
+#l6a{font-size:120px}
+#l6b,#l6s{font-size:112px}
+#ul6{left:150px;width:780px}
+</style>
+</head>
+<body>
+<div id="stage"><div id="world">
+  <div id="dotsWrap"><div id="dots"></div></div>
+  <div class="glow" id="g1"></div><div class="glow" id="g2"></div>
+  <div class="full" id="sMain">
+    <div class="hl" id="h0"><span class="ln" id="h0a">Mebel salonuna</span><span class="ln lime" id="h0b">sayt quraq?</span></div>
+    <div class="hl" id="x0"><span class="ln" id="x0a">Bir toxunuş —</span><span class="ln lime" id="x0b">kataloq hazır.</span></div>
+    <div class="hl" id="x1"><span class="ln" id="x1a">Bir də —</span><span class="ln lime" id="x1b">rəng seçimi.</span></div>
+    <div class="hl" id="x2"><span class="ln" id="x2a">Sonra —</span><span class="ln lime" id="x2b">onlayn sifariş.</span></div>
+    <div class="hl" id="x3"><span class="ln" id="x3a">Axırda —</span><span class="ln lime" id="x3b">WhatsApp, xəritə.</span></div>
+    <div class="hl" id="x4"><span class="ln" id="x4a">Rəngini dəyiş,</span><span class="ln lime" id="x4b">divanı seç.</span></div>
+    <div class="hl" id="x5"><span class="ln" id="x5a">Sifariş</span><span class="ln lime" id="x5b">WhatsApp-a gəlir.</span></div>
+    <div class="hl" id="x6"><span class="ln" id="x6a">Mebelin də</span><span class="ln lime" id="x6b">onlayn satılsın.</span></div>
+    <div id="ed"><div class="bar"><i style="left:22px;background:#FF5F57"></i><i style="left:44px;background:#FEBC2E"></i><i style="left:66px;background:#28C840"></i><div class="tab">Qatlar · <b>qozmebel.az</b></div></div><div id="rows"></div></div>
+    <div id="kb"></div>
+    <div id="phw">
+      <div id="ph"></div>
+      <div id="scr">
+        <div class="url"><div class="up" id="urlT">🔒 qozmebel.az</div></div>
+        <div class="site" id="site"></div>
+        <div id="lb"><div id="lbp"></div><div id="lbc">Ailə çəkilişi · Bulvar</div></div>
+        <svg id="wv" viewBox="0 0 520 1154"></svg>
+      </div>
+    </div>
+    <div class="nt" id="nt1" style="top:560px"><i></i><span class="a">WhatsApp · indi</span><span class="b">Yeni sifariş: <em>Divan · Sabah</em></span></div>
+    <div id="toast">Sifariş qəbul edildi ✓ Divan · 690 ₼</div>
+    <svg id="ov" viewBox="0 0 1080 1920"><path id="twv" d="M250 1690 Q 320 1650 390 1690 T 530 1690 T 670 1690 T 830 1690" pathLength="1" fill="none" stroke="#C8FF2E" stroke-width="12" stroke-linecap="round" stroke-dasharray="1" stroke-dashoffset="1" style="filter:drop-shadow(0 0 14px rgba(200,255,46,.8))"/><g id="fxg" stroke-linecap="round"></g></svg>
+    <svg id="cc" viewBox="-4 -4 32 44"><g id="ccb"><polygon points="0,0 0,29 8,22 14,35 19,33 13,20 23,20" fill="#F5F5FA" stroke="#07070C" stroke-width="1.6" stroke-linejoin="round"/>
+      <g id="eyes"><ellipse cx="4.6" cy="14.2" rx="2" ry="2.8" fill="#07070C"/><ellipse cx="9.8" cy="16.8" rx="2" ry="2.8" fill="#07070C"/><circle cx="5.2" cy="13.2" r=".7" fill="#fff"/><circle cx="10.4" cy="15.8" r=".7" fill="#fff"/></g></g></svg>
+  </div>
+{{HTML_S67}}
+  <div id="lbl"><span><i></i>Sayt hazırlayırıq · <em>@buildwave.dev</em></span></div>
+  <div class="full" id="flashL"></div>
+</div>
+<div class="full" id="vig"></div>
+<canvas id="grain" width="540" height="960"></canvas>
+</div>
+<script>
+{{HELPERS}}
+// ---------------- site: Qoz Mebel (qozmebel.az) — furniture shop ----------------
+const SOFA=(fill,x,y,w)=>{const k=w/300;return `<g transform="translate(${x} ${y}) scale(${k})"><rect x="0" y="40" width="300" height="90" rx="26" style="fill:${fill}"/><rect x="18" y="0" width="264" height="80" rx="26" style="fill:${fill}" opacity=".88"/><rect x="-14" y="46" width="52" height="94" rx="22" style="fill:${fill}"/><rect x="262" y="46" width="52" height="94" rx="22" style="fill:${fill}"/><rect x="40" y="70" width="108" height="44" rx="14" fill="#fff" opacity=".14"/><rect x="152" y="70" width="108" height="44" rx="14" fill="#fff" opacity=".14"/><rect x="18" y="136" width="14" height="24" rx="4" fill="#6B4A2E"/><rect x="268" y="136" width="14" height="24" rx="4" fill="#6B4A2E"/></g>`};
+const HERO=`<svg viewBox="0 0 492 296" width="492" height="296" style="position:absolute;left:0;top:0"><rect width="492" height="296" fill="#2F5D4A"/><rect y="236" width="492" height="60" fill="#8A5A36"/><path d="M0 250 H492 M0 268 H492" stroke="#7A4E2E" stroke-width="3"/>
+<rect x="300" y="60" width="88" height="66" rx="6" fill="#E8C99B"/><rect x="308" y="68" width="72" height="50" rx="4" fill="#C9875A"/><circle cx="330" cy="88" r="10" fill="#F3E2C2"/>
+${SOFA('#E0A84A',270,160,190)}
+<g transform="translate(436 116)"><path d="M14 0 L34 0 L42 30 L6 30Z" fill="#F3E2C2"/><rect x="22" y="30" width="4" height="86" fill="#1F1B16"/><ellipse cx="24" cy="118" rx="18" ry="5" fill="#1F1B16"/></g>
+</svg>`;
+const PK=[['Kreslo','240',`<rect x="45" y="22" width="60" height="40" rx="12" fill="#B57B4A"/><rect x="36" y="44" width="78" height="26" rx="10" fill="#B57B4A"/><rect x="44" y="68" width="6" height="10" fill="#6B4A2E"/><rect x="100" y="68" width="6" height="10" fill="#6B4A2E"/>`],
+ ['Divan','690',`<g class="dvi">${SOFA('var(--sofa)',22,14,106)}</g>`],
+ ['Masa','180',`<rect x="26" y="30" width="98" height="12" rx="5" fill="#8A5A36"/><rect x="36" y="42" width="7" height="36" fill="#6B4A2E"/><rect x="107" y="42" width="7" height="36" fill="#6B4A2E"/><circle cx="58" cy="22" r="8" fill="#7FB069"/><rect x="54" y="22" width="8" height="8" fill="#C9875A"/>`]];
+const COLS=[['Zeytun','#6B7F3A'],['Mavi','#3E6A8A'],['Terrakota','#C0623F'],['Boz','#8C8A86']];
+const MAP=`<svg viewBox="0 0 492 196" width="492" height="196" style="position:absolute;left:0;top:0"><rect width="492" height="196" fill="#EAE3D6"/>
+<rect x="320" y="16" width="140" height="70" rx="14" fill="#BFD8B8"/><path d="M0 120 C120 100 260 140 492 92" stroke="#fff" stroke-width="24" fill="none"/><path d="M150 0 L200 196" stroke="#fff" stroke-width="18"/><path d="M370 196 L410 0" stroke="#fff" stroke-width="12"/><path d="M0 46 L492 30" stroke="#fff" stroke-width="10"/>
+<rect x="30" y="140" width="90" height="40" rx="10" fill="#DDD2C0"/><rect x="250" y="150" width="80" height="36" rx="10" fill="#DDD2C0"/>
+<ellipse class="mpsh" cx="250" cy="108" rx="16" ry="5" fill="rgba(0,0,0,.25)" opacity="0"/>
+<g class="mpin" opacity="0"><path d="M250 106 C236 82 226 72 226 58 a24 24 0 0 1 48 0 c0 14 -10 24 -24 48z" fill="#2F5D4A"/><circle cx="250" cy="58" r="9" fill="#fff"/></g></svg>`;
+const SEC=[{top:400,h:250,tag:'+ Kataloq'},{top:660,h:312,tag:'+ Rəng seçimi'},{top:990,h:210,tag:'+ Sifariş'},{top:1220,h:330,tag:'+ WhatsApp · Xəritə'}];
+$('site').innerHTML=`<div class="a lg"><div class="lgi"><svg viewBox="0 0 46 46" width="46" height="46" style="position:absolute;left:0;top:0"><rect x="10" y="12" width="26" height="14" rx="5" fill="#E0A84A"/><rect x="8" y="22" width="30" height="10" rx="4" fill="#E0A84A"/><rect x="11" y="31" width="4" height="6" fill="#fff"/><rect x="31" y="31" width="4" height="6" fill="#fff"/></svg></div>Qoz Mebel</div>
+  <svg class="a burg" viewBox="0 0 40 32"><path d="M4 6h32M4 16h32M4 26h22" stroke="#1F1B16" stroke-width="4" stroke-linecap="round"/></svg>
+  <div class="a hr">${HERO}<div class="a ht">Evinə rahatlıq<br>gətirək</div><div class="a hs">Divan · Kreslo · Masa</div><div class="a hp" style="color:#2F5D4A">Kataloq</div></div>
+  ${SEC.map((s,i)=>`<div class="ph0" id="ph${i}" style="top:${s.top}px;height:${s.h}px;line-height:${s.h-6}px">${s.tag}</div>`).join('')}
+  <div class="sec" id="sec0" style="top:400px;height:250px"><div class="ttl">Kataloq</div>${PK.map(([n,p,sv],k)=>`<div class="cd cd${k}" style="left:${14+k*168}px"><svg class="ic" viewBox="0 0 150 80">${sv}</svg><div class="cn">${n}</div><div class="cp">${p} ₼</div></div>`).join('')}</div>
+  <div class="sec" id="sec1" style="top:660px;height:312px"><div class="ttl">Rəngini seç</div><div class="a" style="left:14px;top:50px;width:492px;height:180px;border-radius:20px;background:#EDE5D7;overflow:hidden"><svg viewBox="0 0 492 180" width="492" height="180"><rect y="150" width="492" height="30" fill="#D9CBB4"/>${SOFA('var(--sofa)',96,22,300)}</svg></div>
+    <div class="a" style="left:18px;top:250px;font-size:21px;font-weight:700;color:#7D7268">Rəng:</div>${COLS.map(([n,c],k)=>`<div class="a swc swc${k}" style="left:${124+k*70}px;top:246px;width:52px;height:52px;border-radius:26px;background:${c};box-sizing:border-box"></div>`).join('')}<div class="a" id="cnm" style="left:402px;top:258px;font-size:19px;font-weight:700;white-space:nowrap">Boz</div></div>
+  <div class="sec" id="sec2" style="top:990px;height:210px"><div class="ttl">Çatdırılma</div>${['Bu gün','Sabah','Şənbə'].map((d,k)=>`<div class="dc dc${k}" style="left:${14+k*168}px">${d}</div>`).join('')}<div class="rb" id="rb">Sifariş et</div></div>
+  <div class="sec" id="sec3" style="top:1220px;height:330px"><div class="ttl">Əlaqə</div><div class="ct" style="left:14px;top:${44}px;background:#25D366;color:#fff">WhatsApp</div><div class="ct" style="left:266px;border:3px solid #1F1B16;line-height:60px">Zəng et</div><div class="map">${MAP}<div class="pc" style="left:138px">Qoz Mebel · Binəqədi</div></div></div>
+  <div class="ft">qozmebel.az · Hər gün 10:00–20:00<br>Bakı daxili çatdırılma</div>`;
+// ---- layers panel ----
+const LROWS=[['Logo, menyu','#E0A84A'],['Hero şəkil','#7FB069'],['Kataloq','#B57B4A'],['Rəng seçimi','#C0623F'],['Sifariş','#7B61FF'],['WhatsApp, xəritə','#25D366']];
+const ED=[30,560],RY0=70,RH=64;
+function TG(r){return[ED[0]+3+433,ED[1]+3+RY0+r*RH+31]}
+function tipT(r){const g=TG(r);return[g[0]+6,g[1]+8]}
+$('kb').innerHTML=`<div class="kbt" style="left:28px;top:24px;color:#F5F5FA">Stil</div><div class="kbt" style="left:300px;top:24px">Künc: 18 px</div>
+<div class="kbt" style="left:28px;top:62px;font-family:Lora;font-weight:700;font-size:40px;color:#F5F5FA">Aa <span style="font-family:'Inter Display';font-weight:800;font-size:22px;color:#A9A9C2">Lora</span></div>
+${['#F6F1E9','#2F5D4A','#E0A84A','#B57B4A','#1F1B16'].map((c,k)=>`<div class="ksw" style="left:${28+k*88}px;background:${c}"></div>`).join('')}
+<div class="kbt" style="left:28px;top:212px;font-size:20px">Şrift · Rəng · Künc — hamısı hazır</div>`;
+// ---- phone state ----
+const PA={s:.9,tx:309,ty:47},PB={s:1,tx:0,ty:0};
+function phoneAt(t){const e=eIO(P(t,T.mv0,T.mv1-T.mv0));return{s:lerp(PA.s,PB.s,e),tx:lerp(PA.tx,PB.tx,e),ty:lerp(PA.ty,PB.ty,e)}}
+function scrollAt(t){let s=0;for(const [a,b,f,g] of T.sc){if(t>=a)s=lerp(f,g,eIO(P(t,a,b-a)))}return s}
+function W(t,sx,sy){const p=phoneAt(t);return[p.tx+p.s*(280+sx),p.ty+p.s*(488+64+sy-scrollAt(t))]}
+function callout(lab,r,t0,t1,t){if(t<t0||t>t1)return '';const q=eOB(P(t,t0,.35)),o=1-P(t,t1-.25,.25);const [x,y,w,h]=r;
+  const cy=y+Math.min(h/2,60);const ex=x-6;const pw=lab.length*17+54;const cx=145;const lx=cx+pw/2;
+  return `<g opacity="${o}"><rect x="${x-5}" y="${y-5}" width="${w+10}" height="${h+10}" rx="22" fill="none" stroke="#C8FF2E" stroke-width="5" stroke-dasharray="14 10" opacity="${eOC(P(t,t0+.1,.3))}"/>
+  <line x1="${lx}" y1="${cy}" x2="${lerp(lx,ex,eOC(P(t,t0,.3)))}" y2="${cy}" stroke="#C8FF2E" stroke-width="4" stroke-dasharray="2 10"/><circle cx="${ex}" cy="${cy}" r="${9*q}" fill="#C8FF2E"/>
+  <g transform="translate(${cx} ${cy}) scale(${q})"><rect x="${-pw/2}" y="-31" width="${pw}" height="62" rx="31" fill="#C8FF2E" stroke="#07070C" stroke-width="4"/>
+  <text x="0" y="10" text-anchor="middle" font-family="Inter Display" font-weight="800" font-size="29" fill="#07070C">${lab}</text></g></g>`}
+// ---- cursor ----
+const R0=[935,1250];
+const LIVE=[[T.mv1,R0,.6,300],[T.gal,[570,1034],.5,220],[T.galOut,[430,1034],.35,90],[T.pk,[540,647],.45,160],[15.3,R0,.45,200],[T.day,[540,1174],.45,200],[T.btn,[540,1258],.35,100],[16.9,R0,.45,200],[T.ptap,[544,1540],.45,200],[18.7,[1260,1000],.4,200]];
+const TAPS=[T.gal,T.galOut,T.pk,T.day,T.btn,T.ptap];
+const hopv=(t,t0,t1,a,b,h)=>{const p=P(t,t0,t1-t0),e=eIO(p);return{x:lerp(a[0],b[0],e),y:lerp(a[1],b[1],e)-Math.sin(Math.PI*p)*h,p,dir:h?Math.sign(b[0]-a[0]):0}};
+function curState(t){let rot=0,sx=1,sy=1,vis=t>=T.curIn&&t<18.95,sc=.9,eye=1,lx=0,m=null,idle=false;
+  const endA=T.enter[3]+.35;
+  if(t<1.7){m=hopv(t,T.curIn,1.7,[1180,1980],tipT(2),380)}
+  else if(t<endA){// follow caret; hop between rows
+    let hopd=null;for(let k=0;k<3;k++){const a=T.enter[k]+.3,b=T.enter[k+1];if(t>=a&&t<b){const pa=tipT(2+k),pb=tipT(3+k);
+        if(t<a+.45)hopd=hopv(t,a,a+.45,pa,pb,70);else {hopd={x:pb[0],y:pb[1],p:1};idle=true}}}
+    if(hopd)m=hopd;else{const p=tipT(t<T.enter[0]+.3?2:5);m={x:p[0],y:p[1],p:1};idle=true}}
+  else{const last=tipT(5);m={x:last[0],y:last[1],p:1};let prev=last;let pt=endA;
+    for(const [tb,pb,d,h] of LIVE){if(t<tb){m=t<tb-d?{x:prev[0],y:prev[1],p:1,idle:prev===R0}:hopv(t,Math.max(pt,tb-d),tb,prev,pb,h);break}prev=pb;pt=tb;m={x:pb[0],y:pb[1],p:1}}
+    if(m.idle)idle=true}
+  let x=m.x,y=m.y;
+  if(m.p<1){sy=1+.18*Math.sin(Math.PI*m.p);sx=1/sy;rot=Math.sin(Math.PI*m.p)*(m.dir>0?14:m.dir<0?-14:0)}
+  // typing jiggle: tiny squash on every key
+  for(const ks of T.keys)for(const k of ks){if(t>=k&&t<k+.07){const q=Math.sin(Math.PI*(t-k)/.07);sy*=1-.07*q;sx*=1+.05*q}}
+  for(const c of [1.7,...T.enter,...TAPS]){if(t>=c&&t<c+.2){const k2=Math.sin(Math.PI*(t-c)/.2);sy*=1-.3*k2;sx*=1+.22*k2}}
+  for(const e of T.enter){if(t>=e&&t<e+T.fly+.4){eye=1.3;lx=1.6}}
+  if(t>=T.n1&&t<T.n1+.8){eye=1.3;lx=-1.6}
+  if(idle){y+=Math.sin(t*6)*4;rot+=Math.sin(t*2.6)*6;lx=lx||-1.2}
+  return{x,y,rot,sx:sx*sc,sy:sy*sc,vis,eye,lx}}
+{{GRAIN}}
+const SH2=[[T.hookA+.05,6],...T.enter.map(e=>[e+T.fly,5]),[T.gal,4],[T.btn,6],[T.n1,5],[T.drop,22],[T.t6b,14],[T.tile,10],[T.click2,10]];
+const H=['x0','x1','x2','x3','x4','x5','x6'];
+function star(x,y,r,a){let d=`M${x} ${y-r}`;for(let k=0;k<4;k++){const a2=(k+1)*Math.PI/2;d+=` Q${x} ${y} ${x+Math.sin(a2)*r} ${y-Math.cos(a2)*r}`}
+  return `<path d="${d}" fill="#C8FF2E" stroke="none" transform="rotate(${a} ${x} ${y})"/>`}
+const GLN=[[200,700],[880,640],[860,1100],[200,1300],[900,1500],[190,980],[540,460]];
+function tapK(t,t0,d=.25){return t>=t0&&t<t0+d?Math.sin(Math.PI*P(t,t0,d)):0}
+const qa=s=>document.querySelectorAll(s);
+function render(t){
+  $('dots').style.transform=`translate(${-t*12}px,${-t*20}px)`;
+  $('g1').style.transform=`translate(${Math.sin(t*.5)*70}px,${Math.cos(t*.4)*60}px)`;$('g2').style.transform=`translate(${Math.cos(t*.45)*70}px,${Math.sin(t*.35)*70}px)`;
+  let sx=0,sy=0;for(const [t0,a] of SH2){const d=t-t0;if(d>0&&d<.35){const k=Math.pow(1-d/.35,2);sx+=Math.sin(d*97)*a*k;sy+=Math.cos(d*83)*a*.6*k}}
+  $('world').style.transform=`translate(${sx}px,${sy}px)`;grain(Math.round(t*60));
+  let fl=0;for(const [t0,a] of [[T.drop,.38],[T.t6b,.2]]){const d=t-t0;if(d>=0&&d<.35)fl=Math.max(fl,a*(1-d/.35))}$('flashL').style.opacity=fl;
+  {const lb=$('lbl');const o=1-P(t,T.tile-.1,.3);lb.style.opacity=o;lb.style.display=o>0?'block':'none'}
+  if(show('sMain',t,0,T.outro0+.5)){
+    hline($('h0a'),t,T.hookA,T.hookOut,.14);hline($('h0b'),t,T.hookB,T.hookOut,.16);
+    if(t<.12){$('h0a').style.opacity=1;$('h0a').style.filter='';$('h0a').style.transform='scale(1)'}
+    H.forEach((id,i)=>{hline($(id+'a'),t,T.hA[i],T.hOut[i],.4);hline($(id+'b'),t,T.hA[i]+.15,T.hOut[i],.4)});
+    let fx='';
+    const fo=eIC(P(t,T.outro0,.45));
+    // ---- layers rows ----
+    {let h='';LROWS.forEach(([n,c],i)=>{const k=i-2;const on=k<0||t>=T.enter[k];const q=k<0?1:eIO(P(t,T.enter[k],.2));
+        const sel=k>=0&&t>=T.lst[k]-.15&&t<T.enter[k]+.7;const fl2=k>=0&&t>=T.enter[k]?1-P(t,T.enter[k],.7):0;
+        const bg=sel?`rgba(123,97,255,${.2*(1-fl2)})`:'transparent';
+        h+=`<div class="row" style="top:${RY0+i*RH}px;height:${RH}px;background:${fl2>0?`rgba(200,255,46,${.22*fl2})`:bg};${sel&&!fl2?'box-shadow:inset 4px 0 0 #7B61FF':''}"><span class="ic2" style="background:${c};opacity:${on?1:.35}"></span><span class="nm" style="color:${on?'#F5F5FA':'#6E6E8A'}">${n}</span>
+        <span class="sw" style="background:${on&&q>.5?'#C8FF2E':'#2B2B3A'};border-color:${on&&q>.5?'#C8FF2E':'#3A3A4F'}"><i style="left:${lerp(4,34,k<0?1:(on?q:0))}px;background:${on&&q>.5?'#07070C':'#A9A9C2'}"></i></span></div>`});
+      $('rows').innerHTML=h;
+      const eo=eIO(P(t,T.mv0-.1,.5));[$('ed'),$('kb')].forEach((e,i)=>{e.style.opacity=(1-eo)*eOC(P(t,0,.3));e.style.transform=`translateX(${-eo*520-i*eo*60}px)`;e.style.display=eo>=1?'none':'block'});}
+    // ---- sections build ----
+    const s=scrollAt(t);$('site').style.transform=`translateY(${-s}px)`;let wsv='';
+    SEC.forEach((sc,i)=>{const bs=T.enter[i]+T.fly,p=P(t,bs,T.build),el=$('sec'+i),ph=$('ph'+i);
+      const nextOn=t>=T.lst[i]-.4;ph.style.opacity=(1-eOC(clamp(p*3)))*(nextOn?1:.55);ph.style.borderColor=nextOn&&p==0?'#7B61FF':'#D3C6B3';ph.style.color=nextOn&&p==0?'#7B61FF':'#A89A86';
+      if(p<=0){el.style.visibility='hidden';return}el.style.visibility='visible';
+      const e=eIO(p);el.style.clipPath=p<1?`inset(-10px -10px ${(1-e)*100}% -10px)`:'none';
+      [...el.children].forEach((c,j)=>{const q=P(t,bs+.06+j*.07,.4);c.style.opacity=eOC(clamp(q*2));c.style.transform=`translateY(${(1-eOB(q))*24}px) scale(${lerp(.9,1,eOB(q))})`});
+      if(p<1){const y=64+sc.top-s+e*sc.h;let pts=[];for(let x=-10;x<=530;x+=20)pts.push([x,y+Math.sin(x/38+t*10)*8]);
+        wsv+=`<path d="M${pts.map(q=>q[0]+' '+q[1].toFixed(1)).join(' L')}" fill="none" stroke="#C8FF2E" stroke-width="9" style="filter:drop-shadow(0 0 10px rgba(200,255,46,.9))"/>`}
+      // flying spark editor -> phone
+      const fp=P(t,T.enter[i]+.02,T.fly);if(t>=T.enter[i]+.02&&fp<1){const a=TG(2+i),b=W(t,260,sc.top+sc.h/2);const e2=eIO(fp);
+        const x=lerp(a[0]+20,b[0],e2),y=lerp(a[1],b[1],e2)-Math.sin(Math.PI*fp)*160;
+        for(let k=1;k<6;k++){const f2=eIO(clamp(fp-k*.05));fx+=`<circle cx="${lerp(a[0]+20,b[0],f2)}" cy="${lerp(a[1],b[1],f2)-Math.sin(Math.PI*clamp(fp-k*.05))*160}" r="${12-k*1.8}" fill="#C8FF2E" opacity="${.6-k*.1}"/>`}
+        fx+=`<circle cx="${x}" cy="${y}" r="13" fill="#C8FF2E" style="filter:drop-shadow(0 0 12px #C8FF2E)"/>`}
+      if(t>=bs&&t<bs+.5){const b=W(t,260,sc.top+30);fx+=lines(b[0],b[1],8,30,26,P(t,bs,.5),'#C8FF2E',5)}});
+    // ---- live use ----
+    {const ci=t>=T.galOut?0:t>=T.gal?2:3;$('site').style.setProperty('--sofa',COLS[ci][1]);$('cnm').textContent=COLS[ci][0];
+      qa('.swc').forEach((e,k)=>{e.style.border=k==ci?'5px solid #1F1B16':'0';const tt=k==2?T.gal:k==0?T.galOut:-9;e.style.transform=`scale(${1+.15*tapK(t,tt,.3)})`});}
+    [0,1,2].forEach(k=>{const c=$('site').querySelector('.cd'+k);const on=k==1&&t>=T.pk;c.style.borderColor=on?'#2F5D4A':'#E4D9C9';c.style.background=on?'#EAF2EC':'#fff';
+      if(t>=T.pk&&k==1)c.style.transform=`scale(${1-.06*tapK(t,T.pk)})`});
+    [0,1,2].forEach(k=>{const c=$('site').querySelector('.dc'+k);const on=k==1&&t>=T.day;c.style.background=on?'#1F1B16':'#fff';c.style.color=on?'#fff':'#1F1B16';c.style.borderColor=on?'#1F1B16':'#E4D9C9';
+      if(t>=T.day&&k==1)c.style.transform=`scale(${1-.08*tapK(t,T.day)})`});
+    {const b=$('rb');const on=t>=T.btn;b.style.background=on?'#2F9E5B':'#2F5D4A';b.textContent=on?'Sifariş edildi ✓':t>=T.day?'Sifariş et · Divan, Sabah':'Sifariş et';if(t>=T.btn)b.style.transform=`scale(${1-.06*tapK(t,T.btn)})`}
+    qa('.mpin').forEach(p=>{const q=P(t,T.pin,.45);p.setAttribute('opacity',t>=T.pin?1:0);p.setAttribute('transform',`translate(0 ${-(1-eOB(q))*110})`)});
+    qa('.mpsh').forEach(p=>p.setAttribute('opacity',t>=T.pin?eOC(P(t,T.pin,.45)):0));
+    qa('.pc').forEach(p=>{const q=P(t,T.ptap+.05,.35);p.style.opacity=eOC(q);p.style.transform=`translateY(${(1-eOB(q))*16}px)`});
+    if(t>=T.pin+.3&&t<T.pin+.8){const b=W(t,264,1220+122+100);fx+=lines(b[0],b[1],8,30,24,P(t,T.pin+.3,.5),'#C8FF2E',5)}
+    {const A=W(13.5,14+168,450),B=W(13.5,14,1120),C=W(13.5,14,1342);
+      fx+=callout('Qiymət',[A[0],A[1],156,190],T.pk+.1,T.pk+1.0,t);
+      fx+=callout('Sifariş',[B[0],B[1],492,72],T.btn+.1,T.btn+1.0,t);
+      fx+=callout('Xəritə',[C[0],C[1],492,196],T.pin+.1,T.pin+1.3,t);
+      const D=W(13.5,14,710);fx+=callout('Rəng',[D[0],D[1],492,250],T.gal+.05,T.galOut+.4,t)}
+    const ts=$('toast');pop(ts,t,T.toast,{d:.45,y:30,s:.7});if(t>17.05)ts.style.opacity=(+ts.style.opacity)*(1-P(t,17.05,.3));
+    pop($('nt1'),t,T.n1,{d:.5,y:-60,s:.8});if(t>17.5)$('nt1').style.opacity=(+$('nt1').style.opacity)*(1-P(t,17.5,.3));
+    if(t>=T.n1&&t<T.n1+.5)fx+=lines(203,623,8,40,26,P(t,T.n1,.5),'#C8FF2E',5);
+    TAPS.forEach(w=>{if(t>=w&&t<w+.45){const kf=LIVE.find(k=>k[0]==w);fx+=lines(kf[1][0],kf[1][1],8,30,24,P(t,w,.45),'#C8FF2E',5)}});
+    $('twv').style.strokeDashoffset=1-eOC(P(t,T.twave,.7));$('twv').style.opacity=1-fo;
+    [0,1,2,3,4,5,6].forEach(k=>{const g2=T.glint+k*.1;if(t>=g2&&t<g2+.65){const q=P(t,g2,.65);fx+=star(GLN[k][0],GLN[k][1],44*Math.sin(Math.PI*q),q*90)}});
+    $('wv').innerHTML=wsv;$('fxg').innerHTML=fx;
+    // phone transform
+    {const p=phoneAt(t);let bump=1;for(const e of T.enter){const q=P(t,e+T.fly,.4);if(q>0&&q<1)bump+=.012*Math.sin(Math.PI*q)}
+      const k=(1-.1*fo)*bump*lerp(.97,1,eOC(P(t,0,.5)));const cx=540,cy=1065;const s2=p.s*k,tx=cx*(1-k)+k*p.tx,ty=cy*(1-k)+k*p.ty+fo*60;
+      const pw=$('phw');pw.style.transform=`translate(${tx}px,${ty}px) scale(${s2})`;pw.style.opacity=1-fo}
+    const c=curState(t);const cc=$('cc');cc.style.opacity=c.vis?1:0;
+    cc.style.transform=`translate(${c.x-10}px,${c.y-10}px) rotate(${c.rot}deg) scale(${c.sx},${c.sy})`;
+    const bl2=(t%2.7)<.12;const ey=bl2?.15:Math.min(c.eye,1);
+    $('eyes').setAttribute('transform',`translate(${c.lx} ${15.5*(1-ey)}) scale(${c.eye>1?c.eye:1} ${ey*(c.eye>1?c.eye:1)})`);
+  }
+{{S6}}
+}
+window.render=render;render(0);
+window.measure=()=>[...document.querySelectorAll('.ln,#l6b,#l6a,#toast,#lbl span,.nt')].map(e=>[e.id||e.textContent.slice(0,14),Math.round(e.getBoundingClientRect().width),Math.round(e.getBoundingClientRect().left)]);
+</script>
+</body>
+</html>
